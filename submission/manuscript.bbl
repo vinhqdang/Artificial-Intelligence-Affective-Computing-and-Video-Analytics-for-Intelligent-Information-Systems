@@ -1,0 +1,2406 @@
+\begin{thebibliography}{}
+\renewcommand{\doi}[1]{\url{https://doi.org/#1}}
+\bibcommenthead
+
+\bibitem [\protect \citeauthoryear {%
+Alarfaj%
+\ \BBA {} Khan%
+}{%
+Alarfaj%
+\ \BBA {} Khan%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+alarfaj2026}
+\APACinsertmetastar {%
+alarfaj2026}%
+\begin{APACrefauthors}%
+Alarfaj, F.K.%
+\BCBT {}\ \BBA {} Khan, H.U.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Pyramid Vision Transformer--based Framework for
+  Television Video Genre Classification in Multimedia Analysis} {A pyramid
+  vision transformer--based framework for television video genre classification
+  in multimedia analysis}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Information Systems Frontiers}{28}{3}{1211--1231,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s10796-026-10749-9} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ananthanarayanan%
+\ \protect \BOthers {.}}{%
+Ananthanarayanan%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+ananthanarayanan2017}
+\APACinsertmetastar {%
+ananthanarayanan2017}%
+\begin{APACrefauthors}%
+Ananthanarayanan, G.%
+, Bahl, P.%
+, Bod{\'i}k, P.%
+, Chintalapudi, K.%
+, Philipose, M.%
+, Ravindranath, L.%
+\BCBL {} Sinha, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Real-Time Video Analytics: The Killer App for Edge
+  Computing} {Real-time video analytics: The killer app for edge
+  computing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Computer}{50}{10}{58--67,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/MC.2017.3641638} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Antonov%
+\ \protect \BOthers {.}}{%
+Antonov%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+antonov2024}
+\APACinsertmetastar {%
+antonov2024}%
+\begin{APACrefauthors}%
+Antonov, A.%
+, Kumar, S.S.%
+, Wei, J.%
+, Headley, W.%
+, Wood, O.%
+\BCBL {} Montana, G.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Decoding viewer emotions in video ads} {Decoding viewer
+  emotions in video ads}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Scientific Reports}{14}{1}{26382,}
+\newblock
+\begin{APACrefDOI} \doi{10.1038/s41598-024-76968-9} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Baevski%
+, Zhou%
+, Mohamed%
+\BCBL {}\ \BBA {} Auli%
+}{%
+Baevski%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+baevski2020}
+\APACinsertmetastar {%
+baevski2020}%
+\begin{APACrefauthors}%
+Baevski, A.%
+, Zhou, Y.%
+, Mohamed, A.%
+\BCBL {} Auli, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {wav2vec 2.0: A Framework for Self-Supervised Learning of
+  Speech Representations} {wav2vec 2.0: A framework for self-supervised
+  learning of speech representations}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~33, \BPGS\ 12449--12460).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Bagher~Zadeh%
+, Liang%
+, Poria%
+, Cambria%
+\BCBL {}\ \BBA {} Morency%
+}{%
+Bagher~Zadeh%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+zadeh2018}
+\APACinsertmetastar {%
+zadeh2018}%
+\begin{APACrefauthors}%
+Bagher~Zadeh, A.%
+, Liang, P.P.%
+, Poria, S.%
+, Cambria, E.%
+\BCBL {} Morency, L\BHBI P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Multimodal Language Analysis in the Wild: {CMU-MOSEI}
+  Dataset and Interpretable Dynamic Fusion Graph} {Multimodal language analysis
+  in the wild: {CMU-MOSEI} dataset and interpretable dynamic fusion
+  graph}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 56th Annual Meeting of the Association for
+  Computational Linguistics} {Proceedings of the 56th annual meeting of the
+  association for computational linguistics}\ (\BPGS\ 2236--2246).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Baltru{\v{s}}aitis%
+, Ahuja%
+\BCBL {}\ \BBA {} Morency%
+}{%
+Baltru{\v{s}}aitis%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+baltrusaitis2019}
+\APACinsertmetastar {%
+baltrusaitis2019}%
+\begin{APACrefauthors}%
+Baltru{\v{s}}aitis, T.%
+, Ahuja, C.%
+\BCBL {} Morency, L\BHBI P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Multimodal Machine Learning: A Survey and Taxonomy}
+  {Multimodal machine learning: A survey and taxonomy}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}{41}{2}{423--443,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TPAMI.2018.2798607} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Barrett%
+, Adolphs%
+, Marsella%
+, Martinez%
+\BCBL {}\ \BBA {} Pollak%
+}{%
+Barrett%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+barrett2019}
+\APACinsertmetastar {%
+barrett2019}%
+\begin{APACrefauthors}%
+Barrett, L.F.%
+, Adolphs, R.%
+, Marsella, S.%
+, Martinez, A.M.%
+\BCBL {} Pollak, S.D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Emotional Expressions Reconsidered: Challenges to
+  Inferring Emotion From Human Facial Movements} {Emotional expressions
+  reconsidered: Challenges to inferring emotion from human facial
+  movements}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Psychological Science in the Public
+  Interest}{20}{1}{1--68,}
+\newblock
+\begin{APACrefDOI} \doi{10.1177/1529100619832930} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Berente%
+, Gu%
+, Recker%
+\BCBL {}\ \BBA {} Santhanam%
+}{%
+Berente%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+berente2021}
+\APACinsertmetastar {%
+berente2021}%
+\begin{APACrefauthors}%
+Berente, N.%
+, Gu, B.%
+, Recker, J.%
+\BCBL {} Santhanam, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Managing Artificial Intelligence} {Managing artificial
+  intelligence}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{MIS Quarterly}{45}{3}{1433--1450,}
+\newblock
+\begin{APACrefDOI} \doi{10.25300/MISQ/2021/16274} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Bifet%
+\ \BBA {} Gavald{\`a}%
+}{%
+Bifet%
+\ \BBA {} Gavald{\`a}%
+}{%
+{\protect \APACyear {2007}}%
+}]{%
+bifet2007}
+\APACinsertmetastar {%
+bifet2007}%
+\begin{APACrefauthors}%
+Bifet, A.%
+\BCBT {}\ \BBA {} Gavald{\`a}, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2007}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Learning from Time-Changing Data with Adaptive
+  Windowing} {Learning from time-changing data with adaptive windowing}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2007 SIAM International Conference on Data
+  Mining} {Proceedings of the 2007 siam international conference on data
+  mining}\ (\BPGS\ 443--448).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Busso%
+\ \protect \BOthers {.}}{%
+Busso%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2008}}%
+}]{%
+busso2008}
+\APACinsertmetastar {%
+busso2008}%
+\begin{APACrefauthors}%
+Busso, C.%
+, Bulut, M.%
+, Lee, C\BHBI C.%
+, Kazemzadeh, A.%
+, Mower, E.%
+, Kim, S.%
+\BDBL {}Narayanan, S.S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2008}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{IEMOCAP}: interactive emotional dyadic motion capture
+  database} {{IEMOCAP}: interactive emotional dyadic motion capture
+  database}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Language Resources and Evaluation}{42}{4}{335--359,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s10579-008-9076-6} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Cao%
+\ \protect \BOthers {.}}{%
+Cao%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2014}}%
+}]{%
+cao2014}
+\APACinsertmetastar {%
+cao2014}%
+\begin{APACrefauthors}%
+Cao, H.%
+, Cooper, D.G.%
+, Keutmann, M.K.%
+, Gur, R.C.%
+, Nenkova, A.%
+\BCBL {} Verma, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2014}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{CREMA-D}: Crowd-Sourced Emotional Multimodal Actors
+  Dataset} {{CREMA-D}: Crowd-sourced emotional multimodal actors
+  dataset}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{5}{4}{377--390,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TAFFC.2014.2336244} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Cui%
+, Zhao%
+, Ng%
+\BCBL {}\ \BBA {} Lu%
+}{%
+Cui%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+cui2025}
+\APACinsertmetastar {%
+cui2025}%
+\begin{APACrefauthors}%
+Cui, L.%
+, Zhao, J.%
+, Ng, K.C.%
+\BCBL {} Lu, Z.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+\APACrefbtitle {Feeling Over Thinking: A Video Analytics Framework for
+  Measuring Empathy from Video Recordings.} {Feeling over thinking: A video
+  analytics framework for measuring empathy from video recordings.}
+\newblock
+\APAChowpublished {SSRN Working Paper}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+DeLone%
+\ \BBA {} McLean%
+}{%
+DeLone%
+\ \BBA {} McLean%
+}{%
+{\protect \APACyear {2003}}%
+}]{%
+delone2003}
+\APACinsertmetastar {%
+delone2003}%
+\begin{APACrefauthors}%
+DeLone, W.H.%
+\BCBT {}\ \BBA {} McLean, E.R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2003}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The {DeLone} and {McLean} Model of Information Systems
+  Success: A Ten-Year Update} {The {DeLone} and {McLean} model of information
+  systems success: A ten-year update}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Management Information
+  Systems}{19}{4}{9--30,}
+\newblock
+\begin{APACrefDOI} \doi{10.1080/07421222.2003.11045748} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Dem{\v{s}}ar%
+}{%
+Dem{\v{s}}ar%
+}{%
+{\protect \APACyear {2006}}%
+}]{%
+demsar2006}
+\APACinsertmetastar {%
+demsar2006}%
+\begin{APACrefauthors}%
+Dem{\v{s}}ar, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2006}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Statistical Comparisons of Classifiers over Multiple
+  Data Sets} {Statistical comparisons of classifiers over multiple data
+  sets}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Machine Learning Research}{7}{}{1--30,}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Dwivedi%
+, Hughes%
+, Ismagilova%
+\BCBL {}\ \protect \BOthers {.}}{%
+Dwivedi%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+dwivedi2021}
+\APACinsertmetastar {%
+dwivedi2021}%
+\begin{APACrefauthors}%
+Dwivedi, Y.K.%
+, Hughes, L.%
+, Ismagilova, E.%
+\BCBL {}\ \BOthersPeriod {.}\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Artificial Intelligence ({AI}): Multidisciplinary
+  perspectives on emerging challenges, opportunities, and agenda for research,
+  practice and policy} {Artificial intelligence ({AI}): Multidisciplinary
+  perspectives on emerging challenges, opportunities, and agenda for research,
+  practice and policy}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Information
+  Management}{57}{}{101994,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.ijinfomgt.2019.08.002} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{European Parliament and Council of the European Union}%
+}{%
+{European Parliament and Council of the European Union}%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+euaiact2024}
+\APACinsertmetastar {%
+euaiact2024}%
+\begin{APACrefauthors}%
+{European Parliament and Council of the European Union}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {Regulation ({EU}) 2024/1689 laying down harmonised rules on
+  artificial intelligence (Artificial Intelligence Act).} {Regulation ({EU})
+  2024/1689 laying down harmonised rules on artificial intelligence (artificial
+  intelligence act).}
+\newblock
+\APAChowpublished {Official Journal of the European Union, L series, 12 July
+  2024}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Eyben%
+\ \protect \BOthers {.}}{%
+Eyben%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2016}}%
+}]{%
+eyben2016}
+\APACinsertmetastar {%
+eyben2016}%
+\begin{APACrefauthors}%
+Eyben, F.%
+, Scherer, K.R.%
+, Schuller, B.W.%
+, Sundberg, J.%
+, Andr{\'e}, E.%
+, Busso, C.%
+\BDBL {}Truong, K.P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The {Geneva} Minimalistic Acoustic Parameter Set
+  ({GeMAPS}) for Voice Research and Affective Computing} {The {Geneva}
+  minimalistic acoustic parameter set ({GeMAPS}) for voice research and
+  affective computing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{7}{2}{190--202,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TAFFC.2015.2457417} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gama%
+, {\v{Z}}liobait{\.e}%
+, Bifet%
+, Pechenizkiy%
+\BCBL {}\ \BBA {} Bouchachia%
+}{%
+Gama%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2014}}%
+}]{%
+gama2014}
+\APACinsertmetastar {%
+gama2014}%
+\begin{APACrefauthors}%
+Gama, J.%
+, {\v{Z}}liobait{\.e}, I.%
+, Bifet, A.%
+, Pechenizkiy, M.%
+\BCBL {} Bouchachia, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2014}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A survey on concept drift adaptation} {A survey on
+  concept drift adaptation}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{ACM Computing Surveys}{46}{4}{1--37,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/2523813} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gong%
+\ \protect \BOthers {.}}{%
+Gong%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+gong2025}
+\APACinsertmetastar {%
+gong2025}%
+\begin{APACrefauthors}%
+Gong, L.%
+, Yang, H.%
+, Fang, G.%
+, Ju, B.%
+, Guo, J.%
+, Zhu, X.%
+\BDBL {}others%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+\APACrefbtitle {A Survey on Video Analytics in Cloud-Edge-Terminal
+  Collaborative Systems.} {A survey on video analytics in cloud-edge-terminal
+  collaborative systems.}
+\newblock
+\APAChowpublished {arXiv preprint arXiv:2502.06581}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gregor%
+\ \BBA {} Hevner%
+}{%
+Gregor%
+\ \BBA {} Hevner%
+}{%
+{\protect \APACyear {2013}}%
+}]{%
+gregor2013}
+\APACinsertmetastar {%
+gregor2013}%
+\begin{APACrefauthors}%
+Gregor, S.%
+\BCBT {}\ \BBA {} Hevner, A.R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2013}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Positioning and Presenting Design Science Research for
+  Maximum Impact} {Positioning and presenting design science research for
+  maximum impact}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{MIS Quarterly}{37}{2}{337--355,}
+\newblock
+\begin{APACrefDOI} \doi{10.25300/MISQ/2013/37.2.01} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gregor%
+\ \BBA {} Jones%
+}{%
+Gregor%
+\ \BBA {} Jones%
+}{%
+{\protect \APACyear {2007}}%
+}]{%
+gregor2007}
+\APACinsertmetastar {%
+gregor2007}%
+\begin{APACrefauthors}%
+Gregor, S.%
+\BCBT {}\ \BBA {} Jones, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2007}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The Anatomy of a Design Theory} {The anatomy of a design
+  theory}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Association for Information
+  Systems}{8}{5}{312--335,}
+\newblock
+\begin{APACrefDOI} \doi{10.17705/1jais.00129} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Guo%
+, Pleiss%
+, Sun%
+\BCBL {}\ \BBA {} Weinberger%
+}{%
+Guo%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+guo2017}
+\APACinsertmetastar {%
+guo2017}%
+\begin{APACrefauthors}%
+Guo, C.%
+, Pleiss, G.%
+, Sun, Y.%
+\BCBL {} Weinberger, K.Q.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {On Calibration of Modern Neural Networks} {On
+  calibration of modern neural networks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 34th International Conference on Machine
+  Learning} {Proceedings of the 34th international conference on machine
+  learning}\ (\BVOL~70, \BPGS\ 1321--1330).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hardt%
+, Price%
+\BCBL {}\ \BBA {} Srebro%
+}{%
+Hardt%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2016}}%
+}]{%
+hardt2016}
+\APACinsertmetastar {%
+hardt2016}%
+\begin{APACrefauthors}%
+Hardt, M.%
+, Price, E.%
+\BCBL {} Srebro, N.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Equality of Opportunity in Supervised Learning}
+  {Equality of opportunity in supervised learning}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~29, \BPGS\ 3315--3323).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hendrycks%
+\ \BBA {} Dietterich%
+}{%
+Hendrycks%
+\ \BBA {} Dietterich%
+}{%
+{\protect \APACyear {2019}}%
+}]{%
+hendrycks2019}
+\APACinsertmetastar {%
+hendrycks2019}%
+\begin{APACrefauthors}%
+Hendrycks, D.%
+\BCBT {}\ \BBA {} Dietterich, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Benchmarking Neural Network Robustness to Common
+  Corruptions and Perturbations} {Benchmarking neural network robustness to
+  common corruptions and perturbations}.{\BBCQ}
+\newblock
+ \APACrefbtitle {International Conference on Learning Representations (ICLR).}
+  {International conference on learning representations (iclr).}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hendrycks%
+\ \BBA {} Gimpel%
+}{%
+Hendrycks%
+\ \BBA {} Gimpel%
+}{%
+{\protect \APACyear {2017}}%
+}]{%
+hendrycks2017}
+\APACinsertmetastar {%
+hendrycks2017}%
+\begin{APACrefauthors}%
+Hendrycks, D.%
+\BCBT {}\ \BBA {} Gimpel, K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Baseline for Detecting Misclassified and
+  Out-of-Distribution Examples in Neural Networks} {A baseline for detecting
+  misclassified and out-of-distribution examples in neural networks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {International Conference on Learning Representations (ICLR).}
+  {International conference on learning representations (iclr).}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hevner%
+, March%
+, Park%
+\BCBL {}\ \BBA {} Ram%
+}{%
+Hevner%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2004}}%
+}]{%
+hevner2004}
+\APACinsertmetastar {%
+hevner2004}%
+\begin{APACrefauthors}%
+Hevner, A.R.%
+, March, S.T.%
+, Park, J.%
+\BCBL {} Ram, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2004}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Design Science in Information Systems Research} {Design
+  science in information systems research}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{MIS Quarterly}{28}{1}{75--105,}
+\newblock
+\begin{APACrefDOI} \doi{10.2307/25148625} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Howard%
+\ \protect \BOthers {.}}{%
+Howard%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+howard2019}
+\APACinsertmetastar {%
+howard2019}%
+\begin{APACrefauthors}%
+Howard, A.%
+, Sandler, M.%
+, Chen, B.%
+, Wang, W.%
+, Chen, L\BHBI C.%
+, Tan, M.%
+\BDBL {}Le, Q.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Searching for {MobileNetV3}} {Searching for
+  {MobileNetV3}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the IEEE/CVF International Conference on
+  Computer Vision} {Proceedings of the ieee/cvf international conference on
+  computer vision}\ (\BPGS\ 1314--1324).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Jiang%
+, Ananthanarayanan%
+, Bodik%
+, Sen%
+\BCBL {}\ \BBA {} Stoica%
+}{%
+Jiang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+jiang2018}
+\APACinsertmetastar {%
+jiang2018}%
+\begin{APACrefauthors}%
+Jiang, J.%
+, Ananthanarayanan, G.%
+, Bodik, P.%
+, Sen, S.%
+\BCBL {} Stoica, I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Chameleon: Scalable Adaptation of Video Analytics}
+  {Chameleon: Scalable adaptation of video analytics}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2018 Conference of the ACM Special Interest
+  Group on Data Communication (SIGCOMM)} {Proceedings of the 2018 conference of
+  the acm special interest group on data communication (sigcomm)}\ (\BPGS\
+  253--266).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Kang%
+, Emmons%
+, Abuzaid%
+, Bailis%
+\BCBL {}\ \BBA {} Zaharia%
+}{%
+Kang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+kang2017}
+\APACinsertmetastar {%
+kang2017}%
+\begin{APACrefauthors}%
+Kang, D.%
+, Emmons, J.%
+, Abuzaid, F.%
+, Bailis, P.%
+\BCBL {} Zaharia, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{NoScope}: Optimizing Neural Network Queries over Video
+  at Scale} {{NoScope}: Optimizing neural network queries over video at
+  scale}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Proceedings of the VLDB Endowment}{10}{11}{1586--1597,}
+\newblock
+\begin{APACrefDOI} \doi{10.14778/3137628.3137664} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Kittler%
+, Hatef%
+, Duin%
+\BCBL {}\ \BBA {} Matas%
+}{%
+Kittler%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1998}}%
+}]{%
+kittler1998}
+\APACinsertmetastar {%
+kittler1998}%
+\begin{APACrefauthors}%
+Kittler, J.%
+, Hatef, M.%
+, Duin, R.P.W.%
+\BCBL {} Matas, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1998}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {On combining classifiers} {On combining
+  classifiers}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}{20}{3}{226--239,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/34.667881} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lee%
+, Lee%
+, Lee%
+\BCBL {}\ \BBA {} Shin%
+}{%
+Lee%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+lee2018}
+\APACinsertmetastar {%
+lee2018}%
+\begin{APACrefauthors}%
+Lee, K.%
+, Lee, K.%
+, Lee, H.%
+\BCBL {} Shin, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Simple Unified Framework for Detecting
+  Out-of-Distribution Samples and Adversarial Attacks} {A simple unified
+  framework for detecting out-of-distribution samples and adversarial
+  attacks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~31).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Li%
+\ \BBA {} Deng%
+}{%
+Li%
+\ \BBA {} Deng%
+}{%
+{\protect \APACyear {2022}}%
+}]{%
+li2022fer}
+\APACinsertmetastar {%
+li2022fer}%
+\begin{APACrefauthors}%
+Li, S.%
+\BCBT {}\ \BBA {} Deng, W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Deep Facial Expression Recognition: A Survey} {Deep
+  facial expression recognition: A survey}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{13}{3}{1195--1215,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TAFFC.2020.2981446} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lin%
+\ \protect \BOthers {.}}{%
+Lin%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+lin2024}
+\APACinsertmetastar {%
+lin2024}%
+\begin{APACrefauthors}%
+Lin, B.%
+, Ye, Y.%
+, Zhu, B.%
+, Cui, J.%
+, Ning, M.%
+, Jin, P.%
+\BCBL {} Yuan, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Video-LLaVA}: Learning United Visual Representation by
+  Alignment Before Projection} {{Video-LLaVA}: Learning united visual
+  representation by alignment before projection}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2024 Conference on Empirical Methods in
+  Natural Language Processing} {Proceedings of the 2024 conference on empirical
+  methods in natural language processing}\ (\BPGS\ 5971--5984).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Livingstone%
+\ \BBA {} Russo%
+}{%
+Livingstone%
+\ \BBA {} Russo%
+}{%
+{\protect \APACyear {2018}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+livingstone2018}
+\APACinsertmetastar {%
+livingstone2018}%
+\begin{APACrefauthors}%
+Livingstone, S.R.%
+\BCBT {}\ \BBA {} Russo, F.A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018{\protect \BCnt {1}}}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The {Ryerson} Audio-Visual Database of Emotional Speech
+  and Song ({RAVDESS}): A dynamic, multimodal set of facial and vocal
+  expressions in {North American English}} {The {Ryerson} audio-visual database
+  of emotional speech and song ({RAVDESS}): A dynamic, multimodal set of facial
+  and vocal expressions in {North American English}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{PLOS ONE}{13}{5}{e0196391,}
+\newblock
+\begin{APACrefDOI} \doi{10.1371/journal.pone.0196391} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Livingstone%
+\ \BBA {} Russo%
+}{%
+Livingstone%
+\ \BBA {} Russo%
+}{%
+{\protect \APACyear {2018}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+ravdessdata}
+\APACinsertmetastar {%
+ravdessdata}%
+\begin{APACrefauthors}%
+Livingstone, S.R.%
+\BCBT {}\ \BBA {} Russo, F.A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018{\protect \BCnt {2}}}{}{}.
+\newblock
+\APACrefbtitle {The {Ryerson} Audio-Visual Database of Emotional Speech and
+  Song ({RAVDESS}) [Data set].} {The {Ryerson} audio-visual database of
+  emotional speech and song ({RAVDESS}) [data set].}
+\newblock
+\APAChowpublished {Zenodo}.
+\newblock
+\begin{APACrefURL} {https://doi.org/10.5281/zenodo.1188976} \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lu%
+\ \protect \BOthers {.}}{%
+Lu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+lu2019drift}
+\APACinsertmetastar {%
+lu2019drift}%
+\begin{APACrefauthors}%
+Lu, J.%
+, Liu, A.%
+, Dong, F.%
+, Gu, F.%
+, Gama, J.%
+\BCBL {} Zhang, G.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Learning under Concept Drift: A Review} {Learning under
+  concept drift: A review}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Knowledge and Data
+  Engineering}{31}{12}{2346--2363,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TKDE.2018.2876857} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mao%
+, Lee%
+\BCBL {}\ \BBA {} Hong%
+}{%
+Mao%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+mao2024}
+\APACinsertmetastar {%
+mao2024}%
+\begin{APACrefauthors}%
+Mao, M.%
+, Lee, A.%
+\BCBL {} Hong, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Deep Learning Innovations in Video Classification: A
+  Survey on Techniques and Dataset Evaluations} {Deep learning innovations in
+  video classification: A survey on techniques and dataset evaluations}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Electronics}{13}{14}{2732,}
+\newblock
+\begin{APACrefDOI} \doi{10.3390/electronics13142732} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+McFee%
+\ \protect \BOthers {.}}{%
+McFee%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+mcfee2015}
+\APACinsertmetastar {%
+mcfee2015}%
+\begin{APACrefauthors}%
+McFee, B.%
+, Raffel, C.%
+, Liang, D.%
+, Ellis, D.P.W.%
+, McVicar, M.%
+, Battenberg, E.%
+\BCBL {} Nieto, O.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2015}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {librosa: Audio and Music Signal Analysis in Python}
+  {librosa: Audio and music signal analysis in python}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 14th Python in Science Conference}
+  {Proceedings of the 14th python in science conference}\ (\BPGS\ 18--24).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mehrabi%
+, Morstatter%
+, Saxena%
+, Lerman%
+\BCBL {}\ \BBA {} Galstyan%
+}{%
+Mehrabi%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+mehrabi2021}
+\APACinsertmetastar {%
+mehrabi2021}%
+\begin{APACrefauthors}%
+Mehrabi, N.%
+, Morstatter, F.%
+, Saxena, N.%
+, Lerman, K.%
+\BCBL {} Galstyan, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Survey on Bias and Fairness in Machine Learning} {A
+  survey on bias and fairness in machine learning}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{ACM Computing Surveys}{54}{6}{1--35,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3457607} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mishra%
+, Parab%
+, Saha%
+, Gu%
+\BCBL {}\ \BBA {} Kato%
+}{%
+Mishra%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+mishra2026}
+\APACinsertmetastar {%
+mishra2026}%
+\begin{APACrefauthors}%
+Mishra, P.%
+, Parab, S.%
+, Saha, T.%
+, Gu, W.%
+\BCBL {} Kato, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Low-Latency Video Analytics Framework for Emotion
+  Recognition and Stress Inference Using Region-Aware {Swin--FANE} and Temporal
+  Modelling} {A low-latency video analytics framework for emotion recognition
+  and stress inference using region-aware {Swin--FANE} and temporal
+  modelling}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Information Systems Frontiers}{}{}{,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s10796-026-10789-1} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mollahosseini%
+, Hasani%
+\BCBL {}\ \BBA {} Mahoor%
+}{%
+Mollahosseini%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+mollahosseini2019}
+\APACinsertmetastar {%
+mollahosseini2019}%
+\begin{APACrefauthors}%
+Mollahosseini, A.%
+, Hasani, B.%
+\BCBL {} Mahoor, M.H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{AffectNet}: A Database for Facial Expression, Valence,
+  and Arousal Computing in the Wild} {{AffectNet}: A database for facial
+  expression, valence, and arousal computing in the wild}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{10}{1}{18--31,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TAFFC.2017.2740923} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ovadia%
+\ \protect \BOthers {.}}{%
+Ovadia%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+ovadia2019}
+\APACinsertmetastar {%
+ovadia2019}%
+\begin{APACrefauthors}%
+Ovadia, Y.%
+, Fertig, E.%
+, Ren, J.%
+, Nado, Z.%
+, Sculley, D.%
+, Nowozin, S.%
+\BDBL {}Snoek, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Can You Trust Your Model's Uncertainty? Evaluating
+  Predictive Uncertainty Under Dataset Shift} {Can you trust your model's
+  uncertainty? evaluating predictive uncertainty under dataset shift}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~32).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Page%
+}{%
+Page%
+}{%
+{\protect \APACyear {1954}}%
+}]{%
+page1954}
+\APACinsertmetastar {%
+page1954}%
+\begin{APACrefauthors}%
+Page, E.S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1954}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Continuous Inspection Schemes} {Continuous inspection
+  schemes}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Biometrika}{41}{1/2}{100--115,}
+\newblock
+\begin{APACrefDOI} \doi{10.1093/biomet/41.1-2.100} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pakdaman~Naeini%
+, Cooper%
+\BCBL {}\ \BBA {} Hauskrecht%
+}{%
+Pakdaman~Naeini%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+naeini2015}
+\APACinsertmetastar {%
+naeini2015}%
+\begin{APACrefauthors}%
+Pakdaman~Naeini, M.%
+, Cooper, G.%
+\BCBL {} Hauskrecht, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2015}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Obtaining Well Calibrated Probabilities Using Bayesian
+  Binning} {Obtaining well calibrated probabilities using bayesian
+  binning}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the AAAI Conference on Artificial Intelligence}
+  {Proceedings of the aaai conference on artificial intelligence}\ (\BVOL~29,
+  \BPGS\ 2901--2907).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pedregosa%
+\ \protect \BOthers {.}}{%
+Pedregosa%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2011}}%
+}]{%
+pedregosa2011}
+\APACinsertmetastar {%
+pedregosa2011}%
+\begin{APACrefauthors}%
+Pedregosa, F.%
+, Varoquaux, G.%
+, Gramfort, A.%
+, Michel, V.%
+, Thirion, B.%
+, Grisel, O.%
+\BDBL {}Duchesnay, {\'E}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2011}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Scikit-learn: Machine Learning in {Python}}
+  {Scikit-learn: Machine learning in {Python}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Machine Learning
+  Research}{12}{}{2825--2830,}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Peffers%
+, Tuunanen%
+, Rothenberger%
+\BCBL {}\ \BBA {} Chatterjee%
+}{%
+Peffers%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2007}}%
+}]{%
+peffers2007}
+\APACinsertmetastar {%
+peffers2007}%
+\begin{APACrefauthors}%
+Peffers, K.%
+, Tuunanen, T.%
+, Rothenberger, M.A.%
+\BCBL {} Chatterjee, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2007}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Design Science Research Methodology for Information
+  Systems Research} {A design science research methodology for information
+  systems research}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Management Information
+  Systems}{24}{3}{45--77,}
+\newblock
+\begin{APACrefDOI} \doi{10.2753/MIS0742-1222240302} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pepino%
+, Riera%
+\BCBL {}\ \BBA {} Ferrer%
+}{%
+Pepino%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+pepino2021}
+\APACinsertmetastar {%
+pepino2021}%
+\begin{APACrefauthors}%
+Pepino, L.%
+, Riera, P.%
+\BCBL {} Ferrer, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Emotion Recognition from Speech Using wav2vec 2.0
+  Embeddings} {Emotion recognition from speech using wav2vec 2.0
+  embeddings}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of Interspeech 2021} {Proceedings of interspeech
+  2021}\ (\BPGS\ 3400--3404).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Picard%
+}{%
+Picard%
+}{%
+{\protect \APACyear {1997}}%
+}]{%
+picard1997}
+\APACinsertmetastar {%
+picard1997}%
+\begin{APACrefauthors}%
+Picard, R.W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1997}.
+\newblock
+\APACrefbtitle {Affective Computing} {Affective computing}.
+\newblock
+\APACaddressPublisher{Cambridge, MA}{MIT Press}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Poria%
+, Cambria%
+, Bajpai%
+\BCBL {}\ \BBA {} Hussain%
+}{%
+Poria%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+poria2017}
+\APACinsertmetastar {%
+poria2017}%
+\begin{APACrefauthors}%
+Poria, S.%
+, Cambria, E.%
+, Bajpai, R.%
+\BCBL {} Hussain, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A review of affective computing: From unimodal analysis
+  to multimodal fusion} {A review of affective computing: From unimodal
+  analysis to multimodal fusion}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Information Fusion}{37}{}{98--125,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.inffus.2017.02.003} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Prat%
+, Comyn-Wattiau%
+\BCBL {}\ \BBA {} Akoka%
+}{%
+Prat%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+prat2015}
+\APACinsertmetastar {%
+prat2015}%
+\begin{APACrefauthors}%
+Prat, N.%
+, Comyn-Wattiau, I.%
+\BCBL {} Akoka, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2015}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Taxonomy of Evaluation Methods for Information Systems
+  Artifacts} {A taxonomy of evaluation methods for information systems
+  artifacts}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Management Information
+  Systems}{32}{3}{229--267,}
+\newblock
+\begin{APACrefDOI} \doi{10.1080/07421222.2015.1099390} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Rabanser%
+, G{\"u}nnemann%
+\BCBL {}\ \BBA {} Lipton%
+}{%
+Rabanser%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+rabanser2019}
+\APACinsertmetastar {%
+rabanser2019}%
+\begin{APACrefauthors}%
+Rabanser, S.%
+, G{\"u}nnemann, S.%
+\BCBL {} Lipton, Z.C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Failing Loudly: An Empirical Study of Methods for
+  Detecting Dataset Shift} {Failing loudly: An empirical study of methods for
+  detecting dataset shift}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~32, \BPGS\ 1396--1408).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Radford%
+\ \protect \BOthers {.}}{%
+Radford%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+radford2021}
+\APACinsertmetastar {%
+radford2021}%
+\begin{APACrefauthors}%
+Radford, A.%
+, Kim, J.W.%
+, Hallacy, C.%
+, Ramesh, A.%
+, Goh, G.%
+, Agarwal, S.%
+\BDBL {}Sutskever, I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Learning Transferable Visual Models From Natural
+  Language Supervision} {Learning transferable visual models from natural
+  language supervision}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 38th International Conference on Machine
+  Learning} {Proceedings of the 38th international conference on machine
+  learning}\ (\BVOL~139, \BPGS\ 8748--8763).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Rai%
+}{%
+Rai%
+}{%
+{\protect \APACyear {2020}}%
+}]{%
+rai2020}
+\APACinsertmetastar {%
+rai2020}%
+\begin{APACrefauthors}%
+Rai, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Explainable {AI}: from black box to glass box}
+  {Explainable {AI}: from black box to glass box}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Academy of Marketing
+  Science}{48}{1}{137--141,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11747-019-00710-5} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Schuller%
+}{%
+Schuller%
+}{%
+{\protect \APACyear {2018}}%
+}]{%
+schuller2018}
+\APACinsertmetastar {%
+schuller2018}%
+\begin{APACrefauthors}%
+Schuller, B.W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Speech emotion recognition: Two decades in a nutshell,
+  benchmarks, and ongoing trends} {Speech emotion recognition: Two decades in a
+  nutshell, benchmarks, and ongoing trends}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Communications of the ACM}{61}{5}{90--99,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3129340} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Sculley%
+\ \protect \BOthers {.}}{%
+Sculley%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+sculley2015}
+\APACinsertmetastar {%
+sculley2015}%
+\begin{APACrefauthors}%
+Sculley, D.%
+, Holt, G.%
+, Golovin, D.%
+, Davydov, E.%
+, Phillips, T.%
+, Ebner, D.%
+\BDBL {}Dennison, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2015}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Hidden Technical Debt in Machine Learning Systems}
+  {Hidden technical debt in machine learning systems}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Advances in Neural Information Processing Systems} {Advances
+  in neural information processing systems}\ (\BVOL~28, \BPGS\ 2503--2511).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Shmueli%
+\ \BBA {} Koppius%
+}{%
+Shmueli%
+\ \BBA {} Koppius%
+}{%
+{\protect \APACyear {2011}}%
+}]{%
+shmueli2011}
+\APACinsertmetastar {%
+shmueli2011}%
+\begin{APACrefauthors}%
+Shmueli, G.%
+\BCBT {}\ \BBA {} Koppius, O.R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2011}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Predictive Analytics in Information Systems Research}
+  {Predictive analytics in information systems research}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{MIS Quarterly}{35}{3}{553--572,}
+\newblock
+\begin{APACrefDOI} \doi{10.2307/23042796} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Stappen%
+, Baird%
+, Lienhart%
+, B{\"a}tz%
+\BCBL {}\ \BBA {} Schuller%
+}{%
+Stappen%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+stappen2022}
+\APACinsertmetastar {%
+stappen2022}%
+\begin{APACrefauthors}%
+Stappen, L.%
+, Baird, A.%
+, Lienhart, M.%
+, B{\"a}tz, A.%
+\BCBL {} Schuller, B.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Estimation of Online Video User Engagement From
+  Features of Time- and Value-Continuous, Dimensional Emotions} {An estimation
+  of online video user engagement from features of time- and value-continuous,
+  dimensional emotions}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Frontiers in Computer Science}{4}{}{773154,}
+\newblock
+\begin{APACrefDOI} \doi{10.3389/fcomp.2022.773154} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Teerapittayanon%
+, McDanel%
+\BCBL {}\ \BBA {} Kung%
+}{%
+Teerapittayanon%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2016}}%
+}]{%
+teerapittayanon2016}
+\APACinsertmetastar {%
+teerapittayanon2016}%
+\begin{APACrefauthors}%
+Teerapittayanon, S.%
+, McDanel, B.%
+\BCBL {} Kung, H.T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{BranchyNet}: Fast inference via early exiting from deep
+  neural networks} {{BranchyNet}: Fast inference via early exiting from deep
+  neural networks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {2016 23rd International Conference on Pattern Recognition
+  (ICPR)} {2016 23rd international conference on pattern recognition (icpr)}\
+  (\BPGS\ 2464--2469).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Thiemann%
+, Ito%
+\BCBL {}\ \BBA {} Vincent%
+}{%
+Thiemann%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2013}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+demanddata}
+\APACinsertmetastar {%
+demanddata}%
+\begin{APACrefauthors}%
+Thiemann, J.%
+, Ito, N.%
+\BCBL {} Vincent, E.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2013{\protect \BCnt {1}}}{}{}.
+\newblock
+\APACrefbtitle {{DEMAND}: A collection of multi-channel recordings of acoustic
+  noise in diverse environments [Data set].} {{DEMAND}: A collection of
+  multi-channel recordings of acoustic noise in diverse environments [data
+  set].}
+\newblock
+\APAChowpublished {Zenodo}.
+\newblock
+\begin{APACrefURL} {https://doi.org/10.5281/zenodo.1227121} \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Thiemann%
+, Ito%
+\BCBL {}\ \BBA {} Vincent%
+}{%
+Thiemann%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2013}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+thiemann2013}
+\APACinsertmetastar {%
+thiemann2013}%
+\begin{APACrefauthors}%
+Thiemann, J.%
+, Ito, N.%
+\BCBL {} Vincent, E.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2013{\protect \BCnt {2}}}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The Diverse Environments Multi-channel Acoustic Noise
+  Database ({DEMAND}): A database of multichannel environmental noise
+  recordings} {The diverse environments multi-channel acoustic noise database
+  ({DEMAND}): A database of multichannel environmental noise
+  recordings}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Proceedings of Meetings on Acoustics}{19}{}{035081,}
+\newblock
+\begin{APACrefDOI} \doi{10.1121/1.4799597} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tsai%
+\ \protect \BOthers {.}}{%
+Tsai%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+tsai2019}
+\APACinsertmetastar {%
+tsai2019}%
+\begin{APACrefauthors}%
+Tsai, Y\BHBI H.H.%
+, Bai, S.%
+, Liang, P.P.%
+, Kolter, J.Z.%
+, Morency, L\BHBI P.%
+\BCBL {} Salakhutdinov, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Multimodal Transformer for Unaligned Multimodal Language
+  Sequences} {Multimodal transformer for unaligned multimodal language
+  sequences}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 57th Annual Meeting of the Association for
+  Computational Linguistics} {Proceedings of the 57th annual meeting of the
+  association for computational linguistics}\ (\BPGS\ 6558--6569).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tzirakis%
+, Trigeorgis%
+, Nicolaou%
+, Schuller%
+\BCBL {}\ \BBA {} Zafeiriou%
+}{%
+Tzirakis%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+tzirakis2017}
+\APACinsertmetastar {%
+tzirakis2017}%
+\begin{APACrefauthors}%
+Tzirakis, P.%
+, Trigeorgis, G.%
+, Nicolaou, M.A.%
+, Schuller, B.W.%
+\BCBL {} Zafeiriou, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {End-to-End Multimodal Emotion Recognition Using Deep
+  Neural Networks} {End-to-end multimodal emotion recognition using deep neural
+  networks}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Journal of Selected Topics in Signal
+  Processing}{11}{8}{1301--1309,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/JSTSP.2017.2764438} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Venable%
+, Pries-Heje%
+\BCBL {}\ \BBA {} Baskerville%
+}{%
+Venable%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2016}}%
+}]{%
+venable2016}
+\APACinsertmetastar {%
+venable2016}%
+\begin{APACrefauthors}%
+Venable, J.%
+, Pries-Heje, J.%
+\BCBL {} Baskerville, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{FEDS}: a Framework for Evaluation in Design Science
+  Research} {{FEDS}: a framework for evaluation in design science
+  research}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{European Journal of Information
+  Systems}{25}{1}{77--89,}
+\newblock
+\begin{APACrefDOI} \doi{10.1057/ejis.2014.36} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Viola%
+\ \BBA {} Jones%
+}{%
+Viola%
+\ \BBA {} Jones%
+}{%
+{\protect \APACyear {2001}}%
+}]{%
+viola2001}
+\APACinsertmetastar {%
+viola2001}%
+\begin{APACrefauthors}%
+Viola, P.%
+\BCBT {}\ \BBA {} Jones, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2001}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Rapid object detection using a boosted cascade of simple
+  features} {Rapid object detection using a boosted cascade of simple
+  features}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2001 IEEE Computer Society Conference on
+  Computer Vision and Pattern Recognition} {Proceedings of the 2001 ieee
+  computer society conference on computer vision and pattern recognition}\
+  (\BVOL~1, \BPGS\ I-511--I-518).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wagner%
+\ \protect \BOthers {.}}{%
+Wagner%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+wagner2023}
+\APACinsertmetastar {%
+wagner2023}%
+\begin{APACrefauthors}%
+Wagner, J.%
+, Triantafyllopoulos, A.%
+, Wierstorf, H.%
+, Schmitt, M.%
+, Burkhardt, F.%
+, Eyben, F.%
+\BCBL {} Schuller, B.W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Dawn of the Transformer Era in Speech Emotion
+  Recognition: Closing the Valence Gap} {Dawn of the transformer era in speech
+  emotion recognition: Closing the valence gap}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}{45}{9}{10745--10759,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TPAMI.2023.3263585} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+R.Y.~Wang%
+\ \BBA {} Strong%
+}{%
+R.Y.~Wang%
+\ \BBA {} Strong%
+}{%
+{\protect \APACyear {1996}}%
+}]{%
+wang1996}
+\APACinsertmetastar {%
+wang1996}%
+\begin{APACrefauthors}%
+Wang, R.Y.%
+\BCBT {}\ \BBA {} Strong, D.M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1996}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Beyond Accuracy: What Data Quality Means to Data
+  Consumers} {Beyond accuracy: What data quality means to data
+  consumers}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Management Information
+  Systems}{12}{4}{5--33,}
+\newblock
+\begin{APACrefDOI} \doi{10.1080/07421222.1996.11518099} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+W.~Wang%
+, Tran%
+\BCBL {}\ \BBA {} Feiszli%
+}{%
+W.~Wang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+wang2020}
+\APACinsertmetastar {%
+wang2020}%
+\begin{APACrefauthors}%
+Wang, W.%
+, Tran, D.%
+\BCBL {} Feiszli, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {What Makes Training Multi-Modal Classification Networks
+  Hard?} {What makes training multi-modal classification networks hard?}{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition} {Proceedings of the ieee/cvf conference on computer
+  vision and pattern recognition}\ (\BPGS\ 12692--12702).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wiegand%
+, Sullivan%
+, Bjontegaard%
+\BCBL {}\ \BBA {} Luthra%
+}{%
+Wiegand%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2003}}%
+}]{%
+wiegand2003}
+\APACinsertmetastar {%
+wiegand2003}%
+\begin{APACrefauthors}%
+Wiegand, T.%
+, Sullivan, G.J.%
+, Bjontegaard, G.%
+\BCBL {} Luthra, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2003}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Overview of the {H.264/AVC} video coding standard}
+  {Overview of the {H.264/AVC} video coding standard}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Circuits and Systems for Video
+  Technology}{13}{7}{560--576,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TCSVT.2003.815165} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wilcoxon%
+}{%
+Wilcoxon%
+}{%
+{\protect \APACyear {1945}}%
+}]{%
+wilcoxon1945}
+\APACinsertmetastar {%
+wilcoxon1945}%
+\begin{APACrefauthors}%
+Wilcoxon, F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1945}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Individual Comparisons by Ranking Methods} {Individual
+  comparisons by ranking methods}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Biometrics Bulletin}{1}{6}{80--83,}
+\newblock
+\begin{APACrefDOI} \doi{10.2307/3001968} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wu%
+, Peng%
+\BCBL {}\ \BBA {} Yu%
+}{%
+Wu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+wu2023yunet}
+\APACinsertmetastar {%
+wu2023yunet}%
+\begin{APACrefauthors}%
+Wu, W.%
+, Peng, H.%
+\BCBL {} Yu, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{YuNet}: A Tiny Millisecond-level Face Detector}
+  {{YuNet}: A tiny millisecond-level face detector}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Machine Intelligence Research}{20}{5}{656--665,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11633-023-1423-y} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Xu%
+, White%
+, Kalkan%
+\BCBL {}\ \BBA {} Gunes%
+}{%
+Xu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+xu2020}
+\APACinsertmetastar {%
+xu2020}%
+\begin{APACrefauthors}%
+Xu, T.%
+, White, J.%
+, Kalkan, S.%
+\BCBL {} Gunes, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Investigating Bias and Fairness in Facial Expression
+  Recognition} {Investigating bias and fairness in facial expression
+  recognition}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Computer Vision -- ECCV 2020 Workshops} {Computer vision --
+  eccv 2020 workshops}\ (\BVOL\ 12540, \BPGS\ 506--523).
+\newblock
+\APACaddressPublisher{}{Springer}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Yin%
+, Bond%
+\BCBL {}\ \BBA {} Zhang%
+}{%
+Yin%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2014}}%
+}]{%
+yin2014}
+\APACinsertmetastar {%
+yin2014}%
+\begin{APACrefauthors}%
+Yin, D.%
+, Bond, S.D.%
+\BCBL {} Zhang, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2014}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Anxious or Angry? Effects of Discrete Emotions on the
+  Perceived Helpfulness of Online Reviews} {Anxious or angry? effects of
+  discrete emotions on the perceived helpfulness of online reviews}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{MIS Quarterly}{38}{2}{539--560,}
+\newblock
+\begin{APACrefDOI} \doi{10.25300/MISQ/2014/38.2.10} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zadeh%
+, Chen%
+, Poria%
+, Cambria%
+\BCBL {}\ \BBA {} Morency%
+}{%
+Zadeh%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+zadeh2017}
+\APACinsertmetastar {%
+zadeh2017}%
+\begin{APACrefauthors}%
+Zadeh, A.%
+, Chen, M.%
+, Poria, S.%
+, Cambria, E.%
+\BCBL {} Morency, L\BHBI P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Tensor Fusion Network for Multimodal Sentiment Analysis}
+  {Tensor fusion network for multimodal sentiment analysis}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2017 Conference on Empirical Methods in
+  Natural Language Processing} {Proceedings of the 2017 conference on empirical
+  methods in natural language processing}\ (\BPGS\ 1103--1114).
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}

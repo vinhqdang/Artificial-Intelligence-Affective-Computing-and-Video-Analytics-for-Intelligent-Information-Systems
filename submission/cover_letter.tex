@@ -1,0 +1,26 @@
+\documentclass[11pt]{letter}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{xurl}
+\signature{Quang-Vinh Dang\\British University Vietnam, Hung Yen, Vietnam\\vinh.dq4@buv.edu.vn\\ORCID: 0000-0002-3877-8024}
+\address{Quang-Vinh Dang\\British University Vietnam\\Hung Yen, Vietnam\\vinh.dq4@buv.edu.vn}
+\begin{document}
+\begin{letter}{Guest Editors\\Special Issue ``AI, Affective Computing and Video Analytics for Intelligent Information Systems''\\Information Systems Frontiers}
+\opening{Dear Guest Editors,}
+
+I am pleased to submit the manuscript ``Cost-Aware and Drift-Aware Multimodal Affect Recognition for Streaming Video Information Systems: A Design Science Study'' for consideration in the special issue on AI, Affective Computing and Video Analytics for Intelligent Information Systems.
+
+Organisations increasingly derive emotion estimates from live video in contact centres, tele-health and customer analytics. The manuscript addresses three problems that benchmark accuracy does not capture once such a component runs on a stream: compute cost, silent degradation of the audio or video channel, and accountability. Following design science research, it develops and evaluates a multimodal affect recognition artifact over six build-and-evaluate cycles, on two acted corpora and on spontaneous speech from online videos, always with unseen speakers or videos.
+
+The main findings are as follows. Late fusion of speech and visual foundation-model features is substantially more accurate than any single modality, and a cascade that runs the speech model first cuts processing cost by 38--48\%. Under audio noise, models trained on clean data become more confident as their accuracy falls, which silently disables both the cascade and confidence-based drift detection. Label-free monitors of signal quality detect these degradations without labels and attribute them to the affected channel, but their sensitivity depends on how varied the reference data are, and their alarms should drive gating only for shifts outside the models' training envelope. The evaluation is condensed into six design principles for affective video information systems.
+
+The manuscript fits the special issue because it joins affective computing and video analytics with IS concerns of cost, information quality and accountability, and it reports the evaluation in a fully reproducible form. All code and result tables are publicly available, and only public corpora were used.
+
+I confirm that the manuscript is original, has not been published before and is not under consideration for publication elsewhere. It contains no material that has been published previously. I am the sole author and have approved the submission. No funding was received and there are no competing interests.
+
+Thank you for considering this submission.
+
+\closing{Sincerely,}
+\end{letter}
+\end{document}

@@ -60,7 +60,7 @@ Figure~\ref{fig:cascades} plots accuracy against mean cost for cascades with dif
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.62\textwidth]{figures/cascade_orders.pdf}
-\caption{Accuracy against mean CPU cost per clip for confidence-gated cascades with different first stages $S$, each escalating to F-all. Curves sweep the escalation rate. Stars mark the operating points chosen on training data only.}\label{fig:cascades}
+\caption{Accuracy against mean CPU cost per clip for confidence-gated cascades with different first stages $S$, each escalating to F-all. Curves sweep the escalation rate. Stars mark the operating points chosen on training data only}\label{fig:cascades}
 \end{figure}
 
 Table~\ref{tab:orders} gives the operating points fixed on training data. All cascades lose between 1.1 and 2.6 points of accuracy relative to F-all on the test people, more than the one-point tolerance targeted on training data. Thresholds tuned on one set of people did not carry over exactly to new people. The A1-first cascade escalates 37\% of clips and saves 47.9\% of compute at a loss of 2.6 points (80.0\% vs 82.6\%; Holm-adjusted $p=0.038$). The A0+A1 cascade saves 34.7\% at a loss of 1.4 points that is not significant after correction. The Cycle~1 design (A0+V0) saves only 18.0\%. On the test sweep, the A1-first cascade reaches 82\% accuracy at 1.43\,s per clip, 29\% cheaper than F-all. This value is chosen on the test data and is therefore optimistic. To check that the choice of first stage does not depend on test data, we repeated the selection inside each outer fold. Each candidate's operating point and mean cost were estimated on out-of-fold training predictions, and the cheapest candidate was chosen. A1 was chosen in all six folds, so the nested procedure reproduces the A1 row of Table~\ref{tab:orders}. In every fold, test accuracy was again below that of F-all.
@@ -113,7 +113,7 @@ The confidence column of Table~\ref{tab:robust} shows the main result of Cycle~1
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.55\textwidth]{figures/drift_stream.pdf}
-\caption{A silent failure. Rolling mean of stage-1 confidence on a stream of 240 clean clips followed by 240 clips with 0\,dB audio noise (fold 1, seed 0). Accuracy collapses after the change point while confidence rises. A one-sided Page--Hinkley test that watches for falling confidence stays silent. A two-sided ADWIN detector fires only after the confidence jump has persisted for several dozen clips.}\label{fig:silent}
+\caption{A silent failure. Rolling mean of stage-1 confidence on a stream of 240 clean clips followed by 240 clips with 0\,dB audio noise (fold 1, seed 0). Accuracy collapses after the change point while confidence rises. A one-sided Page--Hinkley test that watches for falling confidence stays silent. A two-sided ADWIN detector fires only after the confidence jump has persisted for several dozen clips}\label{fig:silent}
 \end{figure}
 
 This failure carries over to label-free drift monitoring (Table~\ref{tab:drift}). A Page--Hinkley test that looks for falling confidence, the usual alarm for a model in trouble, did not detect any of the audio-only noise conditions. It detected only 35\% of the compressed and 72\% of the blurred streams. A two-sided ADWIN detector on confidence noticed the jump at 0\,dB but detected only 17\% of the 20\,dB streams and none of the visual degradations. In those conditions the cheap stage's confidence changes too little to separate from normal variation. Confidence also gives no hint of which channel is at fault.
@@ -145,7 +145,7 @@ snr0+lowlight & 0.00 & 0.88 & 79 (79--111) & 1.00 & 15 (15--15) & 1.00 \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/monitor_scores.pdf}
-\caption{Scores of the label-free input monitors on held-out actors (log of normalised Mahalanobis distance; 0 is the per-clip threshold). Percentages give the share of clips above the threshold. Each monitor's score shifts under every impairment of its channel. Under moderate degradation most clips stay below the per-clip threshold, but the shift in the mean is easy to detect at stream level.}\label{fig:monitors}
+\caption{Scores of the label-free input monitors on held-out actors (log of normalised Mahalanobis distance; 0 is the per-clip threshold). Percentages give the share of clips above the threshold. Each monitor's score shifts under every impairment of its channel. Under moderate degradation most clips stay below the per-clip threshold, but the shift in the mean is easy to detect at stream level}\label{fig:monitors}
 \end{figure}
 
 \subsection{From monitoring to action: gating (RQ4, Cycles 2 and 3)}
@@ -178,7 +178,7 @@ Figure~\ref{fig:slg} shows the policy on streams that degrade and then recover. 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/slg_stream.pdf}
-\caption{Stream-level gating on streams that degrade and recover (160 clean, 160 degraded, 160 clean clips; fold 1, seed 0). Upper panels: standardised input-monitor scores per channel (rolling mean) with the true degraded interval shaded and the gating decisions marked. Lower panels: rolling accuracy of plain fusion and stream-level gating. Left: 10\,dB audio noise. Right: video compression.}\label{fig:slg}
+\caption{Stream-level gating on streams that degrade and recover (160 clean, 160 degraded, 160 clean clips; fold 1, seed 0). Upper panels: standardised input-monitor scores per channel (rolling mean) with the true degraded interval shaded and the gating decisions marked. Lower panels: rolling accuracy of plain fusion and stream-level gating. Left: 10\,dB audio noise. Right: video compression}\label{fig:slg}
 \end{figure}
 
 \subsection{Robust training and envelope-aware gating (Cycle 4)}
@@ -211,7 +211,7 @@ MCT changes the role of gating. With MCT models, gating driven by the clean-fit 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/envelope.pdf}
-\caption{Accuracy on the degraded part of the simulated streams for clean-trained and multi-condition-trained (MCT) models, with and without stream-level gating.}\label{fig:envelope}
+\caption{Accuracy on the degraded part of the simulated streams for clean-trained and multi-condition-trained (MCT) models, with and without stream-level gating}\label{fig:envelope}
 \end{figure}
 
 \subsection{End-to-end evaluation of the integrated artifact}
@@ -239,7 +239,7 @@ Integrated IS-B & 0.811 & 1.59 & 0.596 & 1.59 & 0.709 & 1.16 \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/integrated.pdf}
-\caption{End-to-end evaluation. Left: accuracy against mean CPU cost per clip on clean streams. Right: accuracy on the degraded part of the streams for each condition.}\label{fig:integrated}
+\caption{End-to-end evaluation. Left: accuracy against mean CPU cost per clip on clean streams. Right: accuracy on the degraded part of the streams for each condition}\label{fig:integrated}
 \end{figure}
 
 On clean streams IS-B cost 1.59\,s per clip, 21\% less than F-all, at 81.1\% accuracy. Under audio noise it kept the robustness of stream-level gating (59.6\% at 10\,dB and 59.0\% at 0\,dB, against 37.0\% and 17.8\% for F-all; Holm-adjusted $p<10^{-4}$). The cheaper IS-A cost 1.32\,s per clip (34\% less than F-all) and behaved like IS-B under audio noise. It failed in one respect. Because the visual monitor saw few clips, single-channel visual degradations were detected later (median 44--71 clips instead of 16--48). After video returned to clean, the visual channel was never re-enabled within the 160-clip recovery window. Accuracy on that final clean segment was 71\% instead of 78--79\% for IS-B. Monitoring has its own cost. A monitor that sees too little of a channel can detect a degradation but miss the moment it ends. The 48\% saving of the unmonitored A1-first cascade (80.0\% accuracy) is therefore an upper bound. With reliable monitoring of both channels, the integrated IS-B saves about 21\% (81.1\% accuracy). On speaker-blocked clean streams the integrated variants lost about 3 points (IS-A 77.7\%, IS-B 78.1\%) because of the alarms on speaker changes, and they abstained on fewer than 0.5\% of clips.
@@ -272,7 +272,7 @@ Late fusion makes each decision decomposable into modality contributions (DR5). 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.55\textwidth]{figures/attribution.pdf}
-\caption{Modality attribution for F-all: mean share of the evidence for the predicted class that comes from the audio models (A0+A1) and from the visual models (V0+V1), by true emotion.}\label{fig:attr}
+\caption{Modality attribution for F-all: mean share of the evidence for the predicted class that comes from the audio models (A0+A1) and from the visual models (V0+V1), by true emotion}\label{fig:attr}
 \end{figure}
 
 \subsection{Confirmatory evaluation and quality-descriptor monitors (Cycle 5)}\label{sec:cycle5}
@@ -308,7 +308,7 @@ snr0+lowlight & 0.166 (0.752) & 0.420 (0.352) & 0.305 (0.386) & 0.448 (0.224) \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.6\textwidth]{figures/ext_realistic.pdf}
-\caption{F-all accuracy under the realistic degradations for clean-trained and multi-condition-trained models, with 95\% cluster-bootstrap intervals.}\label{fig:realistic}
+\caption{F-all accuracy under the realistic degradations for clean-trained and multi-condition-trained models, with 95\% cluster-bootstrap intervals}\label{fig:realistic}
 \end{figure}
 
 \paragraph{Cross-corpus shift.} A change of corpus was the most damaging shift in the study (Table~\ref{tab:cross}, Fig.~\ref{fig:crosscorpus}). Six-class F-all reached 85.8\% within RAVDESS and 79.6\% within CREMA-D. Trained on RAVDESS and tested on CREMA-D it reached 40.6\%, and trained on CREMA-D and tested on RAVDESS 54.9\%. Fusion did not help across corpora: in the CREMA-D-to-RAVDESS direction, CLIP alone (63.5\%) was better than F-all. The fused model's confidence stayed high (0.80 and 0.77), so its ECE rose from about 0.02 to 0.40 and 0.22. Multi-condition training improved F-all across corpora (54.8\% and 60.5\%), which suggests that part of the gap is a channel difference between the recordings. The input monitors noticed the change. Content monitors fitted on RAVDESS flagged 66\% (audio) and 70\% (visual) of clean CREMA-D clips at the per-clip threshold, against about 1\% of held-out RAVDESS clips. The visual quality-descriptor monitor flagged all target clips in both directions, reflecting the different cameras and resolutions. Fitted on RAVDESS, the audio QD monitor flagged only 4\% of CREMA-D clips. Fitted on CREMA-D, the audio content monitor did not distinguish RAVDESS audio (1\% flagged), while the audio quality-descriptor monitor flagged all of it. In every stream that switched from the source to the target corpus, ADWIN raised an alarm and never before the switch. The median delay was 15 clips, except for the audio content monitor fitted on CREMA-D (47 clips).
@@ -342,7 +342,7 @@ RAVDESS $\rightarrow$ CREMA-D & A1 & 0.427 [0.405, 0.451] & 0.67 & 0.238 \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.6\textwidth]{figures/ext_crosscorpus.pdf}
-\caption{Six-class accuracy on clean data within each corpus and across corpora, for models trained on clean data and with multi-condition training. Dashed line: chance.}\label{fig:crosscorpus}
+\caption{Six-class accuracy on clean data within each corpus and across corpora, for models trained on clean data and with multi-condition training. Dashed line: chance}\label{fig:crosscorpus}
 \end{figure}
 
 \paragraph{Monitor variants.} Table~\ref{tab:monitors} compares the monitor variants. On the clean-then-degraded streams (S1), the quality-descriptor (QD) monitors detected every condition on both corpora, typically 16 clips after onset, and attributed each single-channel degradation to the right channel. The content monitors detected H.264 coding in only 48\% of RAVDESS streams and street noise in none of the CREMA-D streams, and they were slower for blur on RAVDESS and for low light, H.264 and cafeteria noise on CREMA-D (median 48 clips). On speaker-blocked clean streams (S4), the QD monitors raised fewer false marks: 12.5\% of RAVDESS streams and 35.0\% of CREMA-D streams had at least one, against 68.3\% and 60.7\% for the content monitors. The reduction was large on RAVDESS and moderate on CREMA-D. (For RAVDESS, the earlier analysis of the same streams reported 69\% and 1.9 marks per 1000 clips. The Cycle~5 re-implementation counts marks slightly differently.) With a degradation starting mid-stream (S5), the QD monitors detected 98.1\% and 97.2\% of degradations against 93.2\% and 86.9\%, with 0.16 and 0.57 false marks per 1000 clips against 1.28 and 1.00. The pre-specified rule therefore selected the QD monitor on RAVDESS, and the choice held on CREMA-D.
@@ -371,7 +371,7 @@ CREMA-D & Content (A0, V0) & 0.883 & 0.869 & 22 & 1.41 & 0.607 \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.55\textwidth]{figures/ext_monitors.pdf}
-\caption{Detection rate on streams that degrade within speaker-blocked sessions (S5) against false marks per 1000 clips on speaker-blocked clean streams (S4). Upper left is better. QD+SPK coincides with QD.}\label{fig:monitors-ext}
+\caption{Detection rate on streams that degrade within speaker-blocked sessions (S5) against false marks per 1000 clips on speaker-blocked clean streams (S4). Upper left is better. QD+SPK coincides with QD}\label{fig:monitors-ext}
 \end{figure}
 
 \paragraph{Gating with quality-descriptor monitors.} Table~\ref{tab:gating-ext} repeats the gating analysis of Cycles~3 and~4 with the QD monitors on both corpora. For clean-trained models, stream-level gating again recovered most of the accuracy lost to noise (snr10: 37.0\% to 60.6\% on RAVDESS and 35.1\% to 60.2\% on CREMA-D), and it now also helped under the realistic noises (cafe5: 43.6\% to 61.0\% and 48.5\% to 61.2\%). It cost about 6 points under H.264 coding, because the monitor correctly detected a change that the models tolerated, and it then dropped a channel that was still useful. On speaker-blocked clean streams it gated 4.8\% (RAVDESS) and 13.9\% (CREMA-D) of clips and lost 1.1 and 2.0 points. For multi-condition-trained models, envelope-aware gating left the degradations inside the training envelope untouched and helped under cafeteria noise (+5.3 and +7.5 points), but it hurt under street noise ($-$6.2 and $-$8.4 points), where the audio models still added information although the noise lay outside their training envelope: the fused multi-condition model reached 68.3\% and 71.6\%, and dropping audio left 62.1\% and 63.2\%. A monitor that measures how far an input lies from the training data says that the input is new, not that the model fails on it.
@@ -441,11 +441,11 @@ snr0+lowlight & 0.292 & 0.595 & 0.406 & 0.420 & 0.381 & 1.00 & 0.31 \\
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.62\textwidth]{figures/ext_mosei.pdf}
-\caption{CMU-MOSEI. Upper panel: F-all accuracy by condition for clean training and multi-condition training (MCT), with 95\% cluster-bootstrap intervals over videos; dotted line: chance. Lower panel: mean detection rate on S5 streams against false marks per 1000 clips on clean control streams (S4) for the two monitor variants.}\label{fig:mosei}
+\caption{CMU-MOSEI. Upper panel: F-all accuracy by condition for clean training and multi-condition training (MCT), with 95\% cluster-bootstrap intervals over videos; dotted line: chance. Lower panel: mean detection rate on S5 streams against false marks per 1000 clips on clean control streams (S4) for the two monitor variants}\label{fig:mosei}
 \end{figure}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.5\textwidth]{figures/ext_crosscorpus_mosei.pdf}
-\caption{Four-class accuracy on clean data within and across corpora: models tested on CMU-MOSEI (top), and models trained on CMU-MOSEI and tested on RAVDESS (middle) and CREMA-D (bottom). Dotted line: chance.}\label{fig:crosscorpus-mosei}
+\caption{Four-class accuracy on clean data within and across corpora: models tested on CMU-MOSEI (top), and models trained on CMU-MOSEI and tested on RAVDESS (middle) and CREMA-D (bottom). Dotted line: chance}\label{fig:crosscorpus-mosei}
 \end{figure}

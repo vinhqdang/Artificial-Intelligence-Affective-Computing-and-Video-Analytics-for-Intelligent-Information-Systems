@@ -73,3 +73,7 @@ cd manuscript && pdflatex manuscript && bibtex manuscript && pdflatex manuscript
 
 Feature extraction takes about two hours on four CPU cores, and the Cycle 5 extraction about four more hours, and the Cycle 6 extraction about seven hours; all evaluation scripts together run in about twenty minutes.
 All random processes are seeded (seed 2026).
+
+## Submission package
+
+`submission/` holds the files for Editorial Manager: a flat LaTeX source (`manuscript.tex` with all sections inlined, figures `Fig2.pdf`–`Fig15.pdf`, `references.bib`, `manuscript.bbl`, the Springer Nature class `sn-jnl.cls` and the APA style `sn-apacite.bst`), the same files zipped as `isf_submission_source.zip`, the compiled `manuscript.pdf` and the cover letter. Figure 1 is drawn with TikZ inside the source.
