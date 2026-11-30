@@ -1424,6 +1424,8 @@ def main():
             out = Parallel(n_jobs=CFG.n_jobs)(delayed(x4_worker)(pk, k, mon, CFG.seeds, LPS, scen)
                                               for k in range(len(pk.folds_full)))
             df = pd.DataFrame([r for rows in out for r in rows])
+            sf = "ext_mosei_x4_streams.csv.gz" if n == "mosei" else f"ext_x4_streams_{n}.csv.gz"
+            df.to_csv(CFG.res / sf, index=False, compression="gzip")
             agg = aggregate_x4(df, n)
             save_rows(agg, out_name(n, "ext_x4_gating.csv"), ["corpus"])
             info = dict(monitor=mon, streams_per_variant=int((df.variant == VARIANTS[0][0]).sum()),

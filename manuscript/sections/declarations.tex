@@ -13,7 +13,7 @@ The author has no competing interests to declare that are relevant to the conten
 This study used only the publicly available RAVDESS \citep{livingstone2018} and CREMA-D \citep{cao2014} corpora, which were collected with the informed consent of the participating actors and are distributed for research use, the CMU-MOSEI corpus \citep{zadeh2018}, which consists of videos posted publicly online and is distributed for research, and the DEMAND noise corpus \citep{thiemann2013}, which contains no speech. No new data were collected from human participants.
 
 \bmhead{Data availability}
-The RAVDESS corpus \citep{ravdessdata} is available from Zenodo (\url{https://doi.org/10.5281/zenodo.1188976}) under a CC BY-NC-SA 4.0 licence. CREMA-D is available from \url{https://github.com/CheyneyComputerScience/CREMA-D} under the Open Database License, and DEMAND \citep{demanddata} from Zenodo (\url{https://doi.org/10.5281/zenodo.1227121}). CMU-MOSEI and its labels are available through the CMU Multimodal SDK (\url{https://github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK}); the list of the 2346 selected segments and the rule used to select them are part of the released code.
+The RAVDESS corpus \citep{ravdessdata} is available from Zenodo (\url{https://doi.org/10.5281/zenodo.1188976}) under a CC BY-NC-SA 4.0 licence. CREMA-D is available from \url{https://github.com/CheyneyComputerScience/CREMA-D} under the Open Database License, and DEMAND \citep{demanddata} from Zenodo (\url{https://doi.org/10.5281/zenodo.1227121}). CMU-MOSEI and its labels are available through the CMU Multimodal SDK (\url{https://github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK}); the list of the 2346 selected segments (of which 2329 could be retrieved and were used) and the rule used to select them are part of the released code.
 
 \bmhead{Code availability}
 The feature extraction, experiment and analysis code, together with all result tables, is available at \url{https://github.com/vinhqdang/Artificial-Intelligence-Affective-Computing-and-Video-Analytics-for-Intelligent-Information-Systems}.
@@ -57,6 +57,25 @@ video clean & 1.1 & 1.5 & 1.2 & 1.5 \\
 video compress & 11.8 & 79.3 & 0.4 & 0.6 \\
 video lowlight & 86.8 & 16.8 & 0.2 & 1.0 \\
 video h264 & 0.9 & 7.5 & 0.5 & 0.9 \\
+\botrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[ht]
+\setlength{\tabcolsep}{3pt}
+\caption{Uncertainty of the stream-level monitor results of Cycles~5 and~6. Each cell: rate, 95\% Clopper--Pearson interval over streams, and 95\% $t$-interval over folds (6, 7 and 5 folds). Streams of a fold reuse the same clips, so the interval over streams is too narrow and the interval over folds is the more honest one. $^a$One-sided 95\% bound when every fold has a rate of 0 or 1, treating each fold as one observation. S1 and S5: detection rate over all degraded conditions; S4: share of clean streams with a false mark}\label{tab:streamci}
+\centering\scriptsize
+\begin{tabular}{@{}llp{0.24\textwidth}p{0.24\textwidth}p{0.24\textwidth}@{}}
+\toprule
+Corpus & Monitor & S1 detection & S5 detection & S4 streams with false mark \\
+\midrule
+RAVDESS & QD & 1.00 [1.00, 1.00] $\geq$0.61$^a$ & 0.98 [0.97, 0.99] [0.96, 1.00] & 0.12 [0.07, 0.20] [0.00, 0.42] \\
+RAVDESS & CONTENT & 0.95 [0.94, 0.96] [0.91, 1.00] & 0.93 [0.92, 0.94] [0.89, 0.98] & 0.68 [0.59, 0.77] [0.30, 1.00] \\
+CREMA-D & QD & 1.00 [1.00, 1.00] $\geq$0.65$^a$ & 0.97 [0.96, 0.98] [0.96, 0.99] & 0.35 [0.27, 0.44] [0.02, 0.68] \\
+CREMA-D & CONTENT & 0.88 [0.86, 0.90] [0.88, 0.89] & 0.87 [0.85, 0.89] [0.85, 0.88] & 0.61 [0.52, 0.69] [0.46, 0.76] \\
+CMU-MOSEI & QD & 0.54 [0.51, 0.57] [0.50, 0.58] & 0.55 [0.52, 0.58] [0.49, 0.61] & 0.03 [0.01, 0.09] [0.00, 0.11] \\
+CMU-MOSEI & CONTENT & 0.19 [0.17, 0.22] [0.10, 0.29] & 0.23 [0.20, 0.26] [0.17, 0.29] & 0.02 [0.00, 0.07] [0.00, 0.05] \\
 \botrule
 \end{tabular}
 \end{table}
