@@ -1,0 +1,37 @@
+corpus,system,escalation_rate,mean_s,sd_over_repeats,saving_vs_F_all
+cremad,F-all,0.4720,1.5606,0.0685,0.0000
+cremad,"A1-first cascade, no monitoring",0.4720,0.9457,0.0432,0.3941
+cremad,Final design: A1-first cascade + QD monitors on every clip,0.4720,1.1038,0.0519,0.2927
+cremad,component: audio_decode,,0.0550,0.0029,
+cremad,component: A0,,0.0243,0.0034,
+cremad,component: A1,,0.3409,0.0183,
+cremad,component: QD_audio,,0.0022,0.0002,
+cremad,component: video_decode,,0.0376,0.0010,
+cremad,component: face,,0.1737,0.0094,
+cremad,component: QD_video,,0.0444,0.0034,
+cremad,component: V0,,0.0522,0.0048,
+cremad,component: V1,,0.8769,0.0301,
+mosei,F-all,0.4839,2.8768,0.0995,0.0000
+mosei,"A1-first cascade, no monitoring",0.4839,1.7984,0.0575,0.3749
+mosei,Final design: A1-first cascade + QD monitors on every clip,0.4839,2.2337,0.0931,0.2235
+mosei,component: audio_decode,,0.0716,0.0026,
+mosei,component: A0,,0.0390,0.0018,
+mosei,component: A1,,0.7156,0.0161,
+mosei,component: QD_audio,,0.0039,0.0003,
+mosei,component: video_decode,,0.1619,0.0075,
+mosei,component: face,,0.2985,0.0156,
+mosei,component: QD_video,,0.1938,0.0247,
+mosei,component: V0,,0.1007,0.0098,
+mosei,component: V1,,1.4894,0.0474,
+ravdess,F-all,0.3688,2.3765,0.0185,0.0000
+ravdess,"A1-first cascade, no monitoring",0.3688,1.2116,0.0116,0.4902
+ravdess,Final design: A1-first cascade + QD monitors on every clip,0.3688,1.8376,0.0187,0.2268
+ravdess,component: audio_decode,,0.0749,0.0011,
+ravdess,component: A0,,0.0297,0.0003,
+ravdess,component: A1,,0.4562,0.0073,
+ravdess,component: QD_audio,,0.0029,0.0001,
+ravdess,component: video_decode,,0.1746,0.0051,
+ravdess,component: face,,0.2728,0.0026,
+ravdess,component: QD_video,,0.3407,0.0078,
+ravdess,component: V0,,0.0885,0.0025,
+ravdess,component: V1,,1.2799,0.0095,
