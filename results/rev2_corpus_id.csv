@@ -1,0 +1,13 @@
+pair,model,balanced_accuracy,sd
+ravdess vs cremad,A0,1.0000,0.0000
+ravdess vs cremad,A1,1.0000,0.0000
+ravdess vs cremad,V0,1.0000,0.0000
+ravdess vs cremad,V1,1.0000,0.0000
+ravdess vs mosei,A0,0.9984,0.0010
+ravdess vs mosei,A1,0.9998,0.0004
+ravdess vs mosei,V0,1.0000,0.0000
+ravdess vs mosei,V1,1.0000,0.0000
+cremad vs mosei,A0,0.9978,0.0010
+cremad vs mosei,A1,1.0000,0.0000
+cremad vs mosei,V0,0.9996,0.0005
+cremad vs mosei,V1,1.0000,0.0000
