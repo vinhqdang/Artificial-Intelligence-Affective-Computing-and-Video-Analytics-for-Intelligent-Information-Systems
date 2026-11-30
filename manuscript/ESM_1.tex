@@ -1,0 +1,414 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xurl}
+\usepackage[labelfont=bf,labelsep=space]{caption}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\newcommand{\botrule}{\bottomrule}
+\begin{document}
+\begin{center}
+{\large\bfseries Online Resource 1}\\[4pt]
+{\bfseries Cost-Aware and Drift-Aware Multimodal Affect Recognition for Streaming Video Information Systems: A Design Science Study}\\[4pt]
+Information Systems Frontiers\\[2pt]
+Quang-Vinh Dang, British University Vietnam, Hung Yen, Vietnam; vinh.dq4@buv.edu.vn
+\end{center}
+Supplementary figures and tables. Figures and tables are numbered in the order in which the main text cites them.
+\clearpage
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/layer_probe.pdf}
+\caption{Subject-independent accuracy of a logistic-regression probe on each single wav2vec~2.0 layer (clean condition, $C=0.1$). The layer-averaged representation used in the artifact reaches 0.721}\label{fig:layers}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/confusion.pdf}
+\caption{Row-normalised confusion matrix of F-all (late fusion of all four models) on held-out actors, clean condition}\label{fig:confusion}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/cascade_orders.pdf}
+\caption{Accuracy against mean CPU cost per clip for confidence-gated cascades with different first stages $S$, each escalating to F-all. Curves sweep the escalation rate. Stars mark the operating points chosen on training data only}\label{fig:cascades}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/monitor_scores.pdf}
+\caption{Scores of the label-free input monitors on held-out actors (log of normalised Mahalanobis distance; 0 is the per-clip threshold). Percentages give the share of clips above the threshold. Each monitor's score shifts under every impairment of its channel. Under moderate degradation most clips stay below the per-clip threshold, but the shift in the mean is easy to detect at stream level}\label{fig:monitors}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/slg_stream.pdf}
+\caption{Stream-level gating on streams that degrade and recover (160 clean, 160 degraded, 160 clean clips; fold 1, seed 0). Upper panels: standardised input-monitor scores per channel (rolling mean) with the true degraded interval shaded and the gating decisions marked. Lower panels: rolling accuracy of plain fusion and stream-level gating. Left: 10\,dB audio noise. Right: video compression}\label{fig:slg}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/envelope.pdf}
+\caption{Accuracy on the degraded part of the simulated streams for clean-trained and multi-condition-trained (MCT) models, with and without stream-level gating}\label{fig:envelope}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/integrated.pdf}
+\caption{End-to-end evaluation. Left: accuracy against mean CPU cost per clip on clean streams. Right: accuracy on the degraded part of the streams for each condition}\label{fig:integrated}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/attribution.pdf}
+\caption{Modality attribution for F-all: mean share of the evidence for the predicted class that comes from the audio models (A0+A1) and from the visual models (V0+V1), by true emotion}\label{fig:attr}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/ext_realistic.pdf}
+\caption{F-all accuracy under the realistic degradations for clean-trained and multi-condition-trained models, with 95\% cluster-bootstrap intervals}\label{fig:realistic}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/ext_monitors.pdf}
+\caption{Detection rate on streams that degrade within speaker-blocked sessions (S5) against false marks per 1000 clips on speaker-blocked clean streams (S4). Upper left is better. QD+SPK coincides with QD}\label{fig:monitors-ext}
+\end{figure}
+
+\begin{table}[ht]
+\setlength{\tabcolsep}{3pt}
+\caption{Uncertainty of the stream-level monitor results of Cycles~5 and~6. Each cell: rate, 95\% Clopper--Pearson interval over streams, and 95\% $t$-interval over folds (6, 7 and 5 folds). Streams of a fold reuse the same clips, so the interval over streams is too narrow and the interval over folds is the more honest one. $^a$One-sided 95\% bound when every fold has a rate of 0 or 1, treating each fold as one observation. S1 and S5: detection rate over all degraded conditions; S4: share of clean streams with a false mark}\label{tab:streamci}
+\centering\scriptsize
+\begin{tabular}{@{}llp{0.24\textwidth}p{0.24\textwidth}p{0.24\textwidth}@{}}
+\toprule
+Corpus & Monitor & S1 detection & S5 detection & S4 streams with false mark \\
+\midrule
+RAVDESS & QD & 1.00 [1.00, 1.00] $\geq$0.61$^a$ & 0.98 [0.97, 0.99] [0.96, 1.00] & 0.12 [0.07, 0.20] [0.00, 0.42] \\
+RAVDESS & CONTENT & 0.95 [0.94, 0.96] [0.91, 1.00] & 0.93 [0.92, 0.94] [0.89, 0.98] & 0.68 [0.59, 0.77] [0.30, 1.00] \\
+CREMA-D & QD & 1.00 [1.00, 1.00] $\geq$0.65$^a$ & 0.97 [0.96, 0.98] [0.96, 0.99] & 0.35 [0.27, 0.44] [0.02, 0.68] \\
+CREMA-D & CONTENT & 0.88 [0.86, 0.90] [0.88, 0.89] & 0.87 [0.85, 0.89] [0.85, 0.88] & 0.61 [0.52, 0.69] [0.46, 0.76] \\
+CMU-MOSEI & QD & 0.54 [0.51, 0.57] [0.50, 0.58] & 0.55 [0.52, 0.58] [0.49, 0.61] & 0.03 [0.01, 0.09] [0.00, 0.11] \\
+CMU-MOSEI & CONTENT & 0.19 [0.17, 0.22] [0.10, 0.29] & 0.23 [0.20, 0.26] [0.17, 0.29] & 0.02 [0.00, 0.07] [0.00, 0.05] \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Per-clip diagnostic of the silent failure. Uncalibrated logistic regression ($C=0.01$) fitted per fold on clean training clips. Each cell: median Mahalanobis distance of the standardised input to the training data (Ledoit--Wolf, 50 principal components) / mean spread of the centred logits / mean confidence / accuracy. Last column: Spearman correlation across clips and conditions between distance and logit spread / between distance and confidence}\label{tab:mechanism}
+\centering\scriptsize
+\begin{tabular}{@{}llp{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}l@{}}
+\toprule
+Corpus & Model & Clean & snr10 & snr0 & $\rho$ \\
+\midrule
+RAVDESS & A0 & 6.23 / 4.30 / 0.48 / 0.48 & 12.96 / 9.67 / 0.86 / 0.16 & 15.38 / 12.13 / 0.95 / 0.14 & 0.92 / 0.71 \\
+RAVDESS & A1 & 6.61 / 7.12 / 0.70 / 0.72 & 21.55 / 7.85 / 0.70 / 0.33 & 26.12 / 9.75 / 0.80 / 0.17 & 0.49 / 0.28 \\
+CREMA-D & A0 & 6.31 / 3.92 / 0.54 / 0.53 & 12.89 / 10.78 / 0.77 / 0.22 & 15.87 / 14.03 / 0.79 / 0.20 & 0.93 / 0.51 \\
+CREMA-D & A1 & 6.68 / 5.50 / 0.72 / 0.71 & 14.46 / 7.69 / 0.74 / 0.21 & 21.68 / 12.12 / 0.85 / 0.17 & 0.83 / 0.31 \\
+CMU-MOSEI & A0 & 5.98 / 1.57 / 0.51 / 0.44 & 6.72 / 2.05 / 0.66 / 0.31 & 8.16 / 2.10 / 0.70 / 0.28 & 0.37 / 0.38 \\
+CMU-MOSEI & A1 & 6.33 / 2.31 / 0.60 / 0.50 & 10.48 / 2.96 / 0.66 / 0.36 & 13.83 / 3.51 / 0.74 / 0.29 & 0.46 / 0.34 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% tab:ssl2 added later
+
+\begin{table}[ht]
+\caption{Detection rates of output-based health signals of the cheap stage (F-cheap, clean training) on clean-then-degraded streams, with ADWIN and a two-sided Page--Hinkley test (PH). Last row per corpus: false alarms per 1000 clean clips before the change}\label{tab:health}
+\centering\scriptsize
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Corpus & Condition & \multicolumn{2}{c}{Confidence} & \multicolumn{2}{c}{Entropy} & \multicolumn{2}{c}{Margin} \\
+ & & ADWIN & PH & ADWIN & PH & ADWIN & PH \\
+\midrule
+RAVDESS & snr20 & 0.17 & 0.98 & 0.21 & 0.99 & 0.17 & 0.96 \\
+RAVDESS & snr10 & 0.82 & 0.99 & 1.00 & 1.00 & 0.68 & 1.00 \\
+RAVDESS & snr0 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.97 \\
+RAVDESS & cafe5 & 0.00 & 0.98 & 0.85 & 0.99 & 0.00 & 0.95 \\
+RAVDESS & street5 & 0.49 & 0.98 & 0.82 & 0.97 & 0.43 & 0.98 \\
+RAVDESS & compress & 0.00 & 0.63 & 0.00 & 0.50 & 0.00 & 0.93 \\
+RAVDESS & lowlight & 0.00 & 0.65 & 0.02 & 0.76 & 0.00 & 0.72 \\
+RAVDESS & blur & 0.00 & 0.68 & 0.00 & 0.79 & 0.00 & 0.77 \\
+RAVDESS & h264 & 0.00 & 0.54 & 0.00 & 0.66 & 0.00 & 0.87 \\
+RAVDESS & snr10+compress & 0.12 & 1.00 & 0.86 & 0.98 & 0.00 & 0.92 \\
+RAVDESS & snr0+lowlight & 1.00 & 1.00 & 1.00 & 0.97 & 0.74 & 1.00 \\
+RAVDESS & false alarms/1000 & 0.00 & 0.89 & 0.00 & 1.05 & 0.00 & 3.41 \\ \midrule
+CREMA-D & snr10 & 0.32 & 0.97 & 0.96 & 0.96 & 0.24 & 0.96 \\
+CREMA-D & snr0 & 0.33 & 1.00 & 1.00 & 0.99 & 0.29 & 0.97 \\
+CREMA-D & cafe5 & 0.00 & 0.61 & 0.00 & 0.60 & 0.00 & 0.88 \\
+CREMA-D & street5 & 0.00 & 0.64 & 0.00 & 0.56 & 0.00 & 0.91 \\
+CREMA-D & compress & 0.00 & 0.54 & 0.00 & 0.79 & 0.00 & 0.89 \\
+CREMA-D & lowlight & 0.00 & 0.58 & 0.00 & 0.67 & 0.00 & 0.83 \\
+CREMA-D & h264 & 0.00 & 0.34 & 0.00 & 0.53 & 0.00 & 0.74 \\
+CREMA-D & snr10+compress & 0.29 & 0.98 & 0.99 & 0.98 & 0.29 & 0.87 \\
+CREMA-D & snr0+lowlight & 0.29 & 0.98 & 0.86 & 0.99 & 0.29 & 0.80 \\
+CREMA-D & false alarms/1000 & 0.00 & 0.92 & 0.00 & 1.65 & 0.00 & 3.96 \\ \midrule
+CMU-MOSEI & snr10 & 0.00 & 0.55 & 0.00 & 0.38 & 0.00 & 0.77 \\
+CMU-MOSEI & snr0 & 0.00 & 0.62 & 0.00 & 0.47 & 0.00 & 0.78 \\
+CMU-MOSEI & cafe5 & 0.00 & 0.64 & 0.00 & 0.69 & 0.00 & 0.74 \\
+CMU-MOSEI & street5 & 0.00 & 0.69 & 0.00 & 0.75 & 0.00 & 0.80 \\
+CMU-MOSEI & compress & 0.00 & 0.11 & 0.00 & 0.15 & 0.00 & 0.47 \\
+CMU-MOSEI & lowlight & 0.00 & 0.07 & 0.00 & 0.09 & 0.00 & 0.38 \\
+CMU-MOSEI & h264 & 0.00 & 0.07 & 0.00 & 0.06 & 0.00 & 0.36 \\
+CMU-MOSEI & snr10+compress & 0.00 & 0.33 & 0.00 & 0.35 & 0.00 & 0.58 \\
+CMU-MOSEI & snr0+lowlight & 0.00 & 0.62 & 0.00 & 0.63 & 0.00 & 0.65 \\
+CMU-MOSEI & false alarms/1000 & 0.00 & 0.06 & 0.00 & 0.03 & 0.00 & 0.68 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% tab:e2e added later
+
+\begin{table}[ht]
+\caption{CREMA-D group audit on clean data (six classes): accuracy by sex, age band and race for each single model and F-all, and the female-minus-male gap, with 95\% cluster-bootstrap intervals over actors. Groups with fewer than 10 actors are too small for conclusions}\label{tab:groups}
+\centering\scriptsize
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Model & Attribute & Group & Actors & Acc. & 95\% CI \\
+\midrule
+A0 & sex & female & 43 & 0.559 & [0.520, 0.594] \\
+A0 & sex & male & 48 & 0.505 & [0.467, 0.541] \\
+A0 & age & 30-49 & 39 & 0.492 & [0.456, 0.531] \\
+A0 & age & 50+ & 18 & 0.562 & [0.502, 0.616] \\
+A0 & age & <30 & 34 & 0.558 & [0.515, 0.604] \\
+A0 & race & African American & 22 & 0.511 & [0.456, 0.566] \\
+A0 & race & Asian & 7 & 0.500 & [0.452, 0.538] \\
+A0 & race & Caucasian & 61 & 0.539 & [0.507, 0.573] \\
+A0 & race & Unknown & 1 & 0.667 & [0.667, 0.667] \\
+A1 & sex & female & 43 & 0.728 & [0.690, 0.762] \\
+A1 & sex & male & 48 & 0.681 & [0.641, 0.721] \\
+A1 & age & 30-49 & 39 & 0.706 & [0.668, 0.744] \\
+A1 & age & 50+ & 18 & 0.699 & [0.641, 0.745] \\
+A1 & age & <30 & 34 & 0.703 & [0.654, 0.751] \\
+A1 & race & African American & 22 & 0.680 & [0.623, 0.735] \\
+A1 & race & Asian & 7 & 0.660 & [0.599, 0.716] \\
+A1 & race & Caucasian & 61 & 0.714 & [0.679, 0.747] \\
+A1 & race & Unknown & 1 & 0.875 & [0.875, 0.875] \\
+V0 & sex & female & 43 & 0.535 & [0.501, 0.572] \\
+V0 & sex & male & 48 & 0.479 & [0.432, 0.520] \\
+V0 & age & 30-49 & 39 & 0.495 & [0.453, 0.537] \\
+V0 & age & 50+ & 18 & 0.401 & [0.345, 0.454] \\
+V0 & age & <30 & 34 & 0.574 & [0.532, 0.618] \\
+V0 & race & African American & 22 & 0.494 & [0.447, 0.545] \\
+V0 & race & Asian & 7 & 0.494 & [0.434, 0.556] \\
+V0 & race & Caucasian & 61 & 0.510 & [0.471, 0.548] \\
+V0 & race & Unknown & 1 & 0.583 & [0.583, 0.583] \\
+V1 & sex & female & 43 & 0.618 & [0.577, 0.659] \\
+V1 & sex & male & 48 & 0.548 & [0.500, 0.594] \\
+V1 & age & 30-49 & 39 & 0.591 & [0.542, 0.636] \\
+V1 & age & 50+ & 18 & 0.488 & [0.421, 0.560] \\
+V1 & age & <30 & 34 & 0.620 & [0.568, 0.670] \\
+V1 & race & African American & 22 & 0.564 & [0.504, 0.633] \\
+V1 & race & Asian & 7 & 0.543 & [0.451, 0.624] \\
+V1 & race & Caucasian & 61 & 0.594 & [0.555, 0.630] \\
+V1 & race & Unknown & 1 & 0.458 & [0.458, 0.458] \\
+F-all & sex & female & 43 & 0.828 & [0.799, 0.858] \\
+F-all & sex & male & 48 & 0.768 & [0.737, 0.801] \\
+F-all & age & 30-49 & 39 & 0.785 & [0.747, 0.824] \\
+F-all & age & 50+ & 18 & 0.768 & [0.715, 0.824] \\
+F-all & age & <30 & 34 & 0.824 & [0.785, 0.859] \\
+F-all & race & African American & 22 & 0.771 & [0.729, 0.811] \\
+F-all & race & Asian & 7 & 0.802 & [0.759, 0.857] \\
+F-all & race & Caucasian & 61 & 0.805 & [0.775, 0.836] \\
+F-all & race & Unknown & 1 & 0.750 & [0.750, 0.750] \\
+A0 & sex gap (female - male) &  & 91 & 0.054 & [0.003, 0.105] \\
+A1 & sex gap (female - male) &  & 91 & 0.046 & [-0.007, 0.102] \\
+V0 & sex gap (female - male) &  & 91 & 0.056 & [0.001, 0.111] \\
+V1 & sex gap (female - male) &  & 91 & 0.070 & [0.006, 0.129] \\
+F-all & sex gap (female - male) &  & 91 & 0.060 & [0.016, 0.108] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Stream variants. S1-disjoint: clean and degraded halves use disjoint clips of the test fold. S1-gradual: after 240 clean clips, each clip is degraded with a probability that rises linearly over 240 clips. Detection rate (median delay in clips after the onset). No monitor raised a false mark before the onset}\label{tab:variants}
+\centering\scriptsize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Corpus & Condition & \multicolumn{2}{c}{S1-disjoint} & \multicolumn{2}{c}{S1-gradual} \\
+ & & QD & Content & QD & Content \\
+\midrule
+RAVDESS & snr20 & 1.00 (8) & 1.00 (40) & 0.89 (81) & 0.59 (144) \\
+RAVDESS & snr10 & 1.00 (8) & 0.99 (40) & 0.95 (81) & 0.65 (144) \\
+RAVDESS & snr0 & 1.00 (8) & 1.00 (40) & 0.97 (56) & 0.71 (113) \\
+RAVDESS & cafe5 & 1.00 (40) & 1.00 (40) & 0.82 (112) & 0.69 (112) \\
+RAVDESS & street5 & 1.00 (40) & 0.99 (40) & 0.80 (112) & 0.58 (145) \\
+RAVDESS & compress & 1.00 (40) & 0.97 (40) & 0.54 (113) & 0.73 (113) \\
+RAVDESS & lowlight & 1.00 (8) & 0.98 (40) & 0.93 (81) & 0.60 (144) \\
+RAVDESS & blur & 1.00 (40) & 1.00 (40) & 0.73 (112) & 0.57 (147) \\
+RAVDESS & h264 & 1.00 (40) & 0.36 (72) & 0.39 (144) & 0.15 (208) \\
+RAVDESS & snr10+compress & 1.00 (8) & 1.00 (40) & 0.99 (80) & 0.92 (114) \\
+RAVDESS & snr0+lowlight & 1.00 (8) & 1.00 (40) & 0.99 (53) & 0.91 (113) \\
+CREMA-D & snr10 & 1.00 (16) & 1.00 (36) & 0.99 (80) & 0.76 (112) \\
+CREMA-D & snr0 & 1.00 (4) & 1.00 (36) & 0.98 (53) & 0.89 (112) \\
+CREMA-D & cafe5 & 1.00 (36) & 0.96 (36) & 0.84 (112) & 0.47 (176) \\
+CREMA-D & street5 & 1.00 (36) & 0.00 (--) & 0.85 (112) & 0.00 (--) \\
+CREMA-D & compress & 1.00 (36) & 1.00 (36) & 0.60 (114) & 0.95 (112) \\
+CREMA-D & lowlight & 1.00 (36) & 1.00 (36) & 0.88 (82) & 0.82 (144) \\
+CREMA-D & h264 & 1.00 (36) & 0.96 (48) & 0.25 (176) & 0.61 (177) \\
+CREMA-D & snr10+compress & 1.00 (24) & 1.00 (36) & 1.00 (80) & 0.99 (112) \\
+CREMA-D & snr0+lowlight & 1.00 (4) & 1.00 (36) & 1.00 (54) & 0.98 (112) \\
+CMU-MOSEI & snr10 & 1.00 (23) & 0.00 (--) & 0.68 (114) & 0.00 (--) \\
+CMU-MOSEI & snr0 & 1.00 (23) & 0.00 (--) & 0.86 (112) & 0.00 (--) \\
+CMU-MOSEI & cafe5 & 0.00 (--) & 0.00 (--) & 0.00 (--) & 0.00 (--) \\
+CMU-MOSEI & street5 & 0.00 (--) & 0.00 (--) & 0.00 (--) & 0.00 (--) \\
+CMU-MOSEI & compress & 0.01 (183) & 0.59 (56) & 0.00 (--) & 0.22 (208) \\
+CMU-MOSEI & lowlight & 0.88 (24) & 0.32 (119) & 0.36 (176) & 0.03 (208) \\
+CMU-MOSEI & h264 & 0.00 (--) & 0.00 (--) & 0.00 (--) & 0.00 (--) \\
+CMU-MOSEI & snr10+compress & 1.00 (23) & 0.53 (55) & 0.76 (113) & 0.16 (208) \\
+CMU-MOSEI & snr0+lowlight & 1.00 (23) & 0.27 (119) & 0.91 (112) & 0.01 (208) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Paired differences in accuracy (percentage points) between gating variants on the same streams: degraded segment of S1 streams, or whole S4 clean streams. Mean over folds of the per-stream difference, 95\% $t$-interval over folds, and Holm-adjusted $p$ (one-sample $t$-test over folds) within each corpus and comparison. Exploratory}\label{tab:gatingci}
+\centering\scriptsize
+\begin{tabular}{@{}llp{0.17\textwidth}rrr@{}}
+\toprule
+Corpus & Comparison & Condition & Diff. & 95\% CI & $p_{\mathrm{Holm}}$ \\
+\midrule
+RAVDESS & clean-trained, SLG - clean-trained, no gate & snr20 & -0.1 & [-10.2, 9.9] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & snr10 & +23.6 & [12.1, 35.0] & 0.032 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & snr0 & +41.4 & [31.4, 51.3] & 0.002 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & cafe5 & +17.4 & [10.0, 24.9] & 0.020 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & street5 & +9.1 & [2.9, 15.4] & 0.120 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & compress & +0.6 & [-3.7, 4.9] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & lowlight & +2.3 & [-5.8, 10.4] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & blur & -2.3 & [-8.7, 4.0] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & h264 & -5.8 & [-11.0, -0.6] & 0.288 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & clean-trained, SLG - clean-trained, no gate & speaker-blocked & -1.1 & [-3.8, 1.6] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & snr20 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & snr0 & +0.1 & [-0.0, 0.1] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & cafe5 & +5.3 & [1.2, 9.4] & 0.252 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & street5 & -6.3 & [-14.2, 1.7] & 0.900 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & lowlight & +2.5 & [-6.5, 11.5] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & blur & -3.3 & [-6.8, 0.2] & 0.638 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -2.8 & [-12.6, 7.0] & 1.000 \\
+RAVDESS & MCT, envelope SLG - MCT, no gate & speaker-blocked & -1.2 & [-2.7, 0.3] & 0.900 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & snr20 & +17.5 & [7.1, 27.9] & 0.044 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & snr10 & +43.6 & [32.8, 54.4] & 0.001 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & snr0 & +41.9 & [32.8, 50.9] & 0.001 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & cafe5 & +10.3 & [4.2, 16.4] & 0.044 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & street5 & +16.0 & [10.2, 21.8] & 0.007 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & compress & +10.1 & [8.0, 12.3] & 0.001 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & lowlight & -0.6 & [-3.5, 2.4] & 1.000 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & blur & +3.5 & [0.7, 6.3] & 0.091 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & h264 & +3.3 & [-0.4, 7.1] & 0.215 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & snr10+compress & +42.9 & [33.5, 52.4] & 0.001 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & snr0+lowlight & +25.4 & [15.0, 35.9] & 0.011 \\
+RAVDESS & MCT, no gate - clean-trained, no gate & speaker-blocked & +0.6 & [-1.8, 2.9] & 1.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & snr10 & +25.0 & [21.7, 28.4] & 0.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & snr0 & +28.4 & [24.7, 32.1] & 0.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & cafe5 & +12.7 & [7.8, 17.6] & 0.006 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & street5 & +1.9 & [-2.0, 5.8] & 1.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & compress & +4.4 & [2.0, 6.8] & 0.031 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & lowlight & -0.7 & [-3.8, 2.4] & 1.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & h264 & -6.2 & [-9.8, -2.7] & 0.031 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & snr10+compress & +0.0 & [-0.0, 0.1] & 1.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & clean-trained, SLG - clean-trained, no gate & speaker-blocked & -2.0 & [-3.8, -0.1] & 0.193 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & snr0 & +6.9 & [3.3, 10.5] & 0.031 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & cafe5 & +7.4 & [2.9, 12.0] & 0.058 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & street5 & -8.4 & [-11.0, -5.8] & 0.002 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & lowlight & +0.7 & [-3.6, 5.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -0.0 & [-0.1, 0.0] & 1.000 \\
+CREMA-D & MCT, envelope SLG - MCT, no gate & speaker-blocked & -1.1 & [-2.6, 0.5] & 1.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & snr10 & +41.4 & [37.4, 45.3] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & snr0 & +23.8 & [18.1, 29.5] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & cafe5 & +6.4 & [5.3, 7.6] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & street5 & +11.7 & [9.4, 14.1] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & compress & +8.8 & [7.4, 10.2] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & lowlight & -1.9 & [-5.7, 2.0] & 0.691 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & h264 & +0.8 & [-2.0, 3.6] & 0.691 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & snr10+compress & +40.1 & [38.8, 41.5] & 0.000 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & snr0+lowlight & +14.2 & [10.0, 18.4] & 0.001 \\
+CREMA-D & MCT, no gate - clean-trained, no gate & speaker-blocked & -1.1 & [-3.0, 0.9] & 0.691 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr10 & +4.0 & [-2.2, 10.1] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr0 & +2.8 & [-2.4, 8.0] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & cafe5 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & street5 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & lowlight & +0.6 & [-1.4, 2.5] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr10+compress & -8.5 & [-11.0, -5.9] & 0.008 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & -2.0 & [-5.8, 1.8] & 1.000 \\
+CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr0 & -1.2 & [-3.7, 1.3] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & cafe5 & -0.1 & [-0.2, 0.1] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & street5 & -0.0 & [-0.1, 0.1] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & lowlight & +0.5 & [-3.6, 4.5] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -1.1 & [-2.0, -0.3] & 0.175 \\
+CMU-MOSEI & MCT, envelope SLG - MCT, no gate & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr10 & +7.0 & [3.4, 10.5] & 0.043 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr0 & +3.4 & [-1.1, 7.9] & 0.728 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & cafe5 & -1.2 & [-3.2, 0.7] & 0.912 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & street5 & -1.0 & [-3.4, 1.5] & 1.000 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & compress & +8.9 & [4.9, 12.8] & 0.030 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & lowlight & -0.5 & [-2.4, 1.3] & 1.000 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & h264 & +2.6 & [-2.2, 7.3] & 1.000 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr10+compress & +9.4 & [6.7, 12.1] & 0.006 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr0+lowlight & +1.4 & [-1.5, 4.4] & 1.000 \\
+CMU-MOSEI & MCT, no gate - clean-trained, no gate & video-blocked & -0.0 & [-1.2, 1.1] & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Share of test clips (\%) whose monitor score exceeds the per-clip P99 threshold, by condition, for monitors fitted on the clean training clips of each fold (mean over folds). Produced by \texttt{diag\_qd\_envelope.py}.}\label{tab:envelope}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{CREMA-D} & \multicolumn{2}{c}{CMU-MOSEI} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Channel and condition & QD & CONTENT & QD & CONTENT \\
+\midrule
+audio clean & 1.1 & 1.1 & 1.0 & 1.0 \\
+audio snr10 & 100.0 & 40.4 & 0.9 & 0.1 \\
+audio snr0 & 100.0 & 100.0 & 94.2 & 0.1 \\
+audio cafe5 & 94.9 & 4.1 & 0.6 & 0.2 \\
+audio street5 & 86.0 & 0.1 & 0.6 & 0.2 \\
+\midrule
+video clean & 1.1 & 1.5 & 1.2 & 1.5 \\
+video compress & 11.8 & 79.3 & 0.4 & 0.6 \\
+video lowlight & 86.8 & 16.8 & 0.2 & 1.0 \\
+video h264 & 0.9 & 7.5 & 0.5 & 0.9 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Cross-corpus F-all on clean data (clean training): recall / share of predictions per true class (neutral, happy, sad, angry). Lower part: balanced accuracy of a logistic regression that tells two corpora apart from clean features (five-fold cross-validation)}\label{tab:crossclass}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Direction & Neutral & Happy & Sad & Angry \\
+\midrule
+RAVDESS $\to$ CMU-MOSEI & 0.00 / 0.00 & 0.11 / 0.03 & 0.80 / 0.56 & 0.55 / 0.40 \\
+CREMA-D $\to$ CMU-MOSEI & 0.02 / 0.02 & 0.06 / 0.03 & 0.16 / 0.08 & 0.88 / 0.87 \\
+CMU-MOSEI $\to$ RAVDESS & 0.38 / 0.26 & 0.73 / 0.29 & 0.66 / 0.34 & 0.38 / 0.11 \\
+CMU-MOSEI $\to$ CREMA-D & 0.65 / 0.47 & 0.77 / 0.35 & 0.26 / 0.11 & 0.22 / 0.07 \\
+\midrule
+\multicolumn{5}{@{}l}{Corpus identification, balanced accuracy (A0 / A1 / V0 / V1):} \\
+RAVDESS vs CREMA-D & \multicolumn{4}{l}{1.000 / 1.000 / 1.000 / 1.000} \\
+RAVDESS vs CMU-MOSEI & \multicolumn{4}{l}{0.998 / 1.000 / 1.000 / 1.000} \\
+CREMA-D vs CMU-MOSEI & \multicolumn{4}{l}{0.998 / 1.000 / 1.000 / 1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

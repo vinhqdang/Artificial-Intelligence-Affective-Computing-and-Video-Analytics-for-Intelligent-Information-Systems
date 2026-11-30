@@ -745,6 +745,40 @@ Gong, L.%
 
 \bibitem [\protect \citeauthoryear {%
 Gregor%
+, Chandra~Kruse%
+\BCBL {}\ \BBA {} Seidel%
+}{%
+Gregor%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+gregor2020}
+\APACinsertmetastar {%
+gregor2020}%
+\begin{APACrefauthors}%
+Gregor, S.%
+, Chandra~Kruse, L.%
+\BCBL {} Seidel, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Research Perspectives: The Anatomy of a Design
+  Principle} {Research perspectives: The anatomy of a design principle}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Association for Information
+  Systems}{21}{6}{1622--1652,}
+\newblock
+\begin{APACrefDOI} \doi{10.17705/1jais.00649} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gregor%
 \ \BBA {} Hevner%
 }{%
 Gregor%
