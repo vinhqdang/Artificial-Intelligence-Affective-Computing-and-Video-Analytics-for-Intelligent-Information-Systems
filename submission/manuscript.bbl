@@ -382,6 +382,43 @@ Cao, H.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
+Chen%
+\ \protect \BOthers {.}}{%
+Chen%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+chen2022wavlm}
+\APACinsertmetastar {%
+chen2022wavlm}%
+\begin{APACrefauthors}%
+Chen, S.%
+, Wang, C.%
+, Chen, Z.%
+, Wu, Y.%
+, Liu, S.%
+, Chen, Z.%
+\BDBL {}Wei, F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{WavLM}: Large-Scale Self-Supervised Pre-Training for
+  Full Stack Speech Processing} {{WavLM}: Large-scale self-supervised
+  pre-training for full stack speech processing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Journal of Selected Topics in Signal
+  Processing}{16}{6}{1505--1518,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/JSTSP.2022.3188113} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
 Cui%
 , Zhao%
 , Ng%
@@ -515,6 +552,36 @@ Dwivedi, Y.K.%
 }{%
 {European Parliament and Council of the European Union}%
 }{%
+{\protect \APACyear {2016}}%
+}]{%
+gdpr2016}
+\APACinsertmetastar {%
+gdpr2016}%
+\begin{APACrefauthors}%
+{European Parliament and Council of the European Union}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+\APACrefbtitle {Regulation ({EU}) 2016/679 on the protection of natural persons
+  with regard to the processing of personal data and on the free movement of
+  such data ({General Data Protection Regulation}).} {Regulation ({EU})
+  2016/679 on the protection of natural persons with regard to the processing
+  of personal data and on the free movement of such data ({General Data
+  Protection Regulation}).}
+\newblock
+\APAChowpublished {Official Journal of the European Union, L 119, 4 May 2016}.
+\newblock
+\begin{APACrefURL} {https://eur-lex.europa.eu/eli/reg/2016/679/oj}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{European Parliament and Council of the European Union}%
+}{%
+{European Parliament and Council of the European Union}%
+}{%
 {\protect \APACyear {2024}}%
 }]{%
 euaiact2024}
@@ -612,6 +679,41 @@ Gama, J.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
+Gebru%
+\ \protect \BOthers {.}}{%
+Gebru%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+gebru2021}
+\APACinsertmetastar {%
+gebru2021}%
+\begin{APACrefauthors}%
+Gebru, T.%
+, Morgenstern, J.%
+, Vecchione, B.%
+, Vaughan, J.W.%
+, Wallach, H.%
+, Daum{\'e}~III, H.%
+\BCBL {} Crawford, K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Datasheets for datasets} {Datasheets for
+  datasets}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Communications of the ACM}{64}{12}{86--92,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3458723} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
 Gong%
 \ \protect \BOthers {.}}{%
 Gong%
@@ -639,6 +741,40 @@ Gong, L.%
   collaborative systems.}
 \newblock
 \APAChowpublished {arXiv preprint arXiv:2502.06581}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gregor%
+, Chandra~Kruse%
+\BCBL {}\ \BBA {} Seidel%
+}{%
+Gregor%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+gregor2020}
+\APACinsertmetastar {%
+gregor2020}%
+\begin{APACrefauthors}%
+Gregor, S.%
+, Chandra~Kruse, L.%
+\BCBL {} Seidel, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Research Perspectives: The Anatomy of a Design
+  Principle} {Research perspectives: The anatomy of a design principle}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Association for Information
+  Systems}{21}{6}{1622--1652,}
+\newblock
+\begin{APACrefDOI} \doi{10.17705/1jais.00649} \end{APACrefDOI}
+\newblock
+
+\newblock
+
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
@@ -767,6 +903,36 @@ Hardt, M.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
+Hazarika%
+, Zimmermann%
+\BCBL {}\ \BBA {} Poria%
+}{%
+Hazarika%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+hazarika2020}
+\APACinsertmetastar {%
+hazarika2020}%
+\begin{APACrefauthors}%
+Hazarika, D.%
+, Zimmermann, R.%
+\BCBL {} Poria, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{MISA}: Modality-Invariant and -Specific Representations
+  for Multimodal Sentiment Analysis} {{MISA}: Modality-invariant and -specific
+  representations for multimodal sentiment analysis}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 28th ACM International Conference on
+  Multimedia} {Proceedings of the 28th acm international conference on
+  multimedia}\ (\BPGS\ 1122--1131).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
 Hendrycks%
 \ \BBA {} Dietterich%
 }{%
@@ -886,6 +1052,42 @@ Howard, A.%
  \APACrefbtitle {Proceedings of the IEEE/CVF International Conference on
   Computer Vision} {Proceedings of the ieee/cvf international conference on
   computer vision}\ (\BPGS\ 1314--1324).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hsu%
+\ \protect \BOthers {.}}{%
+Hsu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+hsu2021}
+\APACinsertmetastar {%
+hsu2021}%
+\begin{APACrefauthors}%
+Hsu, W\BHBI N.%
+, Bolte, B.%
+, Tsai, Y\BHBI H.H.%
+, Lakhotia, K.%
+, Salakhutdinov, R.%
+\BCBL {} Mohamed, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{HuBERT}: Self-Supervised Speech Representation Learning
+  by Masked Prediction of Hidden Units} {{HuBERT}: Self-supervised speech
+  representation learning by masked prediction of hidden units}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE/ACM Transactions on Audio, Speech, and Language
+  Processing}{29}{}{3451--3460,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TASLP.2021.3122291} \end{APACrefDOI}
+\newblock
+
+\newblock
+
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
@@ -1158,6 +1360,41 @@ Livingstone, S.R.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
+Lotfian%
+\ \BBA {} Busso%
+}{%
+Lotfian%
+\ \BBA {} Busso%
+}{%
+{\protect \APACyear {2019}}%
+}]{%
+lotfian2019}
+\APACinsertmetastar {%
+lotfian2019}%
+\begin{APACrefauthors}%
+Lotfian, R.%
+\BCBT {}\ \BBA {} Busso, C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Building Naturalistic Emotionally Balanced Speech Corpus
+  by Retrieving Emotional Speech from Existing Podcast Recordings} {Building
+  naturalistic emotionally balanced speech corpus by retrieving emotional
+  speech from existing podcast recordings}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{10}{4}{471--483,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TAFFC.2017.2736999} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
 Lu%
 \ \protect \BOthers {.}}{%
 Lu%
@@ -1190,6 +1427,38 @@ Lu, J.%
 
 \newblock
 
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ma%
+\ \protect \BOthers {.}}{%
+Ma%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+ma2024emotion2vec}
+\APACinsertmetastar {%
+ma2024emotion2vec}%
+\begin{APACrefauthors}%
+Ma, Z.%
+, Zheng, Z.%
+, Ye, J.%
+, Li, J.%
+, Gao, Z.%
+, Zhang, S.%
+\BCBL {} Chen, X.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {emotion2vec: Self-Supervised Pre-Training for Speech
+  Emotion Representation} {emotion2vec: Self-supervised pre-training for speech
+  emotion representation}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Findings of the Association for Computational Linguistics ACL
+  2024} {Findings of the association for computational linguistics acl 2024}\
+  (\BPGS\ 15747--15760).
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
@@ -1331,6 +1600,37 @@ Mishra, P.%
 
 \newblock
 
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mitchell%
+\ \protect \BOthers {.}}{%
+Mitchell%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+mitchell2019}
+\APACinsertmetastar {%
+mitchell2019}%
+\begin{APACrefauthors}%
+Mitchell, M.%
+, Wu, S.%
+, Zaldivar, A.%
+, Barnes, P.%
+, Vasserman, L.%
+, Hutchinson, B.%
+\BDBL {}Gebru, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Model Cards for Model Reporting} {Model cards for model
+  reporting}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the Conference on Fairness, Accountability, and
+  Transparency} {Proceedings of the conference on fairness, accountability, and
+  transparency}\ (\BPGS\ 220--229).
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
@@ -1743,9 +2043,79 @@ Rai, A.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
-Schuller%
+Raji%
+\ \protect \BOthers {.}}{%
+Raji%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+raji2020}
+\APACinsertmetastar {%
+raji2020}%
+\begin{APACrefauthors}%
+Raji, I.D.%
+, Smart, A.%
+, White, R.N.%
+, Mitchell, M.%
+, Gebru, T.%
+, Hutchinson, B.%
+\BDBL {}Barnes, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Closing the {AI} accountability gap: defining an
+  end-to-end framework for internal algorithmic auditing} {Closing the {AI}
+  accountability gap: defining an end-to-end framework for internal algorithmic
+  auditing}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2020 Conference on Fairness,
+  Accountability, and Transparency} {Proceedings of the 2020 conference on
+  fairness, accountability, and transparency}\ (\BPGS\ 33--44).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+B.~Schuller%
+\ \protect \BOthers {.}}{%
+B.~Schuller%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2010}}%
+}]{%
+schuller2010}
+\APACinsertmetastar {%
+schuller2010}%
+\begin{APACrefauthors}%
+Schuller, B.%
+, Vlasenko, B.%
+, Eyben, F.%
+, W{\"o}llmer, M.%
+, Stuhlsatz, A.%
+, Wendemuth, A.%
+\BCBL {} Rigoll, G.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2010}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Cross-Corpus Acoustic Emotion Recognition: Variances and
+  Strategies} {Cross-corpus acoustic emotion recognition: Variances and
+  strategies}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{IEEE Transactions on Affective
+  Computing}{1}{2}{119--131,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/T-AFFC.2010.8} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+B.W.~Schuller%
 }{%
-Schuller%
+B.W.~Schuller%
 }{%
 {\protect \APACyear {2018}}%
 }]{%
@@ -1874,6 +2244,34 @@ Stappen, L.%
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
+Stark%
+\ \BBA {} Hoey%
+}{%
+Stark%
+\ \BBA {} Hoey%
+}{%
+{\protect \APACyear {2021}}%
+}]{%
+stark2021}
+\APACinsertmetastar {%
+stark2021}%
+\begin{APACrefauthors}%
+Stark, L.%
+\BCBT {}\ \BBA {} Hoey, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The Ethics of Emotion in Artificial Intelligence
+  Systems} {The ethics of emotion in artificial intelligence systems}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Proceedings of the 2021 ACM Conference on Fairness,
+  Accountability, and Transparency} {Proceedings of the 2021 acm conference on
+  fairness, accountability, and transparency}\ (\BPGS\ 782--793).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
 Teerapittayanon%
 , McDanel%
 \BCBL {}\ \BBA {} Kung%
@@ -1968,6 +2366,38 @@ Thiemann, J.%
 
 \newblock
 
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Triantafyllopoulos%
+, Keren%
+, Wagner%
+, Steiner%
+\BCBL {}\ \BBA {} Schuller%
+}{%
+Triantafyllopoulos%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+triantafyllopoulos2019}
+\APACinsertmetastar {%
+triantafyllopoulos2019}%
+\begin{APACrefauthors}%
+Triantafyllopoulos, A.%
+, Keren, G.%
+, Wagner, J.%
+, Steiner, I.%
+\BCBL {} Schuller, B.W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Towards Robust Speech Emotion Recognition Using Deep
+  Residual Networks for Speech Enhancement} {Towards robust speech emotion
+  recognition using deep residual networks for speech enhancement}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Interspeech 2019} {Interspeech 2019}\ (\BPGS\ 1691--1695).
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
@@ -2334,6 +2764,36 @@ Xu, T.%
   eccv 2020 workshops}\ (\BVOL\ 12540, \BPGS\ 506--523).
 \newblock
 \APACaddressPublisher{}{Springer}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Yang%
+\ \protect \BOthers {.}}{%
+Yang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+yang2021superb}
+\APACinsertmetastar {%
+yang2021superb}%
+\begin{APACrefauthors}%
+Yang, S\BHBI w.%
+, Chi, P\BHBI H.%
+, Chuang, Y\BHBI S.%
+, Lai, C\BHBI I.J.%
+, Lakhotia, K.%
+, Lin, Y.Y.%
+\BDBL {}Lee, H\BHBI y.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{SUPERB}: Speech Processing Universal PERformance
+  Benchmark} {{SUPERB}: Speech processing universal performance
+  benchmark}.{\BBCQ}
+\newblock
+ \APACrefbtitle {Interspeech 2021} {Interspeech 2021}\ (\BPGS\ 1194--1198).
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
