@@ -1,0 +1,17 @@
+direction,true_class,n,recall,predicted_share
+ravdess->mosei,neutral,596,0.0000,0.0000
+ravdess->mosei,happy,592,0.1064,0.0322
+ravdess->mosei,sad,499,0.7976,0.5642
+ravdess->mosei,angry,642,0.5498,0.4036
+cremad->mosei,neutral,596,0.0201,0.0236
+cremad->mosei,happy,592,0.0574,0.0301
+cremad->mosei,sad,499,0.1603,0.0769
+cremad->mosei,angry,642,0.8847,0.8695
+mosei->ravdess,neutral,96,0.3750,0.2634
+mosei->ravdess,happy,192,0.7344,0.2902
+mosei->ravdess,sad,192,0.6615,0.3378
+mosei->ravdess,angry,192,0.3802,0.1086
+mosei->cremad,neutral,363,0.6501,0.4676
+mosei->cremad,happy,363,0.7686,0.3506
+mosei->cremad,sad,363,0.2617,0.1074
+mosei->cremad,angry,363,0.2176,0.0744
