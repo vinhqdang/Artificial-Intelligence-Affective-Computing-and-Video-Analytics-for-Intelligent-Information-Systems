@@ -4,6 +4,8 @@ Manuscript and code for a submission to the *Information Systems Frontiers* spec
 "Artificial Intelligence, Affective Computing and Video Analytics for Intelligent Information Systems"
 (https://link.springer.com/collections/hfgbffihjb).
 
+See `SUBMISSION_LOG.md` for the submission history.
+
 ## Contents
 
 | Path | Description |
