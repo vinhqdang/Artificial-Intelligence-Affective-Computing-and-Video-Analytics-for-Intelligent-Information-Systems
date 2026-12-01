@@ -33,6 +33,7 @@ Manuscript and code for a submission to the *Information Systems Frontiers* spec
 | `code/run_review_analyses.py` | Stream-level confidence intervals, gating CIs, output health signals, silent-failure diagnostic, corpus identification, per-class cross-corpus, CREMA-D group audit, MOSEI label counts |
 | `code/run_stream_variants.py` | Disjoint-clip and gradual-onset streams (Table S7) |
 | `code/time_end_to_end.py` | Single-threaded end-to-end timing of the final design (Table S5) |
+| `code/make_showcase.py` | Figures with real frames: the pipeline on one held-out clip and the injected degradations |
 | `code/SPEC_*.md` | Specifications of the extraction and evaluation protocol |
 | `results/` | All result tables (CSV/JSON) reported in the paper |
 
@@ -76,6 +77,7 @@ python3 code/run_stream_variants.py
 python3 code/extract_ssl2.py
 python3 code/time_end_to_end.py
 python3 code/run_ssl2.py
+python3 code/make_showcase.py
 ```
 
 4. Build the manuscript:
@@ -91,4 +93,4 @@ All random processes are seeded (seed 2026).
 
 ## Submission package
 
-`submission/` holds the files for Editorial Manager: a flat LaTeX source (`manuscript.tex` with all sections inlined, main-text figures `Fig2.pdf`–`Fig5.pdf`, `references.bib`, `manuscript.bbl`, the Springer Nature class `sn-jnl.cls` and the APA style `sn-apacite.bst`), the same files zipped as `isf_submission_source.zip`, the compiled `manuscript.pdf`, Online Resource 1 (`ESM_1.pdf`) and the cover letter. Figure 1 is drawn with TikZ inside the source. The package is rebuilt with `manuscript/build_submission.py`.
+`submission/` holds the files for Editorial Manager: a flat LaTeX source (`manuscript.tex` with all sections inlined, main-text figures `Fig2.pdf`–`Fig7.pdf`, `references.bib`, `manuscript.bbl`, the Springer Nature class `sn-jnl.cls` and the APA style `sn-apacite.bst`), the same files zipped as `isf_submission_source.zip`, the compiled `manuscript.pdf`, Online Resource 1 (`ESM_1.pdf`) and the cover letter. Figure 1 is drawn with TikZ inside the source. The package is rebuilt with `manuscript/build_submission.py`.

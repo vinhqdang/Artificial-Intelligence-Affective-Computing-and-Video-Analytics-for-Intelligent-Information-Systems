@@ -301,9 +301,24 @@ Audio is decoded to 16\,kHz mono. Video is sampled at about 5 frames per second 
 \end{itemize}
 None of the pre-trained models was trained with supervised emotion labels. CLIP's web-scale image--text pre-training may include emotion vocabulary and similar images, which is why we also test it zero-shot.
 
+Figure~\ref{fig:showcase} shows the pipeline on one clip of a held-out RAVDESS actor: the sampled frames with the detected face, the face crops passed to V0 and V1, the speech signal passed to A0 and A1, and the calibrated posteriors of the four models and of F-all.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig2.pdf}
+\caption{The artifact on one clip of a held-out RAVDESS actor (fold 1; models trained on the clean clips of the other actors). Top: five of the sampled frames with the YuNet face box, and the face crops. Middle: log-mel spectrograms of the clean audio and of the same audio with white noise at 0\,dB. Bottom: calibrated posteriors of the four models and of F-all; the shaded column is the true emotion. With noisy audio the speech models are confidently wrong, and F-all follows them although the video is clean. The clip was chosen by a fixed rule: among the strong-intensity clips of the fold that F-all classifies correctly on clean data, the clip on which A1 is most confidently wrong at 0\,dB. Frames reproduced from RAVDESS \citep{livingstone2018}, CC BY-NC-SA 4.0}\label{fig:showcase}
+\end{figure}
+
 \subsection{Stream degradations}
 
 In Cycles~1--3 models are trained on clean data. In Cycle~4 they are trained on clean data plus one degraded copy, as described in Section~\ref{sec:envelope}. Test data are presented clean or under one of eight degradations that mimic common streaming impairments \citep{hendrycks2019}. On audio we add white Gaussian noise at a signal-to-noise ratio of 20, 10 or 0\,dB (\emph{snr20}, \emph{snr10}, \emph{snr0}). On video we apply three impairments to the full frame before face detection. \emph{compress} downscales to 320$\times$180, encodes with JPEG quality 8 and upscales again, emulating a low-bit-rate stream. \emph{lowlight} applies a gamma of 2.2, scales brightness by 0.35 and adds sensor noise ($\sigma=6$). \emph{blur} applies a Gaussian blur ($21\times21$ kernel, $\sigma=6$). Two combined conditions impair both channels: \emph{snr10+compress} and \emph{snr0+lowlight}. Noise is seeded by clip identifier, so every condition is exactly reproducible. The replication of Cycle~5 adds three \emph{realistic} degradations that were not used in Cycles~1--4. \emph{cafe5} and \emph{street5} add recorded noise from a cafeteria and from a street with traffic (DEMAND corpus, channel 1; \citealp{thiemann2013}), from a random segment, at 5\,dB SNR. Unlike white noise, these noises contain babble, clatter and low-frequency rumble. \emph{h264} re-encodes the video with the H.264 codec \citep{wiegand2003} at 320$\times$180 pixels and 100\,kbit/s, which produces the blocking and smearing typical of a congested video call. On CREMA-D and CMU-MOSEI we use the audio conditions snr10, snr0, cafe5 and street5, the video conditions compress, lowlight and h264, and the two combined conditions.
+Figure~\ref{fig:degradations} shows the visual conditions on real frames and the audio conditions on one utterance. Frames from CMU-MOSEI are not shown, because the people in these online videos did not consent to appear in a publication.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig3.pdf}
+\caption{The injected degradations. Top: the same RAVDESS frame clean and under the three synthetic visual impairments, and a CREMA-D frame clean and after H.264 re-encoding at 100\,kbit/s. Middle: the face crops seen by the visual models, with three of the frame descriptors used by the quality monitor (sharp.: log variance of the Laplacian; block.: blockiness ratio at 8-pixel block boundaries; luma: mean luminance), computed on the full frame. Bottom: log-mel spectrograms of the utterance of Fig.~\ref{fig:showcase} under the audio conditions. Frames reproduced from RAVDESS \citep{livingstone2018}, CC BY-NC-SA 4.0, and CREMA-D \citep{cao2014}, Open Database License}\label{fig:degradations}
+\end{figure}
 
 \subsection{Protocol, models and statistics}
 
@@ -423,13 +438,13 @@ snr0+lowlight & 0.169 & 0.462 & -- & -- & 0.166 & 0.162 & 0.284 \\
 \end{tabular}
 \end{table}
 
-The confidence column of Table~\ref{tab:robust} shows the main result of Cycle~1. As audio noise increases, the accuracy of the cheap stage falls from 62.6\% to 18.0\%, but its mean confidence \emph{rises} from 0.64 to 0.91. A plausible explanation is that noise moves the inputs far from the training data, where linear classifiers extrapolate to extreme and therefore confident scores. A per-clip diagnostic supports it (Online Resource~1, Table~S2). For uncalibrated linear heads fitted in each fold, 0\,dB noise moved the standardised prosodic inputs 2.5 times further from the training data than clean inputs (median Mahalanobis distance in a 50-dimensional principal-component space, 15.4 against 6.2), the spread of the logits grew 2.8-fold, and confidence rose with it. Across clips, distance and logit spread were strongly rank-correlated for the prosodic model (Spearman $\rho=0.92$) and moderately for wav2vec~2.0 ($\rho=0.49$), and the same pattern held on CREMA-D and, more weakly, on CMU-MOSEI ($\rho=0.37$ and 0.46). The diagnostic shows an association, not a causal mechanism. Over-confidence under distribution shift is well documented for neural classifiers \citep{ovadia2019}. Our result shows that it also occurs in a multimodal affect pipeline, and that it defeats the two mechanisms that depend on confidence. The cascade reads high confidence as ``easy'' and escalates less: 72\% of clips on clean data, 37\% at 10\,dB and 17\% at 0\,dB. It therefore saves the most compute exactly when its answers are worst. Figure~\ref{fig:silent} shows one such stream. The pattern is not limited to the cheap stage. The confidence of the audio-only fusion LF(A0, A1) rose from 0.80 to 0.995 at 0\,dB while its accuracy fell from 70.9\% to 13.5\%. The confidence of F-all rose from 0.89 to 0.97 while its accuracy fell to 17.8\%. Temperature scaling, fitted on clean training data, lowered the level of confidence but did not change this pattern (F-all ECE 0.023 clean, 0.756 at 0\,dB). Confidence-weighted fusion, which weights each modality by one minus the normalised entropy of its posterior, fails for the same reason. It was significantly worse than plain late fusion under 10 and 0\,dB noise and in both combined conditions (e.g.\ 31.9\% vs 37.0\% at 10\,dB; Holm-adjusted $p=0.0005$). Under the visual impairments, where confidence did not rise, it was slightly better (not significant).
+The confidence column of Table~\ref{tab:robust} shows the main result of Cycle~1. As audio noise increases, the accuracy of the cheap stage falls from 62.6\% to 18.0\%, but its mean confidence \emph{rises} from 0.64 to 0.91. A plausible explanation is that noise moves the inputs far from the training data, where linear classifiers extrapolate to extreme and therefore confident scores. A per-clip diagnostic supports it (Online Resource~1, Table~S2). For uncalibrated linear heads fitted in each fold, 0\,dB noise moved the standardised prosodic inputs 2.5 times further from the training data than clean inputs (median Mahalanobis distance in a 50-dimensional principal-component space, 15.4 against 6.2), the spread of the logits grew 2.8-fold, and confidence rose with it. Across clips, distance and logit spread were strongly rank-correlated for the prosodic model (Spearman $\rho=0.92$) and moderately for wav2vec~2.0 ($\rho=0.49$), and the same pattern held on CREMA-D and, more weakly, on CMU-MOSEI ($\rho=0.37$ and 0.46). The diagnostic shows an association, not a causal mechanism. Over-confidence under distribution shift is well documented for neural classifiers \citep{ovadia2019}. Our result shows that it also occurs in a multimodal affect pipeline, and that it defeats the two mechanisms that depend on confidence. The cascade reads high confidence as ``easy'' and escalates less: 72\% of clips on clean data, 37\% at 10\,dB and 17\% at 0\,dB. It therefore saves the most compute exactly when its answers are worst. Figure~\ref{fig:showcase} shows the pattern on a single clip: with 0\,dB noise, A1 assigned 0.99 to ``fearful'' for a happy face that V1 still recognised (0.89), and F-all followed the audio (0.99). Figure~\ref{fig:silent} shows one such stream. The pattern is not limited to the cheap stage. The confidence of the audio-only fusion LF(A0, A1) rose from 0.80 to 0.995 at 0\,dB while its accuracy fell from 70.9\% to 13.5\%. The confidence of F-all rose from 0.89 to 0.97 while its accuracy fell to 17.8\%. Temperature scaling, fitted on clean training data, lowered the level of confidence but did not change this pattern (F-all ECE 0.023 clean, 0.756 at 0\,dB). Confidence-weighted fusion, which weights each modality by one minus the normalised entropy of its posterior, fails for the same reason. It was significantly worse than plain late fusion under 10 and 0\,dB noise and in both combined conditions (e.g.\ 31.9\% vs 37.0\% at 10\,dB; Holm-adjusted $p=0.0005$). Under the visual impairments, where confidence did not rise, it was slightly better (not significant).
 
 Is the failure specific to wav2vec~2.0 or to a linear head? We repeated the analysis with a second self-supervised encoder, WavLM Base+ \citep{chen2022wavlm}, and with a nonlinear head, a multilayer perceptron with one hidden layer of 256 units, trained with early stopping and temperature-scaled on inner out-of-fold predictions (Online Resource~1, Table~S3). WavLM was more accurate than wav2vec~2.0 on clean data on all three corpora (RAVDESS 74.9\% against 71.9\%, CREMA-D 75.9\% against 70.3\%, CMU-MOSEI 52.0\% against 49.8\%, linear heads). The failure recurred for both encoders and both heads on the acted corpora. At 0\,dB accuracy fell to 14--17\% while mean confidence rose to 0.83--0.97 (ECE 0.66--0.81), and at 0\,dB the MLP head was more confident than the linear head in three of the four encoder--corpus pairs. On CMU-MOSEI confidence rose less, and for WavLM hardly at all (at most 0.60 against 0.47--0.49 on clean data; ECE 0.12--0.30), but it again failed to signal the loss of accuracy. On the acted corpora, a stronger encoder or a nonlinear head therefore did not remove the failure. We did not test fine-tuned encoders.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.55\textwidth]{Fig2.pdf}
+\includegraphics[width=0.55\textwidth]{Fig4.pdf}
 \caption{A silent failure. Rolling mean of stage-1 confidence on a stream of 240 clean clips followed by 240 clips with 0\,dB audio noise (fold 1, seed 0). Accuracy collapses after the change point while confidence rises. A one-sided Page--Hinkley test that watches for falling confidence stays silent. A two-sided ADWIN detector fires only after the confidence jump has persisted for several dozen clips}\label{fig:silent}
 \end{figure}
 
@@ -630,7 +645,7 @@ RAVDESS $\rightarrow$ CREMA-D & A1 & 0.427 [0.405, 0.451] & 0.67 & 0.238 \\
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.6\textwidth]{Fig3.pdf}
+\includegraphics[width=0.6\textwidth]{Fig5.pdf}
 \caption{Six-class accuracy on clean data within each corpus and across corpora, for models trained on clean data and with multi-condition training. Dashed line: chance}\label{fig:crosscorpus}
 \end{figure}
 
@@ -724,13 +739,13 @@ snr0+lowlight & 0.292 & 0.595 & 0.406 & 0.420 & 0.381 & 1.00 & 0.31 \\
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.62\textwidth]{Fig4.pdf}
+\includegraphics[width=0.62\textwidth]{Fig6.pdf}
 \caption{CMU-MOSEI. Upper panel: F-all accuracy by condition for clean training and multi-condition training (MCT), with 95\% cluster-bootstrap intervals over videos; dotted line: chance. Lower panel: mean detection rate on S5 streams against false marks per 1000 clips on clean control streams (S4) for the two monitor variants}\label{fig:mosei}
 \end{figure}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.5\textwidth]{Fig5.pdf}
+\includegraphics[width=0.5\textwidth]{Fig7.pdf}
 \caption{Four-class accuracy on clean data within and across corpora: models tested on CMU-MOSEI (top), and models trained on CMU-MOSEI and tested on RAVDESS (middle) and CREMA-D (bottom). Dotted line: chance}\label{fig:crosscorpus-mosei}
 \end{figure}
 \section{Discussion}\label{sec:discussion}

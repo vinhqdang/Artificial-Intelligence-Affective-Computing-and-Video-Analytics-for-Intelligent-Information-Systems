@@ -19,9 +19,24 @@ Audio is decoded to 16\,kHz mono. Video is sampled at about 5 frames per second 
 \end{itemize}
 None of the pre-trained models was trained with supervised emotion labels. CLIP's web-scale image--text pre-training may include emotion vocabulary and similar images, which is why we also test it zero-shot.
 
+Figure~\ref{fig:showcase} shows the pipeline on one clip of a held-out RAVDESS actor: the sampled frames with the detected face, the face crops passed to V0 and V1, the speech signal passed to A0 and A1, and the calibrated posteriors of the four models and of F-all.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/showcase_pipeline.pdf}
+\caption{The artifact on one clip of a held-out RAVDESS actor (fold 1; models trained on the clean clips of the other actors). Top: five of the sampled frames with the YuNet face box, and the face crops. Middle: log-mel spectrograms of the clean audio and of the same audio with white noise at 0\,dB. Bottom: calibrated posteriors of the four models and of F-all; the shaded column is the true emotion. With noisy audio the speech models are confidently wrong, and F-all follows them although the video is clean. The clip was chosen by a fixed rule: among the strong-intensity clips of the fold that F-all classifies correctly on clean data, the clip on which A1 is most confidently wrong at 0\,dB. Frames reproduced from RAVDESS \citep{livingstone2018}, CC BY-NC-SA 4.0}\label{fig:showcase}
+\end{figure}
+
 \subsection{Stream degradations}
 
 In Cycles~1--3 models are trained on clean data. In Cycle~4 they are trained on clean data plus one degraded copy, as described in Section~\ref{sec:envelope}. Test data are presented clean or under one of eight degradations that mimic common streaming impairments \citep{hendrycks2019}. On audio we add white Gaussian noise at a signal-to-noise ratio of 20, 10 or 0\,dB (\emph{snr20}, \emph{snr10}, \emph{snr0}). On video we apply three impairments to the full frame before face detection. \emph{compress} downscales to 320$\times$180, encodes with JPEG quality 8 and upscales again, emulating a low-bit-rate stream. \emph{lowlight} applies a gamma of 2.2, scales brightness by 0.35 and adds sensor noise ($\sigma=6$). \emph{blur} applies a Gaussian blur ($21\times21$ kernel, $\sigma=6$). Two combined conditions impair both channels: \emph{snr10+compress} and \emph{snr0+lowlight}. Noise is seeded by clip identifier, so every condition is exactly reproducible. The replication of Cycle~5 adds three \emph{realistic} degradations that were not used in Cycles~1--4. \emph{cafe5} and \emph{street5} add recorded noise from a cafeteria and from a street with traffic (DEMAND corpus, channel 1; \citealp{thiemann2013}), from a random segment, at 5\,dB SNR. Unlike white noise, these noises contain babble, clatter and low-frequency rumble. \emph{h264} re-encodes the video with the H.264 codec \citep{wiegand2003} at 320$\times$180 pixels and 100\,kbit/s, which produces the blocking and smearing typical of a congested video call. On CREMA-D and CMU-MOSEI we use the audio conditions snr10, snr0, cafe5 and street5, the video conditions compress, lowlight and h264, and the two combined conditions.
+Figure~\ref{fig:degradations} shows the visual conditions on real frames and the audio conditions on one utterance. Frames from CMU-MOSEI are not shown, because the people in these online videos did not consent to appear in a publication.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/showcase_degradations.pdf}
+\caption{The injected degradations. Top: the same RAVDESS frame clean and under the three synthetic visual impairments, and a CREMA-D frame clean and after H.264 re-encoding at 100\,kbit/s. Middle: the face crops seen by the visual models, with three of the frame descriptors used by the quality monitor (sharp.: log variance of the Laplacian; block.: blockiness ratio at 8-pixel block boundaries; luma: mean luminance), computed on the full frame. Bottom: log-mel spectrograms of the utterance of Fig.~\ref{fig:showcase} under the audio conditions. Frames reproduced from RAVDESS \citep{livingstone2018}, CC BY-NC-SA 4.0, and CREMA-D \citep{cao2014}, Open Database License}\label{fig:degradations}
+\end{figure}
 
 \subsection{Protocol, models and statistics}
 
