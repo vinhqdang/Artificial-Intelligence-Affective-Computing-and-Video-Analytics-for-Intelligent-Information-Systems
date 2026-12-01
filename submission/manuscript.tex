@@ -28,10 +28,10 @@
 \affil*[1]{\orgname{British University Vietnam}, \orgaddress{\city{Hung Yen}, \country{Vietnam}}}
 
 \abstract{%
-Affect recognition on live video must respect compute budgets and cope with degraded streams without labels. Following design science research, we iteratively built a multimodal artifact and evaluated its final design artificially on two acted corpora and on four clear-emotion classes of spontaneous online video, always with unseen speakers or videos. Late fusion of speech and visual foundation-model features reached 82.6\% accuracy over eight acted emotions and 55.8\% on online video. Running the speech model first cut compute by 38--48\%, or 22--29\% with both channels monitored. Under white noise, clean-trained models grew more confident as accuracy fell, silently disabling the cascade and confidence-based drift detection. Signal-quality monitors detected every injected step degradation in acted streams, but missed impairments already common in online video. Training on degraded data protected accuracy better than dropping flagged channels. We derive six design principles for affective video information systems.
+Affect recognition on live video must respect compute budgets and cope with degraded streams without labels. Following design science research, we iteratively built a multimodal artifact and evaluated its final design artificially on two acted corpora and on four clear-emotion classes of spontaneous online video, always with unseen speakers or videos. Late fusion of speech and visual foundation-model features reached 82.6\% accuracy over eight acted emotions and 55.8\% on online video. A cascade that runs the speech model first cut compute by 38--48\%, or 22--29\% with both channels monitored. Under white noise, clean-trained models grew more confident as accuracy fell, silently disabling the cascade and confidence-based drift detection. Signal-quality monitors detected every injected step degradation in acted streams, but missed impairments already common in online video. Training on degraded data protected accuracy better than dropping flagged channels. We derive six design principles for affective video information systems.
 }
 
-\keywords{Affective computing, Video analytics, Multimodal fusion, Concept drift, Cost-aware inference, Design science}
+\keywords{Affective computing, Video analytics, Multimodal fusion, Distribution shift, Cost-aware inference, Design science}
 
 \maketitle
 
