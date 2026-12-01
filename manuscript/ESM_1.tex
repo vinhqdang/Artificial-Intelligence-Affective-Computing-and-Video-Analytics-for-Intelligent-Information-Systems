@@ -36,8 +36,26 @@ Supplementary figures and tables. Figures and tables are numbered in the order i
 
 \begin{figure}[t]
 \centering
+\includegraphics[width=\textwidth]{figures/integrated.pdf}
+\caption{End-to-end evaluation. Left: accuracy against mean CPU cost per clip on clean streams. Right: accuracy on the degraded part of the streams for each condition}\label{fig:integrated}
+\end{figure}
+
+\begin{figure}[t]
+\centering
 \includegraphics[width=\textwidth]{figures/monitor_scores.pdf}
 \caption{Scores of the label-free input monitors on held-out actors (log of normalised Mahalanobis distance; 0 is the per-clip threshold). Percentages give the share of clips above the threshold. Each monitor's score shifts under every impairment of its channel. Under moderate degradation most clips stay below the per-clip threshold, but the shift in the mean is easy to detect at stream level}\label{fig:monitors}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/ext_monitors.pdf}
+\caption{Detection rate on streams that degrade within speaker-blocked sessions (S5) against false marks per 1000 clips on speaker-blocked clean streams (S4). Upper left is better. QD+SPK coincides with QD}\label{fig:monitors-ext}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/ext_realistic.pdf}
+\caption{F-all accuracy under the realistic degradations for clean-trained and multi-condition-trained models, with 95\% cluster-bootstrap intervals}\label{fig:realistic}
 \end{figure}
 
 \begin{figure}[t]
@@ -54,31 +72,15 @@ Supplementary figures and tables. Figures and tables are numbered in the order i
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{figures/integrated.pdf}
-\caption{End-to-end evaluation. Left: accuracy against mean CPU cost per clip on clean streams. Right: accuracy on the degraded part of the streams for each condition}\label{fig:integrated}
-\end{figure}
-
-\begin{figure}[t]
-\centering
 \includegraphics[width=0.55\textwidth]{figures/attribution.pdf}
 \caption{Modality attribution for F-all: mean share of the evidence for the predicted class that comes from the audio models (A0+A1) and from the visual models (V0+V1), by true emotion}\label{fig:attr}
 \end{figure}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.6\textwidth]{figures/ext_realistic.pdf}
-\caption{F-all accuracy under the realistic degradations for clean-trained and multi-condition-trained models, with 95\% cluster-bootstrap intervals}\label{fig:realistic}
-\end{figure}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.55\textwidth]{figures/ext_monitors.pdf}
-\caption{Detection rate on streams that degrade within speaker-blocked sessions (S5) against false marks per 1000 clips on speaker-blocked clean streams (S4). Upper left is better. QD+SPK coincides with QD}\label{fig:monitors-ext}
-\end{figure}
+\clearpage
 
 \begin{table}[ht]
 \setlength{\tabcolsep}{3pt}
-\caption{Uncertainty of the stream-level monitor results of Cycles~5 and~6. Each cell: rate, 95\% Clopper--Pearson interval over streams, and 95\% $t$-interval over folds (6, 7 and 5 folds). Streams of a fold reuse the same clips, so the interval over streams is too narrow and the interval over folds is the more honest one. $^a$One-sided 95\% bound when every fold has a rate of 0 or 1, treating each fold as one observation. S1 and S5: detection rate over all degraded conditions; S4: share of clean streams with a false mark}\label{tab:streamci}
+\caption{Uncertainty of the stream-level monitor results on the three corpora. Each cell: rate, 95\% Clopper--Pearson interval over streams, and 95\% $t$-interval over folds (6, 7 and 5 folds). Streams of a fold reuse the same clips, so the interval over streams is too narrow and the interval over folds is the more honest one. $^a$One-sided 95\% bound when every fold has a rate of 0 or 1, treating each fold as one observation. S1 and S5: detection rate over all degraded conditions; S4: share of clean streams with a false mark}\label{tab:streamci}
 \centering\scriptsize
 \begin{tabular}{@{}llp{0.24\textwidth}p{0.24\textwidth}p{0.24\textwidth}@{}}
 \toprule
@@ -90,6 +92,91 @@ CREMA-D & QD & 1.00 [1.00, 1.00] $\geq$0.65$^a$ & 0.97 [0.96, 0.98] [0.96, 0.99]
 CREMA-D & CONTENT & 0.88 [0.86, 0.90] [0.88, 0.89] & 0.87 [0.85, 0.89] [0.85, 0.88] & 0.61 [0.52, 0.69] [0.46, 0.76] \\
 CMU-MOSEI & QD & 0.54 [0.51, 0.57] [0.50, 0.58] & 0.55 [0.52, 0.58] [0.49, 0.61] & 0.03 [0.01, 0.09] [0.00, 0.11] \\
 CMU-MOSEI & CONTENT & 0.19 [0.17, 0.22] [0.10, 0.29] & 0.23 [0.20, 0.26] [0.17, 0.29] & 0.02 [0.00, 0.07] [0.00, 0.05] \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{End-to-end CPU timing of the final design (seconds per clip; mean over 40 clips per corpus and three repeats, one thread, idle machine; SD over repeats in parentheses). System costs are composed from the measured components and the clean escalation rate of the A1-first cascade (RAVDESS 0.37, CREMA-D 0.47, CMU-MOSEI 0.48). Saving relative to F-all in the same timing}\label{tab:e2e}
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & RAVDESS & CREMA-D & CMU-MOSEI \\
+\midrule
+Audio decoding & 0.075 (0.001) & 0.055 (0.003) & 0.072 (0.003) \\
+A0 (prosody) & 0.030 (0.000) & 0.024 (0.003) & 0.039 (0.002) \\
+A1 (wav2vec~2.0) & 0.456 (0.007) & 0.341 (0.018) & 0.716 (0.016) \\
+Audio quality descriptors & 0.003 (0.000) & 0.002 (0.000) & 0.004 (0.000) \\
+Video decoding & 0.175 (0.005) & 0.038 (0.001) & 0.162 (0.007) \\
+Face detection and cropping & 0.273 (0.003) & 0.174 (0.009) & 0.298 (0.016) \\
+Visual quality descriptors & 0.341 (0.008) & 0.044 (0.003) & 0.194 (0.025) \\
+V0 (MobileNetV3) & 0.088 (0.003) & 0.052 (0.005) & 0.101 (0.010) \\
+V1 (CLIP) & 1.280 (0.009) & 0.877 (0.030) & 1.489 (0.047) \\
+\midrule
+F-all & 2.38 & 1.56 & 2.88 \\
+A1-first cascade, no monitoring & 1.21 ($-$49\%) & 0.95 ($-$39\%) & 1.80 ($-$37\%) \\
+Final design (A1-first + QD monitors on every clip) & 1.84 ($-$23\%) & 1.10 ($-$29\%) & 2.23 ($-$22\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Subject-independent recognition on RAVDESS (1440 clips, 24 actors, six folds). 95\% CIs from a cluster bootstrap over actors. Cost: mean CPU seconds per clip}\label{tab:main}
+\centering\footnotesize
+\begin{tabular}{@{}lccr@{}}
+\toprule
+System & Accuracy [95\% CI] & Macro-F1 [95\% CI] & Cost \\
+\midrule
+A0 prosody & 0.477 [0.436, 0.519] & 0.465 [0.423, 0.505] & 0.16 \\
+A1 wav2vec 2.0 & 0.721 [0.678, 0.758] & 0.715 [0.676, 0.752] & 0.48 \\
+V0 MobileNetV3 & 0.476 [0.412, 0.540] & 0.473 [0.410, 0.536] & 0.58 \\
+V1 CLIP & 0.599 [0.560, 0.642] & 0.592 [0.552, 0.636] & 1.39 \\
+V1-ZS CLIP zero-shot & 0.200 [0.171, 0.229] & 0.161 [0.126, 0.193] & 1.39 \\
+\midrule
+F-cheap: LF(A0, V0) & 0.626 [0.569, 0.687] & 0.618 [0.561, 0.679] & 0.74 \\
+EF-full: concat(A1, V1) & 0.791 [0.749, 0.832] & 0.786 [0.744, 0.826] & 1.87 \\
+F-full: LF(A1, V1) & 0.825 [0.785, 0.861] & 0.821 [0.779, 0.858] & 1.87 \\
+F-all: LF(A0, A1, V0, V1) & \textbf{0.826} [0.778, 0.870] & \textbf{0.822} [0.773, 0.867] & 2.01 \\
+\midrule
+Cascade, stage 1 = A0+V0 & 0.815 [0.762, 0.862] & 0.811 [0.760, 0.859] & 1.65 \\
+Cascade, stage 1 = A1 & 0.800 [0.752, 0.843] & 0.796 [0.749, 0.839] & 1.05 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Cascade operating points fixed on training data and applied to held-out actors. Saving relative to F-all (2.008\,s per clip, accuracy 0.826). $p$: Wilcoxon test of per-actor accuracy against F-all, Holm-adjusted over the eight first stages. RAVDESS}\label{tab:orders}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Stage 1 & Stage-1 cost & Escalation & Mean cost & Saving & Accuracy & $p_\text{Holm}$ \\
+\midrule
+A0 & 0.162 & 0.869 & 1.767 & 12.0\% & 0.814 & 0.061 \\
+V0 & 0.576 & 0.866 & 1.816 & 9.6\% & 0.803 & 0.270 \\
+A0+V0 & 0.738 & 0.715 & 1.645 & 18.0\% & 0.815 & 0.061 \\
+A1 & 0.483 & 0.369 & 1.045 & 47.9\% & 0.800 & 0.038 \\
+A0+A1 & 0.555 & 0.521 & 1.312 & 34.7\% & 0.812 & 0.105 \\
+A1+V0 & 1.059 & 0.237 & 1.284 & 36.1\% & 0.808 & 0.041 \\
+A0+A1+V0 & 1.131 & 0.309 & 1.402 & 30.2\% & 0.810 & 0.105 \\
+V1 & 1.388 & 0.764 & 1.861 & 7.3\% & 0.808 & 0.105 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{End-to-end evaluation of the integrated artifact on simulated streams (6 folds $\times$ 20 seeds). Accuracy and mean CPU seconds per clip on clean control streams and on the degraded segment. Both variants use clean-trained models, content monitors and an LF(A0, A1) first stage. IS-A: visual monitor only on escalated clips; IS-B: visual monitor on every clip. RAVDESS}\label{tab:integrated}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Clean stream} & \multicolumn{2}{c}{snr10 (degraded)} & \multicolumn{2}{c}{compress (degraded)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+System & Acc. & Cost & Acc. & Cost & Acc. & Cost \\
+\midrule
+F-all (no monitoring) & 0.826 & 2.01 & 0.370 & 2.01 & 0.702 & 2.01 \\
+A1-first cascade (no monitoring) & 0.800 & 1.05 & 0.347 & 1.06 & 0.730 & 1.05 \\
+Stream-level gating on F-all & 0.826 & 2.01 & 0.603 & 1.64 & 0.709 & 1.19 \\
+Integrated IS-A & 0.811 & 1.32 & 0.596 & 1.56 & 0.708 & 0.75 \\
+Integrated IS-B & 0.811 & 1.59 & 0.596 & 1.59 & 0.709 & 1.16 \\
 \botrule
 \end{tabular}
 \end{table}
@@ -181,91 +268,6 @@ CMU-MOSEI & false alarms/1000 & 0.00 & 0.06 & 0.00 & 0.03 & 0.00 & 0.68 \\
 \end{table}
 
 \begin{table}[ht]
-\caption{End-to-end CPU timing of the final design (seconds per clip; mean over 40 clips per corpus and three repeats, one thread, idle machine; SD over repeats in parentheses). System costs are composed from the measured components and the clean escalation rate of the A1-first cascade (RAVDESS 0.37, CREMA-D 0.47, CMU-MOSEI 0.48). Saving relative to F-all in the same timing}\label{tab:e2e}
-\centering\footnotesize
-\begin{tabular}{@{}lccc@{}}
-\toprule
- & RAVDESS & CREMA-D & CMU-MOSEI \\
-\midrule
-Audio decoding & 0.075 (0.001) & 0.055 (0.003) & 0.072 (0.003) \\
-A0 (prosody) & 0.030 (0.000) & 0.024 (0.003) & 0.039 (0.002) \\
-A1 (wav2vec~2.0) & 0.456 (0.007) & 0.341 (0.018) & 0.716 (0.016) \\
-Audio quality descriptors & 0.003 (0.000) & 0.002 (0.000) & 0.004 (0.000) \\
-Video decoding & 0.175 (0.005) & 0.038 (0.001) & 0.162 (0.007) \\
-Face detection and cropping & 0.273 (0.003) & 0.174 (0.009) & 0.298 (0.016) \\
-Visual quality descriptors & 0.341 (0.008) & 0.044 (0.003) & 0.194 (0.025) \\
-V0 (MobileNetV3) & 0.088 (0.003) & 0.052 (0.005) & 0.101 (0.010) \\
-V1 (CLIP) & 1.280 (0.009) & 0.877 (0.030) & 1.489 (0.047) \\
-\midrule
-F-all & 2.38 & 1.56 & 2.88 \\
-A1-first cascade, no monitoring & 1.21 ($-$49\%) & 0.95 ($-$39\%) & 1.80 ($-$37\%) \\
-Final design (A1-first + QD monitors on every clip) & 1.84 ($-$23\%) & 1.10 ($-$29\%) & 2.23 ($-$22\%) \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[ht]
-\caption{CREMA-D group audit on clean data (six classes): accuracy by sex, age band and race for each single model and F-all, and the female-minus-male gap, with 95\% cluster-bootstrap intervals over actors. Groups with fewer than 10 actors are too small for conclusions}\label{tab:groups}
-\centering\scriptsize
-\begin{tabular}{@{}lllrrr@{}}
-\toprule
-Model & Attribute & Group & Actors & Acc. & 95\% CI \\
-\midrule
-A0 & sex & female & 43 & 0.559 & [0.520, 0.594] \\
-A0 & sex & male & 48 & 0.505 & [0.467, 0.541] \\
-A0 & age & 30-49 & 39 & 0.492 & [0.456, 0.531] \\
-A0 & age & 50+ & 18 & 0.562 & [0.502, 0.616] \\
-A0 & age & <30 & 34 & 0.558 & [0.515, 0.604] \\
-A0 & race & African American & 22 & 0.511 & [0.456, 0.566] \\
-A0 & race & Asian & 7 & 0.500 & [0.452, 0.538] \\
-A0 & race & Caucasian & 61 & 0.539 & [0.507, 0.573] \\
-A0 & race & Unknown & 1 & 0.667 & [0.667, 0.667] \\
-A1 & sex & female & 43 & 0.728 & [0.690, 0.762] \\
-A1 & sex & male & 48 & 0.681 & [0.641, 0.721] \\
-A1 & age & 30-49 & 39 & 0.706 & [0.668, 0.744] \\
-A1 & age & 50+ & 18 & 0.699 & [0.641, 0.745] \\
-A1 & age & <30 & 34 & 0.703 & [0.654, 0.751] \\
-A1 & race & African American & 22 & 0.680 & [0.623, 0.735] \\
-A1 & race & Asian & 7 & 0.660 & [0.599, 0.716] \\
-A1 & race & Caucasian & 61 & 0.714 & [0.679, 0.747] \\
-A1 & race & Unknown & 1 & 0.875 & [0.875, 0.875] \\
-V0 & sex & female & 43 & 0.535 & [0.501, 0.572] \\
-V0 & sex & male & 48 & 0.479 & [0.432, 0.520] \\
-V0 & age & 30-49 & 39 & 0.495 & [0.453, 0.537] \\
-V0 & age & 50+ & 18 & 0.401 & [0.345, 0.454] \\
-V0 & age & <30 & 34 & 0.574 & [0.532, 0.618] \\
-V0 & race & African American & 22 & 0.494 & [0.447, 0.545] \\
-V0 & race & Asian & 7 & 0.494 & [0.434, 0.556] \\
-V0 & race & Caucasian & 61 & 0.510 & [0.471, 0.548] \\
-V0 & race & Unknown & 1 & 0.583 & [0.583, 0.583] \\
-V1 & sex & female & 43 & 0.618 & [0.577, 0.659] \\
-V1 & sex & male & 48 & 0.548 & [0.500, 0.594] \\
-V1 & age & 30-49 & 39 & 0.591 & [0.542, 0.636] \\
-V1 & age & 50+ & 18 & 0.488 & [0.421, 0.560] \\
-V1 & age & <30 & 34 & 0.620 & [0.568, 0.670] \\
-V1 & race & African American & 22 & 0.564 & [0.504, 0.633] \\
-V1 & race & Asian & 7 & 0.543 & [0.451, 0.624] \\
-V1 & race & Caucasian & 61 & 0.594 & [0.555, 0.630] \\
-V1 & race & Unknown & 1 & 0.458 & [0.458, 0.458] \\
-F-all & sex & female & 43 & 0.828 & [0.799, 0.858] \\
-F-all & sex & male & 48 & 0.768 & [0.737, 0.801] \\
-F-all & age & 30-49 & 39 & 0.785 & [0.747, 0.824] \\
-F-all & age & 50+ & 18 & 0.768 & [0.715, 0.824] \\
-F-all & age & <30 & 34 & 0.824 & [0.785, 0.859] \\
-F-all & race & African American & 22 & 0.771 & [0.729, 0.811] \\
-F-all & race & Asian & 7 & 0.802 & [0.759, 0.857] \\
-F-all & race & Caucasian & 61 & 0.805 & [0.775, 0.836] \\
-F-all & race & Unknown & 1 & 0.750 & [0.750, 0.750] \\
-A0 & sex gap (female - male) &  & 91 & 0.054 & [0.003, 0.105] \\
-A1 & sex gap (female - male) &  & 91 & 0.046 & [-0.007, 0.102] \\
-V0 & sex gap (female - male) &  & 91 & 0.056 & [0.001, 0.111] \\
-V1 & sex gap (female - male) &  & 91 & 0.070 & [0.006, 0.129] \\
-F-all & sex gap (female - male) &  & 91 & 0.060 & [0.016, 0.108] \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[ht]
 \caption{Stream variants. S1-disjoint: clean and degraded halves use disjoint clips of the test fold. S1-gradual: after 240 clean clips, each clip is degraded with a probability that rises linearly over 240 clips. Detection rate (median delay in clips after the onset). No monitor raised a false mark before the onset}\label{tab:variants}
 \centering\scriptsize
 \begin{tabular}{@{}llrrrr@{}}
@@ -303,6 +305,69 @@ CMU-MOSEI & h264 & 0.00 (--) & 0.00 (--) & 0.00 (--) & 0.00 (--) \\
 CMU-MOSEI & snr10+compress & 1.00 (23) & 0.53 (55) & 0.76 (113) & 0.16 (208) \\
 CMU-MOSEI & snr0+lowlight & 1.00 (23) & 0.27 (119) & 0.91 (112) & 0.01 (208) \\
 \bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Share of test clips (\%) whose monitor score exceeds the per-clip P99 threshold, by condition, for monitors fitted on the clean training clips of each fold (mean over folds). Produced by \texttt{diag\_qd\_envelope.py}.}\label{tab:envelope}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{CREMA-D} & \multicolumn{2}{c}{CMU-MOSEI} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Channel and condition & QD & CONTENT & QD & CONTENT \\
+\midrule
+audio clean & 1.1 & 1.1 & 1.0 & 1.0 \\
+audio snr10 & 100.0 & 40.4 & 0.9 & 0.1 \\
+audio snr0 & 100.0 & 100.0 & 94.2 & 0.1 \\
+audio cafe5 & 94.9 & 4.1 & 0.6 & 0.2 \\
+audio street5 & 86.0 & 0.1 & 0.6 & 0.2 \\
+\midrule
+video clean & 1.1 & 1.5 & 1.2 & 1.5 \\
+video compress & 11.8 & 79.3 & 0.4 & 0.6 \\
+video lowlight & 86.8 & 16.8 & 0.2 & 1.0 \\
+video h264 & 0.9 & 7.5 & 0.5 & 0.9 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Accuracy on the degraded part of the simulated streams (240 clean clips followed by 240 degraded; 6 folds $\times$ 20 seeds). LF: plain fusion of all models. Clip: clip-level gating. Stream: stream-level gating. Content monitors, clean-trained models, RAVDESS. Oracle: the truly degraded channel is dropped at the change point. Cost: mean CPU seconds per clip for stream-level gating over the whole stream, half of which is clean. $p$: Wilcoxon, stream-level gating vs LF over 24 actors, Holm-adjusted.}\label{tab:gating}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Condition & LF & Clip & Stream & Oracle & Cost & $p_\text{Holm}$ \\
+\midrule
+snr20 & 0.622 & 0.617 & 0.621 & 0.622 & 1.83 & 1.000 \\
+snr10 & 0.370 & 0.401 & \textbf{0.603} & 0.622 & 1.83 & $<$0.001 \\
+snr0 & 0.178 & 0.465 & \textbf{0.593} & 0.622 & 1.82 & $<$0.001 \\
+compress & 0.702 & 0.716 & 0.709 & 0.709 & 1.60 & 1.000 \\
+lowlight & 0.684 & 0.699 & 0.706 & 0.709 & 1.61 & 1.000 \\
+blur & 0.734 & 0.729 & 0.715 & 0.709 & 1.63 & 1.000 \\
+snr10+compress & 0.360 & 0.271 & 0.360 & 0.360 & 2.01 & 1.000 \\
+snr0+lowlight & 0.166 & 0.249 & 0.174 & 0.166 & 2.00 & 0.013 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Accuracy of F-all on the degraded part of the simulated streams for clean training and multi-condition training (MCT), with and without stream-level gating. Gating uses either monitors fitted on clean data (clean-fit) or monitors fitted on the multi-condition training data (envelope). $\dagger$: condition seen in MCT training. $p$: Wilcoxon over 24 actors, Holm-adjusted over 8 conditions; * $p<0.05$ for the comparison with MCT without gating. Content monitors, RAVDESS}\label{tab:mct}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Clean training} & \multicolumn{3}{c}{Multi-condition training} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-6}
+Condition & No gating & Clean-fit gating & No gating & Clean-fit gating & Envelope gating \\
+\midrule
+snr20 & 0.622 & 0.621 & 0.797 & 0.628* & 0.797 \\
+snr10$^\dagger$ & 0.370 & 0.603 & 0.806 & 0.619* & 0.806 \\
+snr0 & 0.178 & 0.593 & 0.597 & 0.605 & 0.597 \\
+compress$^\dagger$ & 0.702 & 0.709 & 0.803 & 0.712* & 0.803 \\
+lowlight & 0.684 & 0.706 & 0.678 & 0.703 & 0.703 \\
+blur & 0.734 & 0.715 & 0.769 & 0.717* & 0.766 \\
+snr10+compress$^\dagger$ & 0.360 & 0.360 & 0.789 & 0.789 & 0.789 \\
+snr0+lowlight & 0.166 & 0.174 & 0.420 & 0.419 & 0.393 \\
+\botrule
 \end{tabular}
 \end{table}
 
@@ -414,29 +479,6 @@ CMU-MOSEI & MCT, no gate - clean-trained, no gate & video-blocked & -0.0 & [-1.2
 \end{table}
 
 \begin{table}[ht]
-\caption{Share of test clips (\%) whose monitor score exceeds the per-clip P99 threshold, by condition, for monitors fitted on the clean training clips of each fold (mean over folds). Produced by \texttt{diag\_qd\_envelope.py}.}\label{tab:envelope}
-\centering\footnotesize
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
- & \multicolumn{2}{c}{CREMA-D} & \multicolumn{2}{c}{CMU-MOSEI} \\
-\cmidrule(lr){2-3}\cmidrule(l){4-5}
-Channel and condition & QD & CONTENT & QD & CONTENT \\
-\midrule
-audio clean & 1.1 & 1.1 & 1.0 & 1.0 \\
-audio snr10 & 100.0 & 40.4 & 0.9 & 0.1 \\
-audio snr0 & 100.0 & 100.0 & 94.2 & 0.1 \\
-audio cafe5 & 94.9 & 4.1 & 0.6 & 0.2 \\
-audio street5 & 86.0 & 0.1 & 0.6 & 0.2 \\
-\midrule
-video clean & 1.1 & 1.5 & 1.2 & 1.5 \\
-video compress & 11.8 & 79.3 & 0.4 & 0.6 \\
-video lowlight & 86.8 & 16.8 & 0.2 & 1.0 \\
-video h264 & 0.9 & 7.5 & 0.5 & 0.9 \\
-\botrule
-\end{tabular}
-\end{table}
-
-\begin{table}[ht]
 \caption{Cross-corpus F-all on clean data (clean training): recall / share of predictions per true class (neutral, happy, sad, angry). Lower part: balanced accuracy of a logistic regression that tells two corpora apart from clean features (five-fold cross-validation)}\label{tab:crossclass}
 \centering\scriptsize
 \begin{tabular}{@{}lrrrr@{}}
@@ -452,6 +494,67 @@ CMU-MOSEI $\to$ CREMA-D & 0.65 / 0.47 & 0.77 / 0.35 & 0.26 / 0.11 & 0.22 / 0.07 
 RAVDESS vs CREMA-D & \multicolumn{4}{l}{1.000 / 1.000 / 1.000 / 1.000} \\
 RAVDESS vs CMU-MOSEI & \multicolumn{4}{l}{0.998 / 1.000 / 1.000 / 1.000} \\
 CREMA-D vs CMU-MOSEI & \multicolumn{4}{l}{0.998 / 1.000 / 1.000 / 1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{CREMA-D group audit on clean data (six classes): accuracy by sex, age band and race for each single model and F-all, and the female-minus-male gap, with 95\% cluster-bootstrap intervals over actors. Groups with fewer than 10 actors are too small for conclusions}\label{tab:groups}
+\centering\scriptsize
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Model & Attribute & Group & Actors & Acc. & 95\% CI \\
+\midrule
+A0 & sex & female & 43 & 0.559 & [0.520, 0.594] \\
+A0 & sex & male & 48 & 0.505 & [0.467, 0.541] \\
+A0 & age & 30-49 & 39 & 0.492 & [0.456, 0.531] \\
+A0 & age & 50+ & 18 & 0.562 & [0.502, 0.616] \\
+A0 & age & <30 & 34 & 0.558 & [0.515, 0.604] \\
+A0 & race & African American & 22 & 0.511 & [0.456, 0.566] \\
+A0 & race & Asian & 7 & 0.500 & [0.452, 0.538] \\
+A0 & race & Caucasian & 61 & 0.539 & [0.507, 0.573] \\
+A0 & race & Unknown & 1 & 0.667 & [0.667, 0.667] \\
+A1 & sex & female & 43 & 0.728 & [0.690, 0.762] \\
+A1 & sex & male & 48 & 0.681 & [0.641, 0.721] \\
+A1 & age & 30-49 & 39 & 0.706 & [0.668, 0.744] \\
+A1 & age & 50+ & 18 & 0.699 & [0.641, 0.745] \\
+A1 & age & <30 & 34 & 0.703 & [0.654, 0.751] \\
+A1 & race & African American & 22 & 0.680 & [0.623, 0.735] \\
+A1 & race & Asian & 7 & 0.660 & [0.599, 0.716] \\
+A1 & race & Caucasian & 61 & 0.714 & [0.679, 0.747] \\
+A1 & race & Unknown & 1 & 0.875 & [0.875, 0.875] \\
+V0 & sex & female & 43 & 0.535 & [0.501, 0.572] \\
+V0 & sex & male & 48 & 0.479 & [0.432, 0.520] \\
+V0 & age & 30-49 & 39 & 0.495 & [0.453, 0.537] \\
+V0 & age & 50+ & 18 & 0.401 & [0.345, 0.454] \\
+V0 & age & <30 & 34 & 0.574 & [0.532, 0.618] \\
+V0 & race & African American & 22 & 0.494 & [0.447, 0.545] \\
+V0 & race & Asian & 7 & 0.494 & [0.434, 0.556] \\
+V0 & race & Caucasian & 61 & 0.510 & [0.471, 0.548] \\
+V0 & race & Unknown & 1 & 0.583 & [0.583, 0.583] \\
+V1 & sex & female & 43 & 0.618 & [0.577, 0.659] \\
+V1 & sex & male & 48 & 0.548 & [0.500, 0.594] \\
+V1 & age & 30-49 & 39 & 0.591 & [0.542, 0.636] \\
+V1 & age & 50+ & 18 & 0.488 & [0.421, 0.560] \\
+V1 & age & <30 & 34 & 0.620 & [0.568, 0.670] \\
+V1 & race & African American & 22 & 0.564 & [0.504, 0.633] \\
+V1 & race & Asian & 7 & 0.543 & [0.451, 0.624] \\
+V1 & race & Caucasian & 61 & 0.594 & [0.555, 0.630] \\
+V1 & race & Unknown & 1 & 0.458 & [0.458, 0.458] \\
+F-all & sex & female & 43 & 0.828 & [0.799, 0.858] \\
+F-all & sex & male & 48 & 0.768 & [0.737, 0.801] \\
+F-all & age & 30-49 & 39 & 0.785 & [0.747, 0.824] \\
+F-all & age & 50+ & 18 & 0.768 & [0.715, 0.824] \\
+F-all & age & <30 & 34 & 0.824 & [0.785, 0.859] \\
+F-all & race & African American & 22 & 0.771 & [0.729, 0.811] \\
+F-all & race & Asian & 7 & 0.802 & [0.759, 0.857] \\
+F-all & race & Caucasian & 61 & 0.805 & [0.775, 0.836] \\
+F-all & race & Unknown & 1 & 0.750 & [0.750, 0.750] \\
+A0 & sex gap (female - male) &  & 91 & 0.054 & [0.003, 0.105] \\
+A1 & sex gap (female - male) &  & 91 & 0.046 & [-0.007, 0.102] \\
+V0 & sex gap (female - male) &  & 91 & 0.056 & [0.001, 0.111] \\
+V1 & sex gap (female - male) &  & 91 & 0.070 & [0.006, 0.129] \\
+F-all & sex gap (female - male) &  & 91 & 0.060 & [0.016, 0.108] \\
 \bottomrule
 \end{tabular}
 \end{table}

@@ -1,6 +1,6 @@
 \section{The Artifact}\label{sec:artifact}
 
-Figure~\ref{fig:architecture} shows the general structure of the artifact. The set of models in stage 1 is configurable. The figure shows the cheap pair A0+V0 used in Cycle~1. Following DP1, the integrated variants evaluated in Section~\ref{sec:results} use A0+A1. Cycle~4 keeps this structure and changes two things: the models are trained on clean and degraded data, and the monitors used for gating are fitted on the same data (Section~\ref{sec:envelope}). Cycle~5 changes what the monitors observe: instead of the cheap content features, they score descriptors of signal quality (Section~\ref{sec:qd}). Each incoming utterance-length clip is split into an audio channel and a visual channel. In the fully monitored configuration, the monitor inputs (cheap features in Cycles~2--4, quality descriptors in Cycle~5) are computed for both channels on every clip. Expensive features are computed only when the cascade escalates a clip and the channel is currently trusted. Per-model classifiers produce calibrated class probabilities, which are combined by late fusion over the set of active models. A monitoring layer watches the input statistics of each channel and switches channels in and out of fusion.
+Figure~\ref{fig:architecture} shows the final artifact. Each incoming utterance-length clip is split into an audio channel and a visual channel. Stage~1 is the self-supervised speech model A1, which is computed on every clip. If its calibrated confidence is low, the clip is escalated, and the remaining models are computed for the channels that are currently trusted. Per-model classifiers produce calibrated class probabilities, which are combined by late fusion over the set of active models. All models are trained on clean data together with degraded copies (Section~\ref{sec:envelope}). A monitoring layer computes descriptors of signal quality for both channels on every clip (Section~\ref{sec:qd}), detects changes at the level of the stream, and switches channels in and out of fusion only for shifts outside the conditions the models were trained for. The subsections below describe the components; where a simpler alternative was evaluated and rejected during the design, we say so briefly.
 
 \begin{figure}[t]
 \centering
@@ -18,31 +18,31 @@ Figure~\ref{fig:architecture} shows the general structure of the artifact. The s
 \node[box] (in) at (0,1) {Video stream\\(utterance clips)};
 \node[box] (adec) at (2.7,2.6) {Audio decoding\\16 kHz mono};
 \node[box] (vdec) at (2.7,-0.6) {Frame sampling,\\face detection};
-\node[cheap] (a0) at (5.5,2.6) {A0: prosody};
-\node[cheap] (v0) at (5.5,-0.6) {V0: MobileNetV3};
-\node[exp] (a1) at (5.5,4.6) {A1: wav2vec 2.0};
+\node[cheap] (a1) at (5.5,2.6) {A1: wav2vec 2.0};
+\node[exp] (v0) at (5.5,-0.6) {V0: MobileNetV3};
+\node[exp] (a0) at (5.5,4.6) {A0: prosody};
 \node[exp] (v1) at (5.5,-2.6) {V1: CLIP ViT-B/32};
 \node[mon] (amon) at (8.4,3.6) {Audio monitor: quality\\descriptors + ADWIN};
 \node[mon] (vmon) at (8.4,-1.6) {Visual monitor: quality\\descriptors + ADWIN};
-\node[box] (s1) at (8.4,1) {Stage 1: late\\fusion + temp.};
+\node[box] (s1) at (8.4,1) {Stage 1: A1\\+ temperature};
 \node[box] (gate) at (11.2,1) {Escalate if $c<\tau$\\or channel alarm};
 \node[box] (fuse) at (14.2,1) {Late fusion over\\healthy channels};
 \node[box] (out) at (17.2,1) {Calibrated estimate,\\attribution, alarms};
 
 \draw[arr] (in.north) |- (adec.west);
 \draw[arr] (in.south) |- (vdec.west);
-\draw[arr] (adec) -- (a0);
-\draw[arr] (vdec) -- (v0);
-\draw[darr] (adec.north) |- (a1.west);
+\draw[arr] (adec) -- (a1);
+\draw[darr] (vdec) -- (v0);
+\draw[darr] (adec.north) |- (a0.west);
 \draw[darr] (vdec.south) |- (v1.west);
-\draw[arr] (a0.east) -| ([xshift=-3mm]s1.north);
-\draw[arr] (v0.east) -| ([xshift=-3mm]s1.south);
+\draw[arr] (a1.east) -| ([xshift=-3mm]s1.north);
+\draw[darr] (v0.east) -| ([xshift=6mm]fuse.south);
 \draw[marr] ([yshift=2mm]adec.east) -- ++(0.45,0) |- (amon.west);
 \draw[marr] ([yshift=-2mm]vdec.east) -- ++(0.45,0) |- (vmon.west);
 \draw[arr] (s1) -- (gate);
 \draw[arr] (gate) -- node[above]{yes} (fuse);
 \draw[arr] (fuse) -- (out);
-\draw[darr] (a1.east) -| ([xshift=3mm]fuse.north);
+\draw[darr] (a0.east) -| ([xshift=3mm]fuse.north);
 \draw[darr] (v1.east) -| ([xshift=3mm]fuse.south);
 \draw[marr] (amon.east) -| ([xshift=-3mm]fuse.north);
 \draw[marr] ([xshift=-3mm]gate.north |- amon.east) -- ([xshift=-3mm]gate.north);
@@ -55,7 +55,7 @@ Figure~\ref{fig:architecture} shows the general structure of the artifact. The s
 \draw[arr] ([xshift=4mm]gate.north) |- (16.6,2.3) -- ([xshift=-6mm]out.north);
 \node[above, font=\scriptsize] at (12.0,2.3) {no: emit stage-1 label};
 \end{tikzpicture}}
-\caption{Architecture of the final artifact. Blue: cheap extractors, always computed. Orange: expensive extractors, computed only on escalation and only for channels in the healthy state (dashed arrows). Green: label-free monitoring layer, which in the final design (Cycle~5) scores quality descriptors computed directly from the decoded signals}\label{fig:architecture}
+\caption{Architecture of the final artifact. Blue: the stage-1 model, computed on every clip. Orange: further models, computed only on escalation and only for channels in the healthy state (dashed arrows). Green: label-free monitoring layer, which scores quality descriptors computed directly from the decoded audio and from every sampled frame. Frames are decoded and faces detected on every clip for the visual monitor}\label{fig:architecture}
 \end{figure}
 
 \subsection{Modality models and calibrated late fusion}
@@ -68,11 +68,11 @@ For an active set $S\subseteq\mathcal{M}$, late fusion multiplies the calibrated
 \begin{equation}\label{eq:lf}
 p_S(k\mid x) \propto \exp\!\Big(\tfrac{1}{T_S}\sum_{m\in S}\log p_m(k\mid x)\Big).
 \end{equation}
-Late fusion was chosen deliberately, for two reasons. Any subset of modalities can be fused without retraining, which is what modality gating requires, and each modality's contribution to a decision can be read off additively (DR5). The second temperature corrects the over-confidence that the product rule produces when modalities are treated as independent. This recalibration was added in Cycle~2. In Cycle~1, and in the Cycle~1 results reported in Section~\ref{sec:results}, $T_S=1$. We fit $T_S$ for the cheap stage and for the full set of four models in each training fold, and the full-set temperature is reused for subsets of active models. A temperature does not change which class has the highest score, so it affects confidence and calibration but never accuracy.
+Late fusion was chosen deliberately, for two reasons. Any subset of modalities can be fused without retraining, which is what modality gating requires, and each modality's contribution to a decision can be read off additively (DR5). The second temperature corrects the over-confidence that the product rule produces when modalities are treated as independent. Where a result in Section~\ref{sec:results} uses the product rule without this temperature ($T_S=1$), the table caption says so. We fit $T_S$ for the cheap stage and for the full set of four models in each training fold, and the full-set temperature is reused for subsets of active models. A temperature does not change which class has the highest score, so it affects confidence and calibration but never accuracy.
 
 \subsection{Confidence-gated cascade}
 
-The cascade has a cheap stage-1 set $S_1$ and the full set $\mathcal{M}$. For a clip with stage-1 confidence $c=\max_k p_{S_1}(k\mid x)$, the cascade outputs $\arg\max_k p_{S_1}(k\mid x)$ if $c\ge\tau$ and otherwise escalates to $\arg\max_k p_{\mathcal{M}}(k\mid x)$. The expected cost per clip is
+The cascade has a stage-1 set $S_1$ (A1 in the final design) and the full set $\mathcal{M}$. For a clip with stage-1 confidence $c=\max_k p_{S_1}(k\mid x)$, the cascade outputs $\arg\max_k p_{S_1}(k\mid x)$ if $c\ge\tau$ and otherwise escalates to $\arg\max_k p_{\mathcal{M}}(k\mid x)$. The expected cost per clip is
 \begin{equation}
 \bar{C}(\tau) = C(S_1) + r(\tau)\,\big[C(\mathcal{M})-C(S_1)\big],
 \end{equation}
@@ -80,25 +80,25 @@ where $r(\tau)$ is the escalation rate and $C(\cdot)$ is the measured CPU time, 
 
 \subsection{Label-free per-modality input monitors}
 
-For each channel $h\in\{\mathrm{audio},\mathrm{visual}\}$ the monitor uses the cheap features only (A0 for audio, V0 for visual). After standardisation, a principal component analysis (PCA) retaining 95\% of the variance is fitted on training clips. The score of a clip is its Mahalanobis distance in the PCA space,
+For each channel $h\in\{\mathrm{audio},\mathrm{visual}\}$ the monitor scores a feature vector of that channel: in the final design the quality descriptors of Section~\ref{sec:qd}; in an earlier variant the cheap content features (A0 for audio, V0 for visual). After standardisation, a principal component analysis (PCA) retaining 95\% of the variance is fitted on training clips. The score of a clip is its Mahalanobis distance in the PCA space,
 \begin{equation}
 d_h(x)=\sum_{j}\frac{u_j(x)^2}{\lambda_j},
 \end{equation}
-where $u_j$ is the $j$-th component score and $\lambda_j$ its variance. The score is normalised by a threshold $\theta_h$, the 99th percentile of $d_h$ on training people held out in an inner cross-validation. This approximates the distance distribution for \emph{unseen} people rather than for the people the PCA was fitted on. The normalised score $q_h=d_h/\theta_h$ exceeds one for about 1\% of clean clips from new people. Computing a score takes microseconds once the cheap features exist.
+where $u_j$ is the $j$-th component score and $\lambda_j$ its variance. The score is normalised by a threshold $\theta_h$, the 99th percentile of $d_h$ on training people held out in an inner cross-validation. This approximates the distance distribution for \emph{unseen} people rather than for the people the PCA was fitted on. The normalised score $q_h=d_h/\theta_h$ exceeds one for about 1\% of clean clips from new people. Computing a score takes microseconds once its inputs exist.
 
 Each channel's stream of $\log q_h$ values, standardised by its out-of-fold mean and standard deviation, is fed to an ADWIN detector \citep{bifet2007}. ADWIN keeps a variable-length window of recent values and signals a change when two sub-windows have significantly different means. An alarm on a channel is attributed to that channel, which gives the operator a diagnosis as well as an alert.
 
 \subsection{Gating policies}
 
-Cycle~2 used \emph{clip-level gating}. If $q_h>1$ for a clip, the models of channel $h$ are removed from the fused set for that clip and the clip is escalated. If both channels or neither are flagged, all models are used. Cycle~3 uses \emph{stream-level gating}, summarised in Algorithm~\ref{alg:slg}. Here a channel's state changes only when its ADWIN detector fires. The direction of the change decides between \emph{degraded} and \emph{healthy}. We evaluate stream-level gating on the full fused model, so its effect on robustness is measured separately from the cascade. The same channel state can be passed to the cascade (Fig.~\ref{fig:architecture}). While a channel is degraded its expensive model is not computed, which also saves compute. Its cheap features are still computed so that recovery can be detected.
+The final design uses \emph{stream-level gating}, summarised in Algorithm~\ref{alg:slg}. (A simpler \emph{clip-level gating}, which removes channel $h$ for any clip with $q_h>1$, was evaluated and rejected because it was fragile; Section~\ref{sec:results}.) Here a channel's state changes only when its ADWIN detector fires. The direction of the change decides between \emph{degraded} and \emph{healthy}. We evaluate stream-level gating on the full fused model, so its effect on robustness is measured separately from the cascade. The same channel state can be passed to the cascade (Fig.~\ref{fig:architecture}). While a channel is degraded its expensive model is not computed, which also saves compute. Its monitor inputs are still computed so that recovery can be detected.
 
 \begin{algorithm}[t]
-\caption{Stream-level gating (Cycle 3)}\label{alg:slg}
+\caption{Stream-level gating}\label{alg:slg}
 \begin{algorithmic}[1]
 \Require clip stream $x_1,x_2,\dots$; monitors $(d_h,\theta_h,\mu_h,\sigma_h)$ and ADWIN detectors $D_h$ for $h\in\{\mathrm{a},\mathrm{v}\}$; threshold $\tau$; margin $\kappa=1$
 \State $\mathit{state}_h\gets\textsc{healthy}$ for both channels
 \For{$t=1,2,\dots$}
-  \State compute cheap features A0, V0 of $x_t$; $s_h\gets(\log(d_h(x_t)/\theta_h)-\mu_h)/\sigma_h$
+  \State compute the monitor inputs of $x_t$; $s_h\gets(\log(d_h(x_t)/\theta_h)-\mu_h)/\sigma_h$
   \State $S\gets$ models of healthy channels; \textbf{if} $S=\emptyset$ \textbf{then} $S\gets\mathcal{M}$ and flag the output as unreliable
   \State emit $\arg\max_k p_S(k\mid x_t)$ (Eq.~\ref{eq:lf})
   \For{$h\in\{\mathrm{a},\mathrm{v}\}$}
@@ -112,12 +112,12 @@ Cycle~2 used \emph{clip-level gating}. If $q_h>1$ for a clip, the models of chan
 \end{algorithmic}
 \end{algorithm}
 
-\subsection{Robust training and the training envelope (Cycle 4)}\label{sec:envelope}
+\subsection{Robust training and the training envelope}\label{sec:envelope}
 
-In Cycle~4 each modality model is trained on the clean training clips together with one degraded copy of the same clips: 10\,dB noise for the audio models and compression for the visual models. Temperatures and thresholds are fitted out-of-fold as before. The monitors are split into two roles. The \emph{clean-referenced} monitors described above define what normal input looks like. They raise alerts and attribute them to a channel, but they no longer change the fused set. The \emph{envelope} monitors use the same construction, but they are fitted on the multi-condition training features. Their distance therefore measures how far an input lies from everything the models were trained on. Only alarms from the envelope monitors change a channel's state in Algorithm~\ref{alg:slg}.
+Each modality model is trained on the clean training clips together with one degraded copy of the same clips: 10\,dB noise for the audio models and compression for the visual models. Temperatures and thresholds are fitted out-of-fold as before. The monitors are split into two roles. The \emph{clean-referenced} monitors described above define what normal input looks like. They raise alerts and attribute them to a channel, but they no longer change the fused set. The \emph{envelope} monitors use the same construction, but they are fitted on the multi-condition training features. Their distance therefore measures how far an input lies from everything the models were trained on. Only alarms from the envelope monitors change a channel's state in Algorithm~\ref{alg:slg}.
 
-\subsection{Quality-descriptor monitors (Cycle 5)}\label{sec:qd}
+\subsection{Quality-descriptor monitors}\label{sec:qd}
 
-The monitors of Cycles~2--4 observe the cheap content features A0 and V0. These features describe the speaker and the expression as well as the recording channel, which is why the monitors also reacted to speaker changes. Cycle~5 tests two ways of separating channel quality from content. The first follows the data-quality view of the kernel theory: it monitors descriptors of the \emph{signal} rather than of its content. For audio, 20 descriptors are computed on 25\,ms frames: percentiles of frame log-energy and their dynamic range (a proxy for the signal-to-noise ratio), spectral flatness, the noise-floor spectrum in eight mel bands over the quietest 10\% of frames, the share of energy above 4\,kHz, spectral entropy and the share of clipped samples. For video, nine descriptors are computed per sampled frame, on the full frame and on the face crop: mean and spread of luminance, shares of dark and saturated pixels, two sharpness measures (variance of the Laplacian, Tenengrad), a blockiness ratio across 8-pixel block boundaries, a noise estimate (residual of a median filter) and colour saturation. Their means and standard deviations over the clip give 36 features. In a separate single-threaded timing, the audio descriptors cost about 3\,ms of CPU time per clip. Our unoptimised visual descriptors, computed on every sampled full-resolution frame, cost about 0.34\,s per RAVDESS clip (1280$\times$720), five times the V0 extractor, and 0.05\,s per CREMA-D clip (480$\times$360), half of it. The integrated costs of Cycle~4 were computed with the content monitors and exclude this cost; a separate end-to-end timing of the final design, reported in Section~\ref{sec:results}, includes it. The monitor construction (standardisation, PCA, Mahalanobis distance, inner out-of-fold P99 threshold, ADWIN) is unchanged; only its input changes.
+Monitors on the cheap content features A0 and V0 also react to speaker changes, because these features describe the speaker and the expression as well as the recording channel. We tested two ways of separating channel quality from content. The first, adopted in the final design, follows the data-quality view of the kernel theory: it monitors descriptors of the \emph{signal} rather than of its content. For audio, 20 descriptors are computed on 25\,ms frames: percentiles of frame log-energy and their dynamic range (a proxy for the signal-to-noise ratio), spectral flatness, the noise-floor spectrum in eight mel bands over the quietest 10\% of frames, the share of energy above 4\,kHz, spectral entropy and the share of clipped samples. For video, nine descriptors are computed per sampled frame, on the full frame and on the face crop: mean and spread of luminance, shares of dark and saturated pixels, two sharpness measures (variance of the Laplacian, Tenengrad), a blockiness ratio across 8-pixel block boundaries, a noise estimate (residual of a median filter) and colour saturation. Their means and standard deviations over the clip give 36 features. In a separate single-threaded timing, the audio descriptors cost about 3\,ms of CPU time per clip. Our unoptimised visual descriptors, computed on every sampled full-resolution frame, cost about 0.34\,s per RAVDESS clip (1280$\times$720), five times the V0 extractor, and 0.05\,s per CREMA-D clip (480$\times$360), half of it. The end-to-end timing of the final design in Section~\ref{sec:results} includes this cost. The monitor construction (standardisation, PCA, Mahalanobis distance, inner out-of-fold P99 threshold, ADWIN) is unchanged; only its input changes.
 
 The second way keeps the content features but normalises them per speaker, as speaker-normalisation does in speech emotion recognition. Within each speaker session (for example a call or a consultation, whose boundaries the system knows), the first ten clips serve as enrolment: their mean and standard deviation standardise the remaining clips of the session, which are then scored against a reference built from training actors processed in the same way. The detector is reset at each session boundary. We call this the speaker-adaptive (SPK) monitor. Both variants, their combination and the content monitor were compared under a pre-specified rule: the mean detection rate on degraded streams minus the share of clean speaker-blocked streams with any false mark, chosen on RAVDESS and then applied unchanged to the second corpus.
