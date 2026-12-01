@@ -1,13 +1,21 @@
-\clearpage
-\begin{appendices}
-
-\section{Supplementary figures and tables}\label{app:supp}
-\setcounter{figure}{0}\setcounter{table}{0}
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xurl,longtable}
+\usepackage[labelfont=bf,labelsep=space]{caption}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
-
-This appendix gives the supplementary figures and tables, numbered in the order in which the main text cites them.
-
+\newcommand{\botrule}{\bottomrule}
+\begin{document}
+\begin{center}
+{\large\bfseries Online Resource 1}\\[4pt]
+{\bfseries Cost-Aware and Drift-Aware Multimodal Affect Recognition for Streaming Video Information Systems}\\[4pt]
+Information Systems Frontiers\\[2pt]
+Quang-Vinh Dang, British University Vietnam, Hung Yen, Vietnam; vinh.dq4@buv.edu.vn
+\end{center}
+Supplementary figures and tables. Figures and tables are numbered in the order in which the main text cites them.
+\clearpage
 \begin{figure}[ht]
 \centering
 \includegraphics[width=0.55\textwidth]{figures/layer_probe.pdf}
@@ -363,13 +371,24 @@ snr0+lowlight & 0.166 & 0.174 & 0.420 & 0.419 & 0.393 \\
 \end{tabular}
 \end{table}
 
-\begin{table}[ht]
-\caption{Paired differences in accuracy (percentage points) between gating variants on the same streams: degraded segment of S1 streams, or whole S4 clean streams. Mean over folds of the per-stream difference, 95\% $t$-interval over folds, and Holm-adjusted $p$ (one-sample $t$-test over folds) within each corpus and comparison. CT: clean-trained F-all; CT+G: with stream-level gating; MCT: multi-condition-trained F-all; MCT+G: with envelope-aware gating. Exploratory}\label{tab:gatingci}
-\centering\scriptsize
-\begin{tabular}{@{}lllrrr@{}}
+\clearpage
+{\small
+\begin{longtable}{@{}lllrrr@{}}
+\caption{Paired differences in accuracy (percentage points) between gating variants on the same streams: degraded segment of S1 streams, or whole S4 clean streams. Mean over folds of the per-stream difference, 95\% $t$-interval over folds, and Holm-adjusted $p$ (one-sample $t$-test over folds) within each corpus and comparison. CT: clean-trained F-all; CT+G: with stream-level gating; MCT: multi-condition-trained F-all; MCT+G: with envelope-aware gating. Exploratory}\label{tab:gatingci}\\
 \toprule
 Corpus & Comparison & Condition & Diff. & 95\% CI & $p_{\mathrm{Holm}}$ \\
 \midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\textbf{Table \thetable}\ (continued)}\\
+\toprule
+Corpus & Comparison & Condition & Diff. & 95\% CI & $p_{\mathrm{Holm}}$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
 RAVDESS & CT+G $-$ CT & snr20 & -0.1 & [-10.2, 9.9] & 1.000 \\
 RAVDESS & CT+G $-$ CT & snr10 & +23.6 & [12.1, 35.0] & 0.032 \\
 RAVDESS & CT+G $-$ CT & snr0 & +41.4 & [31.4, 51.3] & 0.002 \\
@@ -466,9 +485,9 @@ CMU-MOSEI & MCT $-$ CT & h264 & +2.6 & [-2.2, 7.3] & 1.000 \\
 CMU-MOSEI & MCT $-$ CT & snr10+compress & +9.4 & [6.7, 12.1] & 0.006 \\
 CMU-MOSEI & MCT $-$ CT & snr0+lowlight & +1.4 & [-1.5, 4.4] & 1.000 \\
 CMU-MOSEI & MCT $-$ CT & video-blocked & -0.0 & [-1.2, 1.1] & 1.000 \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}
+}
+\clearpage
 
 \begin{table}[ht]
 \caption{Cross-corpus F-all on clean data (clean training): recall / share of predictions per true class (neutral, happy, sad, angry). Lower part: balanced accuracy of a logistic regression that tells two corpora apart from clean features (five-fold cross-validation)}\label{tab:crossclass}
@@ -551,4 +570,4 @@ F-all & sex gap (female - male) &  & 91 & 0.060 & [0.016, 0.108] \\
 \end{tabular}
 \end{table}
 
-\end{appendices}
+\end{document}
