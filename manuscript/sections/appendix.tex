@@ -1,21 +1,13 @@
-\documentclass[11pt]{article}
-\usepackage[margin=2.2cm]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{mathptmx}
-\usepackage{graphicx,booktabs,amsmath,amssymb,xurl}
-\usepackage[labelfont=bf,labelsep=space]{caption}
+\clearpage
+\begin{appendices}
+
+\section{Supplementary figures and tables}\label{app:supp}
+\setcounter{figure}{0}\setcounter{table}{0}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
-\newcommand{\botrule}{\bottomrule}
-\begin{document}
-\begin{center}
-{\large\bfseries Online Resource 1}\\[4pt]
-{\bfseries Cost-Aware and Drift-Aware Multimodal Affect Recognition for Streaming Video Information Systems}\\[4pt]
-Information Systems Frontiers\\[2pt]
-Quang-Vinh Dang, British University Vietnam, Hung Yen, Vietnam; vinh.dq4@buv.edu.vn
-\end{center}
-Supplementary figures and tables. Figures and tables are numbered in the order in which the main text cites them.
-\clearpage
+
+This appendix gives the supplementary figures and tables, numbered in the order in which the main text cites them.
+
 \begin{figure}[ht]
 \centering
 \includegraphics[width=0.55\textwidth]{figures/layer_probe.pdf}
@@ -82,7 +74,7 @@ Supplementary figures and tables. Figures and tables are numbered in the order i
 \setlength{\tabcolsep}{3pt}
 \caption{Uncertainty of the stream-level monitor results on the three corpora. Each cell: rate, 95\% Clopper--Pearson interval over streams, and 95\% $t$-interval over folds (6, 7 and 5 folds). Streams of a fold reuse the same clips, so the interval over streams is too narrow and the interval over folds is the more honest one. $^a$One-sided 95\% bound when every fold has a rate of 0 or 1, treating each fold as one observation. S1 and S5: detection rate over all degraded conditions; S4: share of clean streams with a false mark}\label{tab:streamci}
 \centering\scriptsize
-\begin{tabular}{@{}llp{0.24\textwidth}p{0.24\textwidth}p{0.24\textwidth}@{}}
+\begin{tabular}{@{}llp{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}@{}}
 \toprule
 Corpus & Monitor & S1 detection & S5 detection & S4 streams with false mark \\
 \midrule
@@ -184,7 +176,7 @@ Integrated IS-B & 0.811 & 1.59 & 0.596 & 1.59 & 0.709 & 1.16 \\
 \begin{table}[ht]
 \caption{Per-clip diagnostic of the silent failure. Uncalibrated logistic regression ($C=0.01$) fitted per fold on clean training clips. Each cell: median Mahalanobis distance of the standardised input to the training data (Ledoit--Wolf, 50 principal components) / mean spread of the centred logits / mean confidence / accuracy. Last column: Spearman correlation across clips and conditions between distance and logit spread / between distance and confidence}\label{tab:mechanism}
 \centering\scriptsize
-\begin{tabular}{@{}llp{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}l@{}}
+\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}llp{0.17\textwidth}p{0.17\textwidth}p{0.17\textwidth}l@{}}
 \toprule
 Corpus & Model & Clean & snr10 & snr0 & $\rho$ \\
 \midrule
@@ -372,108 +364,108 @@ snr0+lowlight & 0.166 & 0.174 & 0.420 & 0.419 & 0.393 \\
 \end{table}
 
 \begin{table}[ht]
-\caption{Paired differences in accuracy (percentage points) between gating variants on the same streams: degraded segment of S1 streams, or whole S4 clean streams. Mean over folds of the per-stream difference, 95\% $t$-interval over folds, and Holm-adjusted $p$ (one-sample $t$-test over folds) within each corpus and comparison. Exploratory}\label{tab:gatingci}
+\caption{Paired differences in accuracy (percentage points) between gating variants on the same streams: degraded segment of S1 streams, or whole S4 clean streams. Mean over folds of the per-stream difference, 95\% $t$-interval over folds, and Holm-adjusted $p$ (one-sample $t$-test over folds) within each corpus and comparison. CT: clean-trained F-all; CT+G: with stream-level gating; MCT: multi-condition-trained F-all; MCT+G: with envelope-aware gating. Exploratory}\label{tab:gatingci}
 \centering\scriptsize
-\begin{tabular}{@{}llp{0.17\textwidth}rrr@{}}
+\begin{tabular}{@{}lllrrr@{}}
 \toprule
 Corpus & Comparison & Condition & Diff. & 95\% CI & $p_{\mathrm{Holm}}$ \\
 \midrule
-RAVDESS & clean-trained, SLG - clean-trained, no gate & snr20 & -0.1 & [-10.2, 9.9] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & snr10 & +23.6 & [12.1, 35.0] & 0.032 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & snr0 & +41.4 & [31.4, 51.3] & 0.002 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & cafe5 & +17.4 & [10.0, 24.9] & 0.020 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & street5 & +9.1 & [2.9, 15.4] & 0.120 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & compress & +0.6 & [-3.7, 4.9] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & lowlight & +2.3 & [-5.8, 10.4] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & blur & -2.3 & [-8.7, 4.0] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & h264 & -5.8 & [-11.0, -0.6] & 0.288 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & clean-trained, SLG - clean-trained, no gate & speaker-blocked & -1.1 & [-3.8, 1.6] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & snr20 & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & snr0 & +0.1 & [-0.0, 0.1] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & cafe5 & +5.3 & [1.2, 9.4] & 0.252 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & street5 & -6.3 & [-14.2, 1.7] & 0.900 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & lowlight & +2.5 & [-6.5, 11.5] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & blur & -3.3 & [-6.8, 0.2] & 0.638 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -2.8 & [-12.6, 7.0] & 1.000 \\
-RAVDESS & MCT, envelope SLG - MCT, no gate & speaker-blocked & -1.2 & [-2.7, 0.3] & 0.900 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & snr20 & +17.5 & [7.1, 27.9] & 0.044 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & snr10 & +43.6 & [32.8, 54.4] & 0.001 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & snr0 & +41.9 & [32.8, 50.9] & 0.001 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & cafe5 & +10.3 & [4.2, 16.4] & 0.044 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & street5 & +16.0 & [10.2, 21.8] & 0.007 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & compress & +10.1 & [8.0, 12.3] & 0.001 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & lowlight & -0.6 & [-3.5, 2.4] & 1.000 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & blur & +3.5 & [0.7, 6.3] & 0.091 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & h264 & +3.3 & [-0.4, 7.1] & 0.215 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & snr10+compress & +42.9 & [33.5, 52.4] & 0.001 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & snr0+lowlight & +25.4 & [15.0, 35.9] & 0.011 \\
-RAVDESS & MCT, no gate - clean-trained, no gate & speaker-blocked & +0.6 & [-1.8, 2.9] & 1.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & snr10 & +25.0 & [21.7, 28.4] & 0.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & snr0 & +28.4 & [24.7, 32.1] & 0.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & cafe5 & +12.7 & [7.8, 17.6] & 0.006 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & street5 & +1.9 & [-2.0, 5.8] & 1.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & compress & +4.4 & [2.0, 6.8] & 0.031 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & lowlight & -0.7 & [-3.8, 2.4] & 1.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & h264 & -6.2 & [-9.8, -2.7] & 0.031 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & snr10+compress & +0.0 & [-0.0, 0.1] & 1.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
-CREMA-D & clean-trained, SLG - clean-trained, no gate & speaker-blocked & -2.0 & [-3.8, -0.1] & 0.193 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & snr0 & +6.9 & [3.3, 10.5] & 0.031 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & cafe5 & +7.4 & [2.9, 12.0] & 0.058 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & street5 & -8.4 & [-11.0, -5.8] & 0.002 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & lowlight & +0.7 & [-3.6, 5.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -0.0 & [-0.1, 0.0] & 1.000 \\
-CREMA-D & MCT, envelope SLG - MCT, no gate & speaker-blocked & -1.1 & [-2.6, 0.5] & 1.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & snr10 & +41.4 & [37.4, 45.3] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & snr0 & +23.8 & [18.1, 29.5] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & cafe5 & +6.4 & [5.3, 7.6] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & street5 & +11.7 & [9.4, 14.1] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & compress & +8.8 & [7.4, 10.2] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & lowlight & -1.9 & [-5.7, 2.0] & 0.691 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & h264 & +0.8 & [-2.0, 3.6] & 0.691 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & snr10+compress & +40.1 & [38.8, 41.5] & 0.000 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & snr0+lowlight & +14.2 & [10.0, 18.4] & 0.001 \\
-CREMA-D & MCT, no gate - clean-trained, no gate & speaker-blocked & -1.1 & [-3.0, 0.9] & 0.691 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr10 & +4.0 & [-2.2, 10.1] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr0 & +2.8 & [-2.4, 8.0] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & cafe5 & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & street5 & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & lowlight & +0.6 & [-1.4, 2.5] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr10+compress & -8.5 & [-11.0, -5.9] & 0.008 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & snr0+lowlight & -2.0 & [-5.8, 1.8] & 1.000 \\
-CMU-MOSEI & clean-trained, SLG - clean-trained, no gate & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr0 & -1.2 & [-3.7, 1.3] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & cafe5 & -0.1 & [-0.2, 0.1] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & street5 & -0.0 & [-0.1, 0.1] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & compress & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & lowlight & +0.5 & [-3.6, 4.5] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & snr0+lowlight & -1.1 & [-2.0, -0.3] & 0.175 \\
-CMU-MOSEI & MCT, envelope SLG - MCT, no gate & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr10 & +7.0 & [3.4, 10.5] & 0.043 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr0 & +3.4 & [-1.1, 7.9] & 0.728 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & cafe5 & -1.2 & [-3.2, 0.7] & 0.912 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & street5 & -1.0 & [-3.4, 1.5] & 1.000 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & compress & +8.9 & [4.9, 12.8] & 0.030 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & lowlight & -0.5 & [-2.4, 1.3] & 1.000 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & h264 & +2.6 & [-2.2, 7.3] & 1.000 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr10+compress & +9.4 & [6.7, 12.1] & 0.006 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & snr0+lowlight & +1.4 & [-1.5, 4.4] & 1.000 \\
-CMU-MOSEI & MCT, no gate - clean-trained, no gate & video-blocked & -0.0 & [-1.2, 1.1] & 1.000 \\
+RAVDESS & CT+G $-$ CT & snr20 & -0.1 & [-10.2, 9.9] & 1.000 \\
+RAVDESS & CT+G $-$ CT & snr10 & +23.6 & [12.1, 35.0] & 0.032 \\
+RAVDESS & CT+G $-$ CT & snr0 & +41.4 & [31.4, 51.3] & 0.002 \\
+RAVDESS & CT+G $-$ CT & cafe5 & +17.4 & [10.0, 24.9] & 0.020 \\
+RAVDESS & CT+G $-$ CT & street5 & +9.1 & [2.9, 15.4] & 0.120 \\
+RAVDESS & CT+G $-$ CT & compress & +0.6 & [-3.7, 4.9] & 1.000 \\
+RAVDESS & CT+G $-$ CT & lowlight & +2.3 & [-5.8, 10.4] & 1.000 \\
+RAVDESS & CT+G $-$ CT & blur & -2.3 & [-8.7, 4.0] & 1.000 \\
+RAVDESS & CT+G $-$ CT & h264 & -5.8 & [-11.0, -0.6] & 0.288 \\
+RAVDESS & CT+G $-$ CT & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & CT+G $-$ CT & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & CT+G $-$ CT & speaker-blocked & -1.1 & [-3.8, 1.6] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & snr20 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & snr0 & +0.1 & [-0.0, 0.1] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & cafe5 & +5.3 & [1.2, 9.4] & 0.252 \\
+RAVDESS & MCT+G $-$ MCT & street5 & -6.3 & [-14.2, 1.7] & 0.900 \\
+RAVDESS & MCT+G $-$ MCT & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & lowlight & +2.5 & [-6.5, 11.5] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & blur & -3.3 & [-6.8, 0.2] & 0.638 \\
+RAVDESS & MCT+G $-$ MCT & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & snr0+lowlight & -2.8 & [-12.6, 7.0] & 1.000 \\
+RAVDESS & MCT+G $-$ MCT & speaker-blocked & -1.2 & [-2.7, 0.3] & 0.900 \\
+RAVDESS & MCT $-$ CT & snr20 & +17.5 & [7.1, 27.9] & 0.044 \\
+RAVDESS & MCT $-$ CT & snr10 & +43.6 & [32.8, 54.4] & 0.001 \\
+RAVDESS & MCT $-$ CT & snr0 & +41.9 & [32.8, 50.9] & 0.001 \\
+RAVDESS & MCT $-$ CT & cafe5 & +10.3 & [4.2, 16.4] & 0.044 \\
+RAVDESS & MCT $-$ CT & street5 & +16.0 & [10.2, 21.8] & 0.007 \\
+RAVDESS & MCT $-$ CT & compress & +10.1 & [8.0, 12.3] & 0.001 \\
+RAVDESS & MCT $-$ CT & lowlight & -0.6 & [-3.5, 2.4] & 1.000 \\
+RAVDESS & MCT $-$ CT & blur & +3.5 & [0.7, 6.3] & 0.091 \\
+RAVDESS & MCT $-$ CT & h264 & +3.3 & [-0.4, 7.1] & 0.215 \\
+RAVDESS & MCT $-$ CT & snr10+compress & +42.9 & [33.5, 52.4] & 0.001 \\
+RAVDESS & MCT $-$ CT & snr0+lowlight & +25.4 & [15.0, 35.9] & 0.011 \\
+RAVDESS & MCT $-$ CT & speaker-blocked & +0.6 & [-1.8, 2.9] & 1.000 \\
+CREMA-D & CT+G $-$ CT & snr10 & +25.0 & [21.7, 28.4] & 0.000 \\
+CREMA-D & CT+G $-$ CT & snr0 & +28.4 & [24.7, 32.1] & 0.000 \\
+CREMA-D & CT+G $-$ CT & cafe5 & +12.7 & [7.8, 17.6] & 0.006 \\
+CREMA-D & CT+G $-$ CT & street5 & +1.9 & [-2.0, 5.8] & 1.000 \\
+CREMA-D & CT+G $-$ CT & compress & +4.4 & [2.0, 6.8] & 0.031 \\
+CREMA-D & CT+G $-$ CT & lowlight & -0.7 & [-3.8, 2.4] & 1.000 \\
+CREMA-D & CT+G $-$ CT & h264 & -6.2 & [-9.8, -2.7] & 0.031 \\
+CREMA-D & CT+G $-$ CT & snr10+compress & +0.0 & [-0.0, 0.1] & 1.000 \\
+CREMA-D & CT+G $-$ CT & snr0+lowlight & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & CT+G $-$ CT & speaker-blocked & -2.0 & [-3.8, -0.1] & 0.193 \\
+CREMA-D & MCT+G $-$ MCT & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & snr0 & +6.9 & [3.3, 10.5] & 0.031 \\
+CREMA-D & MCT+G $-$ MCT & cafe5 & +7.4 & [2.9, 12.0] & 0.058 \\
+CREMA-D & MCT+G $-$ MCT & street5 & -8.4 & [-11.0, -5.8] & 0.002 \\
+CREMA-D & MCT+G $-$ MCT & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & lowlight & +0.7 & [-3.6, 5.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & snr0+lowlight & -0.0 & [-0.1, 0.0] & 1.000 \\
+CREMA-D & MCT+G $-$ MCT & speaker-blocked & -1.1 & [-2.6, 0.5] & 1.000 \\
+CREMA-D & MCT $-$ CT & snr10 & +41.4 & [37.4, 45.3] & 0.000 \\
+CREMA-D & MCT $-$ CT & snr0 & +23.8 & [18.1, 29.5] & 0.000 \\
+CREMA-D & MCT $-$ CT & cafe5 & +6.4 & [5.3, 7.6] & 0.000 \\
+CREMA-D & MCT $-$ CT & street5 & +11.7 & [9.4, 14.1] & 0.000 \\
+CREMA-D & MCT $-$ CT & compress & +8.8 & [7.4, 10.2] & 0.000 \\
+CREMA-D & MCT $-$ CT & lowlight & -1.9 & [-5.7, 2.0] & 0.691 \\
+CREMA-D & MCT $-$ CT & h264 & +0.8 & [-2.0, 3.6] & 0.691 \\
+CREMA-D & MCT $-$ CT & snr10+compress & +40.1 & [38.8, 41.5] & 0.000 \\
+CREMA-D & MCT $-$ CT & snr0+lowlight & +14.2 & [10.0, 18.4] & 0.001 \\
+CREMA-D & MCT $-$ CT & speaker-blocked & -1.1 & [-3.0, 0.9] & 0.691 \\
+CMU-MOSEI & CT+G $-$ CT & snr10 & +4.0 & [-2.2, 10.1] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & snr0 & +2.8 & [-2.4, 8.0] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & cafe5 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & street5 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & lowlight & +0.6 & [-1.4, 2.5] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & snr10+compress & -8.5 & [-11.0, -5.9] & 0.008 \\
+CMU-MOSEI & CT+G $-$ CT & snr0+lowlight & -2.0 & [-5.8, 1.8] & 1.000 \\
+CMU-MOSEI & CT+G $-$ CT & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & snr10 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & snr0 & -1.2 & [-3.7, 1.3] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & cafe5 & -0.1 & [-0.2, 0.1] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & street5 & -0.0 & [-0.1, 0.1] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & lowlight & +0.5 & [-3.6, 4.5] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & h264 & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & snr10+compress & +0.0 & [0.0, 0.0] & 1.000 \\
+CMU-MOSEI & MCT+G $-$ MCT & snr0+lowlight & -1.1 & [-2.0, -0.3] & 0.175 \\
+CMU-MOSEI & MCT+G $-$ MCT & video-blocked & -0.0 & [-0.1, 0.0] & 1.000 \\
+CMU-MOSEI & MCT $-$ CT & snr10 & +7.0 & [3.4, 10.5] & 0.043 \\
+CMU-MOSEI & MCT $-$ CT & snr0 & +3.4 & [-1.1, 7.9] & 0.728 \\
+CMU-MOSEI & MCT $-$ CT & cafe5 & -1.2 & [-3.2, 0.7] & 0.912 \\
+CMU-MOSEI & MCT $-$ CT & street5 & -1.0 & [-3.4, 1.5] & 1.000 \\
+CMU-MOSEI & MCT $-$ CT & compress & +8.9 & [4.9, 12.8] & 0.030 \\
+CMU-MOSEI & MCT $-$ CT & lowlight & -0.5 & [-2.4, 1.3] & 1.000 \\
+CMU-MOSEI & MCT $-$ CT & h264 & +2.6 & [-2.2, 7.3] & 1.000 \\
+CMU-MOSEI & MCT $-$ CT & snr10+compress & +9.4 & [6.7, 12.1] & 0.006 \\
+CMU-MOSEI & MCT $-$ CT & snr0+lowlight & +1.4 & [-1.5, 4.4] & 1.000 \\
+CMU-MOSEI & MCT $-$ CT & video-blocked & -0.0 & [-1.2, 1.1] & 1.000 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -559,4 +551,4 @@ F-all & sex gap (female - male) &  & 91 & 0.060 & [0.016, 0.108] \\
 \end{tabular}
 \end{table}
 
-\end{document}
+\end{appendices}

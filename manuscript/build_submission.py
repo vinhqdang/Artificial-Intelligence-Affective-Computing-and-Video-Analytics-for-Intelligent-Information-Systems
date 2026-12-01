@@ -2,7 +2,8 @@
 
 Inlines the section files into one manuscript.tex, renames the main-text figures to Fig2.pdf, Fig3.pdf, ...
 in order of appearance (Fig. 1 is TikZ), copies the bibliography, class and style files, compiles the flat
-source with pdflatex and bibtex, copies Online Resource 1 (ESM_1.pdf) and zips the LaTeX source.
+source with pdflatex and bibtex and zips the LaTeX source. The supplementary figures and tables are part of the
+manuscript (Appendix A).
 """
 import re
 import shutil
@@ -41,7 +42,6 @@ run("pdflatex", "-interaction=nonstopmode", "manuscript")
 run("bibtex", "manuscript")
 run("pdflatex", "-interaction=nonstopmode", "manuscript")
 run("pdflatex", "-interaction=nonstopmode", "manuscript")
-shutil.copy(HERE / "ESM_1.pdf", OUT / "ESM_1.pdf")
 for f in OUT.iterdir():
     if f.suffix in {".aux", ".log", ".out", ".blg"}:
         f.unlink()
