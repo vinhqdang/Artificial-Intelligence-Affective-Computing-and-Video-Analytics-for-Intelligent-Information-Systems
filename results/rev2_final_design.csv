@@ -1,0 +1,129 @@
+corpus,scenario,condition,system,segment,n_streams,accuracy,cost_s_per_clip,unreliable_share,clean_segment_accuracy,diff_final_minus_mct_pp,ci_low,ci_high
+ravdess,S1,snr20,"F-all, clean-trained",degraded,120,0.6222,2.3765,0.0000,0.8257,-4.4444,-8.1410,-0.7479
+ravdess,S1,snr20,"F-all, MCT",degraded,120,0.7972,2.3765,0.0000,0.8313,-4.4444,-8.1410,-0.7479
+ravdess,S1,snr20,"A1-first cascade, MCT",degraded,120,0.7528,1.4115,0.0000,0.8069,-4.4444,-8.1410,-0.7479
+ravdess,S1,snr20,Final design,degraded,120,0.7528,1.9890,0.0000,0.8069,-4.4444,-8.1410,-0.7479
+ravdess,S1,snr10,"F-all, clean-trained",degraded,120,0.3701,2.3765,0.0000,0.8257,-1.3889,-2.6762,-0.1016
+ravdess,S1,snr10,"F-all, MCT",degraded,120,0.8063,2.3765,0.0000,0.8313,-1.3889,-2.6762,-0.1016
+ravdess,S1,snr10,"A1-first cascade, MCT",degraded,120,0.7924,1.4691,0.0000,0.8069,-1.3889,-2.6762,-0.1016
+ravdess,S1,snr10,Final design,degraded,120,0.7924,2.0327,0.0000,0.8069,-1.3889,-2.6762,-0.1016
+ravdess,S1,snr0,"F-all, clean-trained",degraded,120,0.1778,2.3765,0.0000,0.8257,-6.9965,-9.9285,-4.0646
+ravdess,S1,snr0,"F-all, MCT",degraded,120,0.5965,2.3765,0.0000,0.8313,-6.9965,-9.9285,-4.0646
+ravdess,S1,snr0,"A1-first cascade, MCT",degraded,120,0.5243,1.7037,0.0000,0.8069,-6.9965,-9.9285,-4.0646
+ravdess,S1,snr0,Final design,degraded,120,0.5266,2.2119,0.0000,0.8069,-6.9965,-9.9285,-4.0646
+ravdess,S1,cafe5,"F-all, clean-trained",degraded,120,0.4361,2.3765,0.0000,0.8257,3.1076,-1.8691,8.0843
+ravdess,S1,cafe5,"F-all, MCT",degraded,120,0.5396,2.3765,0.0000,0.8313,3.1076,-1.8691,8.0843
+ravdess,S1,cafe5,"A1-first cascade, MCT",degraded,120,0.4306,1.3295,0.0000,0.8069,3.1076,-1.8691,8.0843
+ravdess,S1,cafe5,Final design,degraded,120,0.5707,2.1721,0.0000,0.8069,3.1076,-1.8691,8.0843
+ravdess,S1,street5,"F-all, clean-trained",degraded,120,0.5236,2.3765,0.0000,0.8257,-7.1806,-15.2550,0.8939
+ravdess,S1,street5,"F-all, MCT",degraded,120,0.6833,2.3765,0.0000,0.8313,-7.1806,-15.2550,0.8939
+ravdess,S1,street5,"A1-first cascade, MCT",degraded,120,0.6347,1.4153,0.0000,0.8069,-7.1806,-15.2550,0.8939
+ravdess,S1,street5,Final design,degraded,120,0.6115,2.1902,0.0000,0.8069,-7.1806,-15.2550,0.8939
+ravdess,S1,compress,"F-all, clean-trained",degraded,120,0.7021,2.3765,0.0000,0.8257,-1.8750,-2.8625,-0.8875
+ravdess,S1,compress,"F-all, MCT",degraded,120,0.8035,2.3765,0.0000,0.8313,-1.8750,-2.8625,-0.8875
+ravdess,S1,compress,"A1-first cascade, MCT",degraded,120,0.7847,1.3000,0.0000,0.8069,-1.8750,-2.8625,-0.8875
+ravdess,S1,compress,Final design,degraded,120,0.7847,1.9046,0.0000,0.8069,-1.8750,-2.8625,-0.8875
+ravdess,S1,lowlight,"F-all, clean-trained",degraded,120,0.6840,2.3765,0.0000,0.8257,3.2812,-5.9053,12.4678
+ravdess,S1,lowlight,"F-all, MCT",degraded,120,0.6785,2.3765,0.0000,0.8313,3.2812,-5.9053,12.4678
+ravdess,S1,lowlight,"A1-first cascade, MCT",degraded,120,0.7208,1.3000,0.0000,0.8069,3.2812,-5.9053,12.4678
+ravdess,S1,lowlight,Final design,degraded,120,0.7113,1.3710,0.0000,0.8069,3.2812,-5.9053,12.4678
+ravdess,S1,blur,"F-all, clean-trained",degraded,120,0.7340,2.3765,0.0000,0.8257,-3.0451,-6.2625,0.1722
+ravdess,S1,blur,"F-all, MCT",degraded,120,0.7694,2.3765,0.0000,0.8313,-3.0451,-6.2625,0.1722
+ravdess,S1,blur,"A1-first cascade, MCT",degraded,120,0.7729,1.3000,0.0000,0.8069,-3.0451,-6.2625,0.1722
+ravdess,S1,blur,Final design,degraded,120,0.7390,1.5121,0.0000,0.8069,-3.0451,-6.2625,0.1722
+ravdess,S1,h264,"F-all, clean-trained",degraded,120,0.7715,2.3765,0.0000,0.8257,-1.0417,-2.6719,0.5886
+ravdess,S1,h264,"F-all, MCT",degraded,120,0.8049,2.3765,0.0000,0.8313,-1.0417,-2.6719,0.5886
+ravdess,S1,h264,"A1-first cascade, MCT",degraded,120,0.7944,1.3000,0.0000,0.8069,-1.0417,-2.6719,0.5886
+ravdess,S1,h264,Final design,degraded,120,0.7944,1.9046,0.0000,0.8069,-1.0417,-2.6719,0.5886
+ravdess,S1,snr10+compress,"F-all, clean-trained",degraded,120,0.3597,2.3765,0.0000,0.8257,-1.5278,-2.7850,-0.2706
+ravdess,S1,snr10+compress,"F-all, MCT",degraded,120,0.7889,2.3765,0.0000,0.8313,-1.5278,-2.7850,-0.2706
+ravdess,S1,snr10+compress,"A1-first cascade, MCT",degraded,120,0.7736,1.4691,0.0000,0.8069,-1.5278,-2.7850,-0.2706
+ravdess,S1,snr10+compress,Final design,degraded,120,0.7736,2.0327,0.0000,0.8069,-1.5278,-2.7850,-0.2706
+ravdess,S1,snr0+lowlight,"F-all, clean-trained",degraded,120,0.1660,2.3765,0.0000,0.8257,-3.8854,-13.9197,6.1488
+ravdess,S1,snr0+lowlight,"F-all, MCT",degraded,120,0.4201,2.3765,0.0000,0.8313,-3.8854,-13.9197,6.1488
+ravdess,S1,snr0+lowlight,"A1-first cascade, MCT",degraded,120,0.3951,1.7037,0.0000,0.8069,-3.8854,-13.9197,6.1488
+ravdess,S1,snr0+lowlight,Final design,degraded,120,0.3813,1.4123,0.0156,0.8069,-3.8854,-13.9197,6.1488
+ravdess,S4,speaker-blocked,"F-all, clean-trained",all,120,0.8257,2.3765,0.0000,,-3.4618,-4.9470,-1.9766
+ravdess,S4,speaker-blocked,"F-all, MCT",all,120,0.8313,2.3765,0.0000,,-3.4618,-4.9470,-1.9766
+ravdess,S4,speaker-blocked,"A1-first cascade, MCT",all,120,0.8069,1.3000,0.0000,,-3.4618,-4.9470,-1.9766
+ravdess,S4,speaker-blocked,Final design,all,120,0.7966,1.9123,0.0000,,-3.4618,-4.9470,-1.9766
+cremad,S1,snr10,"F-all, clean-trained",degraded,140,0.3514,1.5606,0.0000,0.7958,-0.9732,-2.4464,0.5000
+cremad,S1,snr10,"F-all, MCT",degraded,140,0.7651,1.5606,0.0000,0.7860,-0.9732,-2.4464,0.5000
+cremad,S1,snr10,"A1-first cascade, MCT",degraded,140,0.7554,1.1649,0.0000,0.7769,-0.9732,-2.4464,0.5000
+cremad,S1,snr10,Final design,degraded,140,0.7554,1.2833,0.0000,0.7769,-0.9732,-2.4464,0.5000
+cremad,S1,snr0,"F-all, clean-trained",degraded,140,0.3131,1.5606,0.0000,0.7975,6.5685,2.8294,10.3075
+cremad,S1,snr0,"F-all, MCT",degraded,140,0.5509,1.5606,0.0000,0.7871,6.5685,2.8294,10.3075
+cremad,S1,snr0,"A1-first cascade, MCT",degraded,140,0.5041,1.3019,0.0000,0.7784,6.5685,2.8294,10.3075
+cremad,S1,snr0,Final design,degraded,140,0.6165,1.2526,0.0000,0.7784,6.5685,2.8294,10.3075
+cremad,S1,cafe5,"F-all, clean-trained",degraded,140,0.4851,1.5606,0.0000,0.7977,6.8036,2.1762,11.4310
+cremad,S1,cafe5,"F-all, MCT",degraded,140,0.5493,1.5606,0.0000,0.7884,6.8036,2.1762,11.4310
+cremad,S1,cafe5,"A1-first cascade, MCT",degraded,140,0.4593,1.0503,0.0000,0.7798,6.8036,2.1762,11.4310
+cremad,S1,cafe5,Final design,degraded,140,0.6174,1.2380,0.0000,0.7798,6.8036,2.1762,11.4310
+cremad,S1,street5,"F-all, clean-trained",degraded,140,0.5990,1.5606,0.0000,0.7964,-8.6012,-11.3338,-5.8686
+cremad,S1,street5,"F-all, MCT",degraded,140,0.7165,1.5606,0.0000,0.7860,-8.6012,-11.3338,-5.8686
+cremad,S1,street5,"A1-first cascade, MCT",degraded,140,0.6844,1.1970,0.0000,0.7771,-8.6012,-11.3338,-5.8686
+cremad,S1,street5,Final design,degraded,140,0.6304,1.2462,0.0000,0.7771,-8.6012,-11.3338,-5.8686
+cremad,S1,compress,"F-all, clean-trained",degraded,140,0.6530,1.5606,0.0000,0.7969,-0.3810,-1.5193,0.7574
+cremad,S1,compress,"F-all, MCT",degraded,140,0.7413,1.5606,0.0000,0.7861,-0.3810,-1.5193,0.7574
+cremad,S1,compress,"A1-first cascade, MCT",degraded,140,0.7375,1.0091,0.0000,0.7765,-0.3810,-1.5193,0.7574
+cremad,S1,compress,Final design,degraded,140,0.7375,1.1557,0.0000,0.7765,-0.3810,-1.5193,0.7574
+cremad,S1,lowlight,"F-all, clean-trained",degraded,140,0.7083,1.5606,0.0000,0.7965,1.3423,-2.9301,5.6146
+cremad,S1,lowlight,"F-all, MCT",degraded,140,0.6894,1.5606,0.0000,0.7859,1.3423,-2.9301,5.6146
+cremad,S1,lowlight,"A1-first cascade, MCT",degraded,140,0.7099,1.0127,0.0000,0.7770,1.3423,-2.9301,5.6146
+cremad,S1,lowlight,Final design,degraded,140,0.7029,0.6991,0.0000,0.7770,1.3423,-2.9301,5.6146
+cremad,S1,h264,"F-all, clean-trained",degraded,140,0.7669,1.5606,0.0000,0.7960,-0.3452,-1.7576,1.0671
+cremad,S1,h264,"F-all, MCT",degraded,140,0.7747,1.5606,0.0000,0.7849,-0.3452,-1.7576,1.0671
+cremad,S1,h264,"A1-first cascade, MCT",degraded,140,0.7712,1.0124,0.0000,0.7764,-0.3452,-1.7576,1.0671
+cremad,S1,h264,Final design,degraded,140,0.7712,1.1584,0.0000,0.7764,-0.3452,-1.7576,1.0671
+cremad,S1,snr10+compress,"F-all, clean-trained",degraded,140,0.3193,1.5606,0.0000,0.7968,-0.3214,-1.6943,1.0515
+cremad,S1,snr10+compress,"F-all, MCT",degraded,140,0.7205,1.5606,0.0000,0.7876,-0.3214,-1.6943,1.0515
+cremad,S1,snr10+compress,"A1-first cascade, MCT",degraded,140,0.7173,1.1656,0.0000,0.7785,-0.3214,-1.6943,1.0515
+cremad,S1,snr10+compress,Final design,degraded,140,0.7173,1.2838,0.0000,0.7785,-0.3214,-1.6943,1.0515
+cremad,S1,snr0+lowlight,"F-all, clean-trained",degraded,140,0.3039,1.5606,0.0000,0.7949,-3.2857,-5.3246,-1.2468
+cremad,S1,snr0+lowlight,"F-all, MCT",degraded,140,0.4462,1.5606,0.0000,0.7850,-3.2857,-5.3246,-1.2468
+cremad,S1,snr0+lowlight,"A1-first cascade, MCT",degraded,140,0.4134,1.2996,0.0000,0.7755,-3.2857,-5.3246,-1.2468
+cremad,S1,snr0+lowlight,Final design,degraded,140,0.4133,1.3922,0.9314,0.7755,-3.2857,-5.3246,-1.2468
+cremad,S4,speaker-blocked,"F-all, clean-trained",all,140,0.7970,1.5606,0.0000,,-1.8259,-3.1264,-0.5254
+cremad,S4,speaker-blocked,"F-all, MCT",all,140,0.7864,1.5606,0.0000,,-1.8259,-3.1264,-0.5254
+cremad,S4,speaker-blocked,"A1-first cascade, MCT",all,140,0.7781,1.0118,0.0000,,-1.8259,-3.1264,-0.5254
+cremad,S4,speaker-blocked,Final design,all,140,0.7681,1.1070,0.0000,,-1.8259,-3.1264,-0.5254
+mosei,S1,snr10,"F-all, clean-trained",degraded,100,0.4657,2.8768,0.0000,0.5582,-1.1750,-3.1754,0.8254
+mosei,S1,snr10,"F-all, MCT",degraded,100,0.5355,2.8768,0.0000,0.5595,-1.1750,-3.1754,0.8254
+mosei,S1,snr10,"A1-first cascade, MCT",degraded,100,0.5237,2.0223,0.0000,0.5454,-1.1750,-3.1754,0.8254
+mosei,S1,snr10,Final design,degraded,100,0.5237,2.4083,0.0000,0.5454,-1.1750,-3.1754,0.8254
+mosei,S1,snr0,"F-all, clean-trained",degraded,100,0.4788,2.8768,0.0000,0.5568,-1.4125,-3.9030,1.0780
+mosei,S1,snr0,"F-all, MCT",degraded,100,0.5128,2.8768,0.0000,0.5557,-1.4125,-3.9030,1.0780
+mosei,S1,snr0,"A1-first cascade, MCT",degraded,100,0.4836,2.2585,0.0000,0.5417,-1.4125,-3.9030,1.0780
+mosei,S1,snr0,Final design,degraded,100,0.4987,2.3365,0.0000,0.5417,-1.4125,-3.9030,1.0780
+mosei,S1,cafe5,"F-all, clean-trained",degraded,100,0.4988,2.8768,0.0000,0.5597,-4.0750,-6.9434,-1.2066
+mosei,S1,cafe5,"F-all, MCT",degraded,100,0.4865,2.8768,0.0000,0.5588,-4.0750,-6.9434,-1.2066
+mosei,S1,cafe5,"A1-first cascade, MCT",degraded,100,0.4457,1.7095,0.0000,0.5443,-4.0750,-6.9434,-1.2066
+mosei,S1,cafe5,Final design,degraded,100,0.4457,2.1661,0.0000,0.5443,-4.0750,-6.9434,-1.2066
+mosei,S1,street5,"F-all, clean-trained",degraded,100,0.5303,2.8768,0.0000,0.5596,-3.3708,-6.2917,-0.4500
+mosei,S1,street5,"F-all, MCT",degraded,100,0.5207,2.8768,0.0000,0.5570,-3.3708,-6.2917,-0.4500
+mosei,S1,street5,"A1-first cascade, MCT",degraded,100,0.4856,1.8735,0.0000,0.5439,-3.3708,-6.2917,-0.4500
+mosei,S1,street5,Final design,degraded,100,0.4870,2.2922,0.0000,0.5439,-3.3708,-6.2917,-0.4500
+mosei,S1,compress,"F-all, clean-trained",degraded,100,0.4570,2.8768,0.0000,0.5598,-0.7083,-3.4886,2.0719
+mosei,S1,compress,"F-all, MCT",degraded,100,0.5457,2.8768,0.0000,0.5593,-0.7083,-3.4886,2.0719
+mosei,S1,compress,"A1-first cascade, MCT",degraded,100,0.5386,1.8357,0.0000,0.5452,-0.7083,-3.4886,2.0719
+mosei,S1,compress,Final design,degraded,100,0.5386,2.2628,0.0000,0.5452,-0.7083,-3.4886,2.0719
+mosei,S1,lowlight,"F-all, clean-trained",degraded,100,0.4895,2.8768,0.0000,0.5551,1.3292,-2.6904,5.3488
+mosei,S1,lowlight,"F-all, MCT",degraded,100,0.4841,2.8768,0.0000,0.5562,1.3292,-2.6904,5.3488
+mosei,S1,lowlight,"A1-first cascade, MCT",degraded,100,0.5025,1.8380,0.0000,0.5417,1.3292,-2.6904,5.3488
+mosei,S1,lowlight,Final design,degraded,100,0.4974,1.6036,0.0000,0.5417,1.3292,-2.6904,5.3488
+mosei,S1,h264,"F-all, clean-trained",degraded,100,0.5282,2.8768,0.0000,0.5577,-1.2875,-2.4786,-0.0964
+mosei,S1,h264,"F-all, MCT",degraded,100,0.5538,2.8768,0.0000,0.5570,-1.2875,-2.4786,-0.0964
+mosei,S1,h264,"A1-first cascade, MCT",degraded,100,0.5409,1.8402,0.0000,0.5415,-1.2875,-2.4786,-0.0964
+mosei,S1,h264,Final design,degraded,100,0.5409,2.2663,0.0000,0.5415,-1.2875,-2.4786,-0.0964
+mosei,S1,snr10+compress,"F-all, clean-trained",degraded,100,0.4293,2.8768,0.0000,0.5619,-0.6167,-3.0616,1.8283
+mosei,S1,snr10+compress,"F-all, MCT",degraded,100,0.5233,2.8768,0.0000,0.5576,-0.6167,-3.0616,1.8283
+mosei,S1,snr10+compress,"A1-first cascade, MCT",degraded,100,0.5171,2.0167,0.0000,0.5499,-0.6167,-3.0616,1.8283
+mosei,S1,snr10+compress,Final design,degraded,100,0.5171,2.4040,0.0000,0.5499,-0.6167,-3.0616,1.8283
+mosei,S1,snr0+lowlight,"F-all, clean-trained",degraded,100,0.4010,2.8768,0.0000,0.5562,-1.8875,-3.5462,-0.2288
+mosei,S1,snr0+lowlight,"F-all, MCT",degraded,100,0.4155,2.8768,0.0000,0.5571,-1.8875,-3.5462,-0.2288
+mosei,S1,snr0+lowlight,"A1-first cascade, MCT",degraded,100,0.4075,2.2566,0.0000,0.5428,-1.8875,-3.5462,-0.2288
+mosei,S1,snr0+lowlight,Final design,degraded,100,0.3966,2.5550,0.8027,0.5428,-1.8875,-3.5462,-0.2288
+mosei,S4,video-blocked,"F-all, clean-trained",all,100,0.5578,2.8768,0.0000,,-1.3563,-2.5190,-0.1935
+mosei,S4,video-blocked,"F-all, MCT",all,100,0.5575,2.8768,0.0000,,-1.3563,-2.5190,-0.1935
+mosei,S4,video-blocked,"A1-first cascade, MCT",all,100,0.5442,1.8332,0.0000,,-1.3563,-2.5190,-0.1935
+mosei,S4,video-blocked,Final design,all,100,0.5439,2.2612,0.0000,,-1.3563,-2.5190,-0.1935
