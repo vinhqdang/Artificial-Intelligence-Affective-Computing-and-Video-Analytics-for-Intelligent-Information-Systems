@@ -18,3 +18,8 @@
 
 - The single manuscript file is now the main paper (53 pages) followed by Online Resource 1 (18 pages), concatenated into `submission/manuscript.pdf` (71 pages), instead of an appendix inside the main layout.
 - Table S13 (paired gating differences) now breaks across pages with a repeated header.
+
+### 2026-12-03 — Returned by the editorial office (ISFI-D-26-03771)
+
+- Reason: PDF cannot be processed as the manuscript file; all editable source files (and style files for LaTeX) are required.
+- New package `submission/isf_submission_source.zip`: one file `manuscript.tex` plus PNG figures (`Fig2.png`–`Fig7.png`, `FigS1.png`–`FigS10.png`). The class file is embedded in the .tex, the bibliography is inlined, and Online Resource 1 follows the references on a new page. Compiles with pdflatex alone; the compiled `manuscript.pdf` has 70 pages.
